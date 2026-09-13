@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "voice": "Daniel",
+  "language": "en-GB",
+  "sections": [
+    "pg049_sec001",
+    "pg052_sec001",
+    "pg065_sec001",
+    "pg068_sec001",
+    "pg072_sec001"
+  ],
+  "textIds": [
+    "pg049_n0003",
+    "pg049_n0003_easy_read",
+    "pg049_sec001_table1_column1",
+    "pg049_sec001_table1_column1_easy_read",
+    "pg049_sec001_table1_column2",
+    "pg049_sec001_table1_column2_easy_read",
+    "pg049_sec001_table1_column3",
+    "pg049_sec001_table1_column3_easy_read",
+    "pg052_n0023",
+    "pg052_n0023_easy_read",
+    "pg065_n0002_speaker",
+    "pg065_n0002_speaker_easy_read",
+    "pg065_n0002",
+    "pg065_n0002_easy_read",
+    "pg065_n0003_speaker",
+    "pg065_n0003_speaker_easy_read",
+    "pg065_n0003",
+    "pg065_n0003_easy_read",
+    "pg065_n0004_speaker",
+    "pg065_n0004_speaker_easy_read",
+    "pg065_n0004",
+    "pg065_n0004_easy_read",
+    "pg065_n0005_speaker",
+    "pg065_n0005_speaker_easy_read",
+    "pg065_n0005",
+    "pg065_n0005_easy_read",
+    "pg065_n0006",
+    "pg065_n0006_easy_read",
+    "pg065_n0007_speaker",
+    "pg065_n0007_speaker_easy_read",
+    "pg065_n0007",
+    "pg065_n0007_easy_read",
+    "pg065_n0008",
+    "pg065_n0008_easy_read",
+    "pg065_n0009_speaker",
+    "pg065_n0009_speaker_easy_read",
+    "pg065_n0009",
+    "pg065_n0009_easy_read",
+    "pg065_n0010",
+    "pg065_n0010_easy_read",
+    "pg065_n0011_speaker",
+    "pg065_n0011_speaker_easy_read",
+    "pg065_n0011",
+    "pg065_n0011_easy_read",
+    "pg068_n0002",
+    "pg068_n0002_easy_read",
+    "pg068_n0027",
+    "pg068_n0027_easy_read",
+    "pg068_n0005",
+    "pg068_n0005_easy_read",
+    "pg068_n0032",
+    "pg068_n0032_easy_read",
+    "pg072_n0002",
+    "pg072_n0002_easy_read"
+  ],
+  "requiredPhrases": {
+    "pg052_n0023": [
+      "using sign language"
+    ],
+    "pg052_n0023_easy_read": [
+      "using sign language"
+    ],
+    "pg049_n0003": [
+      "using sign language"
+    ],
+    "pg049_n0003_easy_read": [
+      "using sign language"
+    ]
+  },
+  "nativePauseAfterWords": {
+    "pg052_n0023": {
+      "sign": 150
+    }
+  }
+}

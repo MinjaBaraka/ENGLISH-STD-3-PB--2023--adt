@@ -1,0 +1,1304 @@
+{
+  "checkedAt": "2026-09-10T10:24:26.400435+00:00",
+  "source": "Current installed MP3s selected by audios.json",
+  "scannedSections": 103,
+  "activityLabels": 67,
+  "audioIds": 124,
+  "expectedRecordings": 50,
+  "checkedRecordings": 50,
+  "failures": [],
+  "complete": true,
+  "humanListeningReviewComplete": false,
+  "recordings": {
+    "roman-daniel-269da37bcef7c203.mp3": {
+      "ids": [
+        "pg007_n0015",
+        "pg007_n0015_easy_read"
+      ],
+      "expectedLetter": "a",
+      "isolated": false,
+      "sha256": "e0a63e9615ddd5290ea5ff3867c3a254685c21b789e5e3d3843d613f1a3782b8",
+      "recognitionAttempts": [
+        {
+          "model": "base.en",
+          "text": "Hey. Listen to the words or observe the signed video and write the words.",
+          "fullRecognition": "Hey. Listen to the words or observe the signed video and write the words.",
+          "opening": "hey",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": null
+        },
+        {
+          "model": "tiny.en",
+          "text": "Hey, listen to the words or observe the signed video and write the words.",
+          "fullRecognition": "Hey, listen to the words or observe the signed video and write the words.",
+          "opening": "hey",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": null
+        },
+        {
+          "model": "base.en",
+          "text": "A. Listen to the words or observe the signed video and write the words.",
+          "fullRecognition": "The letter is, A. Listen to the words or observe the signed video and write the words.",
+          "opening": "a",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": "Neutral spoken carrier: The letter is. No expected letter supplied; carrier excluded from production audio."
+        }
+      ],
+      "passed": true
+    },
+    "roman-daniel-a42924a9d2e09486.mp3": {
+      "ids": [
+        "pg007_n0016",
+        "pg007_n0016_easy_read"
+      ],
+      "expectedLetter": "b",
+      "isolated": false,
+      "sha256": "a74f7d20678b8cc2d6dca205c0dd3680702b942e134d5ff96329e2b307ea837b",
+      "recognitionAttempts": [
+        {
+          "model": "base.en",
+          "text": "B. Listen to the sentences or observe the signed video and write the sentences.",
+          "fullRecognition": "B. Listen to the sentences or observe the signed video and write the sentences.",
+          "opening": "b",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": null
+        }
+      ],
+      "passed": true
+    },
+    "roman-daniel-c3fe665bf43ca7d3.mp3": {
+      "ids": [
+        "pg007_n0020",
+        "pg007_n0020_easy_read"
+      ],
+      "expectedLetter": "a",
+      "isolated": false,
+      "sha256": "ce75809f713d2636c3e4a55d9b4693af634d1bc61b375cf97f8f61b69bc179f7",
+      "recognitionAttempts": [
+        {
+          "model": "base.en",
+          "text": "Hey, study the following pictures and name them.",
+          "fullRecognition": "Hey, study the following pictures and name them.",
+          "opening": "hey",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": null
+        },
+        {
+          "model": "tiny.en",
+          "text": "Hey, study the following pictures and name them.",
+          "fullRecognition": "Hey, study the following pictures and name them.",
+          "opening": "hey",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": null
+        },
+        {
+          "model": "base.en",
+          "text": "A. Study the following pictures and name them.",
+          "fullRecognition": "The letter is, A. Study the following pictures and name them.",
+          "opening": "a",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": "Neutral spoken carrier: The letter is. No expected letter supplied; carrier excluded from production audio."
+        }
+      ],
+      "passed": true
+    },
+    "roman-daniel-c5652b83bf7e576d.mp3": {
+      "ids": [
+        "pg008_n0011",
+        "pg008_n0011_easy_read",
+        "pg017_n0002",
+        "pg017_n0002_easy_read",
+        "pg020_n0006",
+        "pg020_n0006_easy_read",
+        "pg043_n0034",
+        "pg043_n0034_easy_read",
+        "pg044_n0027",
+        "pg044_n0027_easy_read",
+        "pg049_n0036",
+        "pg049_n0036_easy_read",
+        "pg063_n0011"
+      ],
+      "expectedLetter": "b",
+      "isolated": true,
+      "sha256": "aa6ed2185068211646e283156ef187f944fc9fc96cb67300d61876697687b0de",
+      "recognitionAttempts": [
+        {
+          "model": "base.en",
+          "text": "B.",
+          "fullRecognition": "The letter is B.",
+          "opening": "b",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": "Neutral spoken carrier: The letter is. No expected letter supplied; carrier excluded from production audio."
+        }
+      ],
+      "passed": true
+    },
+    "roman-daniel-ed891ab1be70897a.mp3": {
+      "ids": [
+        "pg008_n0030",
+        "pg008_n0030_easy_read",
+        "pg017_n0013",
+        "pg017_n0013_easy_read",
+        "pg020_n0008",
+        "pg020_n0008_easy_read",
+        "pg046_n0002",
+        "pg046_n0002_easy_read",
+        "pg063_n0033",
+        "pg063_n0033_easy_read"
+      ],
+      "expectedLetter": "c",
+      "isolated": true,
+      "sha256": "aeef203a6dd11c1ddbe11600bddcd39934f389791a1e47ca3b497ab2630b7c53",
+      "recognitionAttempts": [
+        {
+          "model": "base.en",
+          "text": "C.",
+          "fullRecognition": "The letter is C.",
+          "opening": "c",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": "Neutral spoken carrier: The letter is. No expected letter supplied; carrier excluded from production audio."
+        }
+      ],
+      "passed": true
+    },
+    "roman-daniel-953f2685cbe85cd8.mp3": {
+      "ids": [
+        "pg012_n0010",
+        "pg012_n0010_easy_read"
+      ],
+      "expectedLetter": "a",
+      "isolated": false,
+      "sha256": "2d0428c5bc3b6c0f157da2097ab609d6633e68c64a7fff12ed915d2c9deee573",
+      "recognitionAttempts": [
+        {
+          "model": "base.en",
+          "text": "Hey. Listen to the short story or observe the signed video about Batterty's room.",
+          "fullRecognition": "Hey. Listen to the short story or observe the signed video about Batterty's room.",
+          "opening": "hey",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": null
+        },
+        {
+          "model": "tiny.en",
+          "text": "Hey, listen to the short story or observe the signed video about Batterty's Room.",
+          "fullRecognition": "Hey, listen to the short story or observe the signed video about Batterty's Room.",
+          "opening": "hey",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": null
+        },
+        {
+          "model": "base.en",
+          "text": "A. Listen to the short story or observe the signed video about Batterty's room.",
+          "fullRecognition": "The letter is, A. Listen to the short story or observe the signed video about Batterty's room.",
+          "opening": "a",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": "Neutral spoken carrier: The letter is. No expected letter supplied; carrier excluded from production audio."
+        }
+      ],
+      "passed": true
+    },
+    "roman-daniel-ff425ac64e8b148d.mp3": {
+      "ids": [
+        "pg012_n0017",
+        "pg012_n0017_easy_read"
+      ],
+      "expectedLetter": "b",
+      "isolated": false,
+      "sha256": "fa78f43fb9759bcf94b7f27193b54c40c04ee11755152dc47327ad4261ceb405",
+      "recognitionAttempts": [
+        {
+          "model": "base.en",
+          "text": "B. Listen to the short story or observe the signed video about the crowd rose.",
+          "fullRecognition": "B. Listen to the short story or observe the signed video about the crowd rose.",
+          "opening": "b",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": null
+        }
+      ],
+      "passed": true
+    },
+    "roman-daniel-257aa78e406af66b.mp3": {
+      "ids": [
+        "pg016_n0016",
+        "pg016_n0016_easy_read",
+        "pg018_n0004",
+        "pg018_n0004_easy_read",
+        "pg035_n0018",
+        "pg035_n0018_easy_read",
+        "pg043_n0004",
+        "pg043_n0004_easy_read",
+        "pg044_n0016",
+        "pg044_n0016_easy_read",
+        "pg049_n0026",
+        "pg049_n0026_easy_read",
+        "pg052_n0009",
+        "pg052_n0009_easy_read",
+        "pg055_n0030",
+        "pg055_n0030_easy_read",
+        "pg059_n0015",
+        "pg059_n0015_easy_read",
+        "pg061_n0004",
+        "pg061_n0004_easy_read"
+      ],
+      "expectedLetter": "a",
+      "isolated": true,
+      "sha256": "4f6984bffe8014df3b9c86a63684724672300dbdce233380f1e8033b31b9ff4c",
+      "recognitionAttempts": [
+        {
+          "model": "base.en",
+          "text": "A.",
+          "fullRecognition": "The letter is, A.",
+          "opening": "a",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": "Neutral spoken carrier: The letter is. No expected letter supplied; carrier excluded from production audio."
+        }
+      ],
+      "passed": true
+    },
+    "roman-daniel-35c52b925769fd78.mp3": {
+      "ids": [
+        "pg022_n0001",
+        "pg022_n0001_easy_read"
+      ],
+      "expectedLetter": "d",
+      "isolated": false,
+      "sha256": "6c6bddced677877b7a9a48ee8ebcf5c042e988655c3d186df48db3fd7ab3aeb2",
+      "recognitionAttempts": [
+        {
+          "model": "base.en",
+          "text": "D. Sing the following song.",
+          "fullRecognition": "D. Sing the following song.",
+          "opening": "d",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": null
+        }
+      ],
+      "passed": true
+    },
+    "roman-daniel-444652d77e71ce0b.mp3": {
+      "ids": [
+        "pg023_n0002",
+        "pg023_n0002_easy_read"
+      ],
+      "expectedLetter": "e",
+      "isolated": false,
+      "sha256": "d7ef243f0ecee2a34abd367911d79cca960fde4d3c6df6fb5260c8d683a77462",
+      "recognitionAttempts": [
+        {
+          "model": "base.en",
+          "text": "E. Construct sentences orally or using signed language from the table below.",
+          "fullRecognition": "E. Construct sentences orally or using signed language from the table below.",
+          "opening": "e",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": null
+        }
+      ],
+      "passed": true
+    },
+    "roman-daniel-bfb15da0b11e7e22.mp3": {
+      "ids": [
+        "pg023_n0004",
+        "pg023_n0004_easy_read"
+      ],
+      "expectedLetter": "f",
+      "isolated": false,
+      "sha256": "db4a4b99c890d32f8aa47886a27c4d24471b3ce8241efb526cb490383aba3548",
+      "recognitionAttempts": [
+        {
+          "model": "base.en",
+          "text": "F. Make sentences orally or using signed language from the table below.",
+          "fullRecognition": "F. Make sentences orally or using signed language from the table below.",
+          "opening": "f",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": null
+        }
+      ],
+      "passed": true
+    },
+    "roman-daniel-7e0134a36ea15a4c.mp3": {
+      "ids": [
+        "pg026_n0014"
+      ],
+      "expectedLetter": "a",
+      "isolated": false,
+      "sha256": "2a9740ba831213eda9a02eded144fa397e7acaf83d3ef549b8df61def690c56d",
+      "recognitionAttempts": [
+        {
+          "model": "base.en",
+          "text": "Hey, sing the following song.",
+          "fullRecognition": "Hey, sing the following song.",
+          "opening": "hey",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": null
+        },
+        {
+          "model": "tiny.en",
+          "text": "Hey, sing the following song.",
+          "fullRecognition": "Hey, sing the following song.",
+          "opening": "hey",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": null
+        },
+        {
+          "model": "base.en",
+          "text": "A. Sing the following song.",
+          "fullRecognition": "The letter is, A. Sing the following song.",
+          "opening": "a",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": "Neutral spoken carrier: The letter is. No expected letter supplied; carrier excluded from production audio."
+        }
+      ],
+      "passed": true
+    },
+    "roman-daniel-a974ad5338c39a48.mp3": {
+      "ids": [
+        "pg026_n0014_easy_read"
+      ],
+      "expectedLetter": "a",
+      "isolated": false,
+      "sha256": "98a72389edf0dfdb7f975606eeb0a56fad402809184909e1dfc824b2a5ef9289",
+      "recognitionAttempts": [
+        {
+          "model": "base.en",
+          "text": "Hey, sing this song!",
+          "fullRecognition": "Hey, sing this song!",
+          "opening": "hey",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": null
+        },
+        {
+          "model": "tiny.en",
+          "text": "Hey, sing this song.",
+          "fullRecognition": "Hey, sing this song.",
+          "opening": "hey",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": null
+        },
+        {
+          "model": "base.en",
+          "text": "A. Sing this song.",
+          "fullRecognition": "The letter is, A. Sing this song.",
+          "opening": "a",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": "Neutral spoken carrier: The letter is. No expected letter supplied; carrier excluded from production audio."
+        }
+      ],
+      "passed": true
+    },
+    "roman-daniel-edb947253bd951b3.mp3": {
+      "ids": [
+        "pg027_n0013"
+      ],
+      "expectedLetter": "b",
+      "isolated": false,
+      "sha256": "98ba724d0ffd7dd52fde8f49e0ba58b3689087c4785d203e0432b5b7059af03e",
+      "recognitionAttempts": [
+        {
+          "model": "base.en",
+          "text": "b. Construct sentences orally or signed sentences from the table.",
+          "fullRecognition": "b. Construct sentences orally or signed sentences from the table.",
+          "opening": "b",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": null
+        }
+      ],
+      "passed": true
+    },
+    "roman-daniel-c329248fa1430e16.mp3": {
+      "ids": [
+        "pg027_n0029"
+      ],
+      "expectedLetter": "c",
+      "isolated": false,
+      "sha256": "ea035b49cdafa7398193e12c46c009db50f2e70ea188ccd5a836149aa4407a14",
+      "recognitionAttempts": [
+        {
+          "model": "base.en",
+          "text": "C. Read the passage and answer the questions that follow.",
+          "fullRecognition": "C. Read the passage and answer the questions that follow.",
+          "opening": "c",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": null
+        }
+      ],
+      "passed": true
+    },
+    "roman-daniel-191d6bae843e6c4e.mp3": {
+      "ids": [
+        "pg029_n0009",
+        "pg029_n0009_easy_read",
+        "pg038_n0007",
+        "pg038_n0007_easy_read",
+        "pg047_n0002",
+        "pg047_n0002_easy_read",
+        "pg051_n0002",
+        "pg051_n0002_easy_read",
+        "pg070_n0030",
+        "pg070_n0030_easy_read"
+      ],
+      "expectedLetter": "d",
+      "isolated": true,
+      "sha256": "8e6acbd66eed0b93815b60a490b1d2295a079c827816091205877446a0cf8ef7",
+      "recognitionAttempts": [
+        {
+          "model": "base.en",
+          "text": "D.",
+          "fullRecognition": "The letter is D.",
+          "opening": "d",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": "Neutral spoken carrier: The letter is. No expected letter supplied; carrier excluded from production audio."
+        }
+      ],
+      "passed": true
+    },
+    "roman-daniel-7ae04295e0a2b910.mp3": {
+      "ids": [
+        "pg029_n0013",
+        "pg029_n0013_easy_read",
+        "pg049_n0002",
+        "pg049_n0002_easy_read"
+      ],
+      "expectedLetter": "e",
+      "isolated": true,
+      "sha256": "80664852ec7c2e08bf7d8e11fa343d2df68c5f3f2a3ca2cbb2b8f9545acbc36e",
+      "recognitionAttempts": [
+        {
+          "model": "base.en",
+          "text": "E.",
+          "fullRecognition": "The letter is E.",
+          "opening": "e",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": "Neutral spoken carrier: The letter is. No expected letter supplied; carrier excluded from production audio."
+        }
+      ],
+      "passed": true
+    },
+    "roman-daniel-04ad528a62823d0c.mp3": {
+      "ids": [
+        "pg031_n0002",
+        "pg031_n0002_easy_read",
+        "pg039_n0002",
+        "pg039_n0002_easy_read"
+      ],
+      "expectedLetter": "f",
+      "isolated": true,
+      "sha256": "3d1591778b58cd9b7f5da3979c695c54a96fbcddd3ceac3e7063645476469602",
+      "recognitionAttempts": [
+        {
+          "model": "base.en",
+          "text": "F.",
+          "fullRecognition": "The letter is, F.",
+          "opening": "f",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": "Neutral spoken carrier: The letter is. No expected letter supplied; carrier excluded from production audio."
+        }
+      ],
+      "passed": true
+    },
+    "roman-daniel-a300d963b0437d9a.mp3": {
+      "ids": [
+        "pg031_n0018",
+        "pg031_n0018_easy_read"
+      ],
+      "expectedLetter": "g",
+      "isolated": false,
+      "sha256": "1c82a2e7ddb7254c163962aefc167e61cb4dc1dc65e7f872346aedce444f405c",
+      "recognitionAttempts": [
+        {
+          "model": "base.en",
+          "text": "G. single sign the following song.",
+          "fullRecognition": "G. single sign the following song.",
+          "opening": "g",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": null
+        }
+      ],
+      "passed": true
+    },
+    "roman-daniel-3242a12080ddb856.mp3": {
+      "ids": [
+        "pg031_n0028"
+      ],
+      "expectedLetter": "a",
+      "isolated": false,
+      "sha256": "2c38df06ba46d18a90773055dea62cb13546134bd6ddf4c425c6843cae56abb7",
+      "recognitionAttempts": [
+        {
+          "model": "base.en",
+          "text": "Hey, read the following passage.",
+          "fullRecognition": "Hey, read the following passage.",
+          "opening": "hey",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": null
+        },
+        {
+          "model": "tiny.en",
+          "text": "Hey, read the following passage.",
+          "fullRecognition": "Hey, read the following passage.",
+          "opening": "hey",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": null
+        },
+        {
+          "model": "base.en",
+          "text": "A. Read the following passage.",
+          "fullRecognition": "The letter is, A. Read the following passage.",
+          "opening": "a",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": "Neutral spoken carrier: The letter is. No expected letter supplied; carrier excluded from production audio."
+        }
+      ],
+      "passed": true
+    },
+    "roman-daniel-37a767ba77d77ea8.mp3": {
+      "ids": [
+        "pg031_n0028_easy_read"
+      ],
+      "expectedLetter": "a",
+      "isolated": false,
+      "sha256": "fafb76ec682d415f137309cd60d2aa3a01047f2f38bc8e7cf11f13c4571608a6",
+      "recognitionAttempts": [
+        {
+          "model": "base.en",
+          "text": "Hey, read this passage.",
+          "fullRecognition": "Hey, read this passage.",
+          "opening": "hey",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": null
+        },
+        {
+          "model": "tiny.en",
+          "text": "Hey, read this passage.",
+          "fullRecognition": "Hey, read this passage.",
+          "opening": "hey",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": null
+        },
+        {
+          "model": "base.en",
+          "text": "A. Read this passage.",
+          "fullRecognition": "The letter is, A. Read this passage.",
+          "opening": "a",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": "Neutral spoken carrier: The letter is. No expected letter supplied; carrier excluded from production audio."
+        }
+      ],
+      "passed": true
+    },
+    "roman-daniel-38d2ff9a739cfb76.mp3": {
+      "ids": [
+        "pg032_n0002",
+        "pg032_n0002_easy_read"
+      ],
+      "expectedLetter": "b",
+      "isolated": false,
+      "sha256": "275dc90dbf8ebdcf2840f1225a2120d2cf0d1becf549c8c7407787b745168bdb",
+      "recognitionAttempts": [
+        {
+          "model": "base.en",
+          "text": "b. Fill in the blanks with have -all has.",
+          "fullRecognition": "b. Fill in the blanks with have-all has.",
+          "opening": "b",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": null
+        }
+      ],
+      "passed": true
+    },
+    "roman-daniel-3d3585ea9374e36c.mp3": {
+      "ids": [
+        "pg036_n0002",
+        "pg036_n0002_easy_read"
+      ],
+      "expectedLetter": "b",
+      "isolated": false,
+      "sha256": "d0f44e65b33d404d1b78523944bf12ac008dc9dd76ba137d846fdb827975e370",
+      "recognitionAttempts": [
+        {
+          "model": "base.en",
+          "text": "B. Study the pictures and read the sentences aloud or sign the sentences.",
+          "fullRecognition": "B. Study the pictures and read the sentences aloud or sign the sentences.",
+          "opening": "b",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": null
+        }
+      ],
+      "passed": true
+    },
+    "roman-daniel-b28e36dc0cd389f3.mp3": {
+      "ids": [
+        "pg037_n0009"
+      ],
+      "expectedLetter": "c",
+      "isolated": false,
+      "sha256": "99c579660252c0dc48c7bb60f38402f88942413b1351b0c986d7cb76d2a482fe",
+      "recognitionAttempts": [
+        {
+          "model": "base.en",
+          "text": "See. Sing the following song.",
+          "fullRecognition": "See. Sing the following song.",
+          "opening": "see",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": null
+        }
+      ],
+      "passed": true
+    },
+    "roman-daniel-f27eef433d2f62cb.mp3": {
+      "ids": [
+        "pg037_n0009_easy_read"
+      ],
+      "expectedLetter": "c",
+      "isolated": false,
+      "sha256": "637694f52b6dc3ac7b2968d7a8f1098d2f536da2a4ff63d7b6a34b3e6398a6f4",
+      "recognitionAttempts": [
+        {
+          "model": "base.en",
+          "text": "C. Sing this song.",
+          "fullRecognition": "C. Sing this song.",
+          "opening": "c",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": null
+        }
+      ],
+      "passed": true
+    },
+    "roman-daniel-1a7ece8b9699bf58.mp3": {
+      "ids": [
+        "pg038_n0025"
+      ],
+      "expectedLetter": "e",
+      "isolated": false,
+      "sha256": "c674d957c1f786b65b57d5cd6020ca59539f425a3735cfefe7a5227d3a9280d8",
+      "recognitionAttempts": [
+        {
+          "model": "base.en",
+          "text": "E. Make sentences orally or sign sentences from the table.",
+          "fullRecognition": "E. Make sentences orally or sign sentences from the table.",
+          "opening": "e",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": null
+        }
+      ],
+      "passed": true
+    },
+    "roman-daniel-79e4df89e9c66467.mp3": {
+      "ids": [
+        "pg039_n0018",
+        "pg039_n0018_easy_read"
+      ],
+      "expectedLetter": "g",
+      "isolated": true,
+      "sha256": "7bf22c32356d9da76df87bebb9068f2e1c23953053363a2018d7cb0a3c9e8a95",
+      "recognitionAttempts": [
+        {
+          "model": "base.en",
+          "text": "G.",
+          "fullRecognition": "The letter is G.",
+          "opening": "g",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": "Neutral spoken carrier: The letter is. No expected letter supplied; carrier excluded from production audio."
+        }
+      ],
+      "passed": true
+    },
+    "time-daniel-e229d439e12e8a45.mp3": {
+      "ids": [
+        "pg040_n0009",
+        "pg040_n0009_easy_read"
+      ],
+      "expectedLetter": "h",
+      "isolated": true,
+      "sha256": "b092cda78de2a7416eb8bba3b10d78f11ba68545fc84b3acd0136b280c238b50",
+      "recognitionAttempts": [
+        {
+          "model": "base.en",
+          "text": "H.",
+          "fullRecognition": "The letter is, H.",
+          "opening": "h",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": "Neutral spoken carrier: The letter is. No expected letter supplied; carrier excluded from production audio."
+        }
+      ],
+      "passed": true
+    },
+    "time-daniel-2fa16dc763e63e32.mp3": {
+      "ids": [
+        "pg041_n0013",
+        "pg041_n0013_easy_read"
+      ],
+      "expectedLetter": "i",
+      "isolated": true,
+      "sha256": "ff23757d05508eeae6baee2df01991af0dcc7299e0f825e994fe0e7d2b1e6126",
+      "recognitionAttempts": [
+        {
+          "model": "base.en",
+          "text": "I.",
+          "fullRecognition": "The letter is I.",
+          "opening": "i",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": "Neutral spoken carrier: The letter is. No expected letter supplied; carrier excluded from production audio."
+        }
+      ],
+      "passed": true
+    },
+    "roman-daniel-5d87c667083f9a57.mp3": {
+      "ids": [
+        "pg050_n0010"
+      ],
+      "expectedLetter": "c",
+      "isolated": false,
+      "sha256": "40b11c851e7ca896b75140ec018895a961f73a75f0b4e29b29c46b5c1b3e8dc5",
+      "recognitionAttempts": [
+        {
+          "model": "base.en",
+          "text": "C. Arrange the following sentences according to the pictures in, B, above.",
+          "fullRecognition": "C. Arrange the following sentences according to the pictures in, B, above.",
+          "opening": "c",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": null
+        }
+      ],
+      "passed": true
+    },
+    "roman-daniel-b42ec4dd947bac47.mp3": {
+      "ids": [
+        "pg050_n0010_easy_read"
+      ],
+      "expectedLetter": "c",
+      "isolated": false,
+      "sha256": "c90bf36772ef14f470d920a0fb0a88ef9a8e32397b8fe1d354299c4f320ae5ec",
+      "recognitionAttempts": [
+        {
+          "model": "base.en",
+          "text": "C. Put the following sentences in the same order as the pictures in, B, above.",
+          "fullRecognition": "C. Put the following sentences in the same order as the pictures in, B, above.",
+          "opening": "c",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": null
+        }
+      ],
+      "passed": true
+    },
+    "roman-daniel-70bc7bb159802784.mp3": {
+      "ids": [
+        "pg054_n0002"
+      ],
+      "expectedLetter": "b",
+      "isolated": false,
+      "sha256": "867f32e692e8d02caf2ea892bd470e498d01485fac28731617f3a9ffbc4199b2",
+      "recognitionAttempts": [
+        {
+          "model": "base.en",
+          "text": "B. Use and to join the following sentences together.",
+          "fullRecognition": "B. Use and to join the following sentences together.",
+          "opening": "b",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": null
+        }
+      ],
+      "passed": true
+    },
+    "roman-daniel-dcb8d120a9ad9d10.mp3": {
+      "ids": [
+        "pg057_n0002"
+      ],
+      "expectedLetter": "b",
+      "isolated": false,
+      "sha256": "68369ab2678c90e4d625783ed312f5caec2c019607cee295dbdf21db7e2c381a",
+      "recognitionAttempts": [
+        {
+          "model": "base.en",
+          "text": "B. Use but to join the following sentences together.",
+          "fullRecognition": "B. Use but to join the following sentences together.",
+          "opening": "b",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": null
+        }
+      ],
+      "passed": true
+    },
+    "roman-daniel-42e3162febc8c161.mp3": {
+      "ids": [
+        "pg057_n0002_easy_read"
+      ],
+      "expectedLetter": "b",
+      "isolated": false,
+      "sha256": "de2921bd5b684217e09ea19bbbd23cc68d4dc20a9b15c4ec6594b747f9c92fd8",
+      "recognitionAttempts": [
+        {
+          "model": "base.en",
+          "text": "B. Use but to join these sentences.",
+          "fullRecognition": "B. Use but to join these sentences.",
+          "opening": "b",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": null
+        }
+      ],
+      "passed": true
+    },
+    "roman-daniel-4152c71ca12087d3.mp3": {
+      "ids": [
+        "pg060_n0022",
+        "pg060_n0022_easy_read"
+      ],
+      "expectedLetter": "b",
+      "isolated": false,
+      "sha256": "dbddf2028c07a856c39de90b73e848d9d6907e96691df3d7ffb824a65e4bea4b",
+      "recognitionAttempts": [
+        {
+          "model": "base.en",
+          "text": "B. Practice reading aloud or signing the following two syllable words.",
+          "fullRecognition": "B. Practice reading aloud or signing the following two syllable words.",
+          "opening": "b",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": null
+        }
+      ],
+      "passed": true
+    },
+    "roman-daniel-f01c923a988f22d8.mp3": {
+      "ids": [
+        "pg062_n0002"
+      ],
+      "expectedLetter": "b",
+      "isolated": false,
+      "sha256": "1febbbe762d8b151971e1d3e1d989bfd85bc60b0afffefae15adc59e21b60634",
+      "recognitionAttempts": [
+        {
+          "model": "base.en",
+          "text": "B. Practice reading aloud or signing the following multi -syllable words",
+          "fullRecognition": "B. Practice reading aloud or signing the following multi-syllable words",
+          "opening": "b",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": null
+        }
+      ],
+      "passed": true
+    },
+    "roman-daniel-c43937cf9d7db8c2.mp3": {
+      "ids": [
+        "pg062_n0049",
+        "pg062_n0049_easy_read"
+      ],
+      "expectedLetter": "a",
+      "isolated": false,
+      "sha256": "68b1e82f4a51095f4103353964b35ed0d3b4c64921199f87baef841e2e996176",
+      "recognitionAttempts": [
+        {
+          "model": "base.en",
+          "text": "Hey, read aloud or sign the following story and answer the questions that follow orally or using signed language.",
+          "fullRecognition": "Hey, read aloud or sign the following story and answer the questions that follow orally or using signed language.",
+          "opening": "hey",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": null
+        },
+        {
+          "model": "tiny.en",
+          "text": "Hey, read aloud or sign the following story and answer the questions that follow orally or using sign language.",
+          "fullRecognition": "Hey, read aloud or sign the following story and answer the questions that follow orally or using sign language.",
+          "opening": "hey",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": null
+        },
+        {
+          "model": "base.en",
+          "text": "A. Read aloud or sign the following story and answer the questions that follow orally or using signed language.",
+          "fullRecognition": "The letter is, A. Read aloud or sign the following story and answer the questions that follow orally or using signed language.",
+          "opening": "a",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": "Neutral spoken carrier: The letter is. No expected letter supplied; carrier excluded from production audio."
+        }
+      ],
+      "passed": true
+    },
+    "roman-daniel-710c7a04daf470f2.mp3": {
+      "ids": [
+        "pg066_n0015",
+        "pg067_n0037"
+      ],
+      "expectedLetter": "a",
+      "isolated": false,
+      "sha256": "96408754b65eb29d528bf47753c713672451d636664614e06fefb5fe0bb12a4b",
+      "recognitionAttempts": [
+        {
+          "model": "base.en",
+          "text": "Hey, read the following words after the teacher.",
+          "fullRecognition": "Hey, read the following words after the teacher.",
+          "opening": "hey",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": null
+        },
+        {
+          "model": "tiny.en",
+          "text": "Hey, read the following words after the teacher.",
+          "fullRecognition": "Hey, read the following words after the teacher.",
+          "opening": "hey",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": null
+        },
+        {
+          "model": "base.en",
+          "text": "A. Read the following words after the teacher.",
+          "fullRecognition": "The letter is, A. Read the following words after the teacher.",
+          "opening": "a",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": "Neutral spoken carrier: The letter is. No expected letter supplied; carrier excluded from production audio."
+        }
+      ],
+      "passed": true
+    },
+    "roman-daniel-4ef797ed2d42f168.mp3": {
+      "ids": [
+        "pg066_n0015_easy_read"
+      ],
+      "expectedLetter": "a",
+      "isolated": false,
+      "sha256": "4c5d0f3c8377f1df89fc735bca1e0f561fc2f112a44e33d52e8bbb530f32befe",
+      "recognitionAttempts": [
+        {
+          "model": "base.en",
+          "text": "Hey, read these words off to the teacher.",
+          "fullRecognition": "Hey, read these words off to the teacher.",
+          "opening": "hey",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": null
+        },
+        {
+          "model": "tiny.en",
+          "text": "Hey, read these words off to the teacher.",
+          "fullRecognition": "Hey, read these words off to the teacher.",
+          "opening": "hey",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": null
+        },
+        {
+          "model": "base.en",
+          "text": "A. Read these words off to the teacher.",
+          "fullRecognition": "The letter is, A. Read these words off to the teacher.",
+          "opening": "a",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": "Neutral spoken carrier: The letter is. No expected letter supplied; carrier excluded from production audio."
+        }
+      ],
+      "passed": true
+    },
+    "roman-daniel-e19f6e0a434edc9e.mp3": {
+      "ids": [
+        "pg067_n0002"
+      ],
+      "expectedLetter": "a",
+      "isolated": false,
+      "sha256": "27122389754c07a5c572d32a5b4a8dd90ca1f26ee6b0be6147a4edfa11a0f593",
+      "recognitionAttempts": [
+        {
+          "model": "base.en",
+          "text": "Hey, read the following words.",
+          "fullRecognition": "Hey, read the following words.",
+          "opening": "hey",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": null
+        },
+        {
+          "model": "tiny.en",
+          "text": "Hey, read the following words.",
+          "fullRecognition": "Hey, read the following words.",
+          "opening": "hey",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": null
+        },
+        {
+          "model": "base.en",
+          "text": "A. Read the following words.",
+          "fullRecognition": "The letter is, A. Read the following words.",
+          "opening": "a",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": "Neutral spoken carrier: The letter is. No expected letter supplied; carrier excluded from production audio."
+        }
+      ],
+      "passed": true
+    },
+    "roman-daniel-dd11c7501b34ae65.mp3": {
+      "ids": [
+        "pg067_n0072"
+      ],
+      "expectedLetter": "b",
+      "isolated": false,
+      "sha256": "395a3acba6a64dde8c87f1d6601d5c2d1ee458903dbdcac83f2869582e1f66aa",
+      "recognitionAttempts": [
+        {
+          "model": "base.en",
+          "text": "b. Read aloud or sign the following words.",
+          "fullRecognition": "b. Read aloud or sign the following words.",
+          "opening": "b",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": null
+        }
+      ],
+      "passed": true
+    },
+    "roman-daniel-5a0767f887369498.mp3": {
+      "ids": [
+        "pg068_n0003",
+        "pg068_n0003_easy_read"
+      ],
+      "expectedLetter": "a",
+      "isolated": false,
+      "sha256": "11ef4bcb9c498ab4c7eed7aa5fa2d05c3332e6a6bff21dc3ec88caebf2e43701",
+      "recognitionAttempts": [
+        {
+          "model": "base.en",
+          "text": "Hey, read aloud or sign the following words.",
+          "fullRecognition": "Hey, read aloud or sign the following words.",
+          "opening": "hey",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": null
+        },
+        {
+          "model": "tiny.en",
+          "text": "Hey, read aloud or sign the following words.",
+          "fullRecognition": "Hey, read aloud or sign the following words.",
+          "opening": "hey",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": null
+        },
+        {
+          "model": "base.en",
+          "text": "A. Read aloud or sign the following words.",
+          "fullRecognition": "The letter is, A. Read aloud or sign the following words.",
+          "opening": "a",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": "Neutral spoken carrier: The letter is. No expected letter supplied; carrier excluded from production audio."
+        }
+      ],
+      "passed": true
+    },
+    "roman-daniel-c433437804cd5023.mp3": {
+      "ids": [
+        "pg068_n0006"
+      ],
+      "expectedLetter": "b",
+      "isolated": false,
+      "sha256": "530c95000b2a26f4c43a7c18e4f5c7a654f88a9914b5ac6fe265d014df34e6ae",
+      "recognitionAttempts": [
+        {
+          "model": "base.en",
+          "text": "b. Construct a sentence for each of the following words.",
+          "fullRecognition": "b. Construct a sentence for each of the following words.",
+          "opening": "b",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": null
+        }
+      ],
+      "passed": true
+    },
+    "roman-daniel-5fd3ee03afa0318d.mp3": {
+      "ids": [
+        "pg068_n0006_easy_read"
+      ],
+      "expectedLetter": "b",
+      "isolated": false,
+      "sha256": "ac077c0d2bf79453b7b559b0a33255f144097e9b31a6ffc999f15ec5ecae0109",
+      "recognitionAttempts": [
+        {
+          "model": "base.en",
+          "text": "b. make a sentence for each of the following words.",
+          "fullRecognition": "b. make a sentence for each of the following words.",
+          "opening": "b",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": null
+        }
+      ],
+      "passed": true
+    },
+    "roman-daniel-0126c6e915b0b2ae.mp3": {
+      "ids": [
+        "pg068_n0028",
+        "pg068_n0028_easy_read"
+      ],
+      "expectedLetter": "a",
+      "isolated": false,
+      "sha256": "86bb5ecb7105970a8c7bdf79d7cf01ca97793145c08459a164b78271b655d9ae",
+      "recognitionAttempts": [
+        {
+          "model": "base.en",
+          "text": "a. read aloud the following sentences or sign the words in the following sentences",
+          "fullRecognition": "a. read aloud the following sentences or sign the words in the following sentences",
+          "opening": "a",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": null
+        }
+      ],
+      "passed": true
+    },
+    "roman-daniel-4d46ea9da8973171.mp3": {
+      "ids": [
+        "pg069_n0046"
+      ],
+      "expectedLetter": "b",
+      "isolated": false,
+      "sha256": "85dabd4d26d5a08324b0c9ea74b0e6ba694f255092f52cbfbb95a2bb3029fce3",
+      "recognitionAttempts": [
+        {
+          "model": "base.en",
+          "text": "b. recital sign the following poem.",
+          "fullRecognition": "b. recital sign the following poem.",
+          "opening": "b",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": null
+        }
+      ],
+      "passed": true
+    },
+    "roman-daniel-836eb45f214d2874.mp3": {
+      "ids": [
+        "pg069_n0046_easy_read"
+      ],
+      "expectedLetter": "b",
+      "isolated": false,
+      "sha256": "09767b2298e7202d2285e67fda55e00e03fe45089a6497bc4204994be0f4866a",
+      "recognitionAttempts": [
+        {
+          "model": "base.en",
+          "text": "b. Recital sign the poem below.",
+          "fullRecognition": "b. Recital sign the poem below.",
+          "opening": "b",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": null
+        }
+      ],
+      "passed": true
+    },
+    "roman-daniel-074a92e5ff56933e.mp3": {
+      "ids": [
+        "pg069_n0038"
+      ],
+      "expectedLetter": "c",
+      "isolated": false,
+      "sha256": "a3c4e5d451f93571b810b9fcfdfd64fe0097c8ff55435719e6787f17d6852927",
+      "recognitionAttempts": [
+        {
+          "model": "base.en",
+          "text": "C. Read the following sentences.",
+          "fullRecognition": "C. Read the following sentences.",
+          "opening": "c",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": null
+        }
+      ],
+      "passed": true
+    },
+    "roman-daniel-0c1f73f3d61cd709.mp3": {
+      "ids": [
+        "pg069_n0038_easy_read"
+      ],
+      "expectedLetter": "c",
+      "isolated": false,
+      "sha256": "0864c019e145b42c5351501c3c75f2e7d992c120984462a38f81fcd017bfb51e",
+      "recognitionAttempts": [
+        {
+          "model": "base.en",
+          "text": "See. Read the sentences below.",
+          "fullRecognition": "See. Read the sentences below.",
+          "opening": "see",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": null
+        }
+      ],
+      "passed": true
+    },
+    "roman-daniel-3cd0a11d5f39e9d6.mp3": {
+      "ids": [
+        "pg071_n0015"
+      ],
+      "expectedLetter": "e",
+      "isolated": false,
+      "sha256": "a3c2e7019483ba1e72edd32aaddaa9d30ec8dc27d5a9ec5b7b5f36a93afba702",
+      "recognitionAttempts": [
+        {
+          "model": "base.en",
+          "text": "e. read the following sentences.",
+          "fullRecognition": "e. read the following sentences.",
+          "opening": "e",
+          "noRomanNumeralAnnouncement": true,
+          "contextVerified": true,
+          "recognitionContext": null
+        }
+      ],
+      "passed": true
+    }
+  }
+}

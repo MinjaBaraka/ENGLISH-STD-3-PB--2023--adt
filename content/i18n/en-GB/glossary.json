@@ -1,0 +1,2553 @@
+{
+  "action": {
+    "word": "action",
+    "definition": "something that a person or animal does",
+    "variations": [
+      "action",
+      "actions"
+    ],
+    "emoji": "🏃🙌"
+  },
+  "admitted": {
+    "word": "admitted",
+    "definition": "taken into hospital for treatment",
+    "variations": [
+      "admit",
+      "admits",
+      "admitting",
+      "admitted"
+    ],
+    "emoji": "🏥🛏️"
+  },
+  "ant": {
+    "word": "ant",
+    "definition": "a very small insect that lives in groups",
+    "variations": [
+      "ant",
+      "ants"
+    ],
+    "emoji": "🐜"
+  },
+  "antelope": {
+    "word": "antelope",
+    "definition": "a fast wild animal with long legs and horns",
+    "variations": [
+      "antelope",
+      "antelopes"
+    ],
+    "emoji": "🦌"
+  },
+  "apple": {
+    "word": "apple",
+    "definition": "a round fruit that is usually red, green, or yellow",
+    "variations": [
+      "apple",
+      "apples"
+    ],
+    "emoji": "🍎🍏"
+  },
+  "appropriate": {
+    "word": "appropriate",
+    "definition": "right or suitable for a situation",
+    "variations": [
+      "appropriate"
+    ],
+    "emoji": "✅👍"
+  },
+  "arrested": {
+    "word": "arrested",
+    "definition": "caught by the police because of a crime or suspected crime",
+    "variations": [
+      "arrest",
+      "arrests",
+      "arrested",
+      "arresting"
+    ],
+    "emoji": "👮⛓️"
+  },
+  "arrow": {
+    "word": "arrow",
+    "definition": "a thin pointed stick shot from a bow",
+    "variations": [
+      "arrow",
+      "arrows"
+    ],
+    "emoji": "🏹"
+  },
+  "attacker": {
+    "word": "attacker",
+    "definition": "a person or animal that tries to hurt another",
+    "variations": [
+      "attacker",
+      "attackers"
+    ],
+    "emoji": "⚠️👊"
+  },
+  "attend": {
+    "word": "attend",
+    "definition": "to go to a place such as school or a lesson",
+    "variations": [
+      "attend",
+      "attends",
+      "attending",
+      "attended"
+    ],
+    "emoji": "🏫🙋"
+  },
+  "banana": {
+    "word": "banana",
+    "definition": "a long curved yellow fruit",
+    "variations": [
+      "banana",
+      "bananas"
+    ],
+    "emoji": "🍌"
+  },
+  "basket": {
+    "word": "basket",
+    "definition": "a container made for carrying things",
+    "variations": [
+      "basket",
+      "baskets"
+    ],
+    "emoji": "🧺"
+  },
+  "bat": {
+    "word": "bat",
+    "definition": "a small flying animal that comes out mostly at night",
+    "variations": [
+      "bat",
+      "bats"
+    ],
+    "emoji": "🦇🌙"
+  },
+  "beak": {
+    "word": "beak",
+    "definition": "the hard pointed mouth of a bird",
+    "variations": [
+      "beak",
+      "beaks"
+    ],
+    "emoji": "🐦"
+  },
+  "beating": {
+    "word": "beating",
+    "definition": "hitting something again and again, often to make sound",
+    "variations": [
+      "beat",
+      "beats",
+      "beating"
+    ],
+    "emoji": "🥁🎶"
+  },
+  "bee": {
+    "word": "bee",
+    "definition": "a small insect that makes honey",
+    "variations": [
+      "bee",
+      "bees"
+    ],
+    "emoji": "🐝"
+  },
+  "belong": {
+    "word": "belong",
+    "definition": "to be owned by someone",
+    "variations": [
+      "belong",
+      "belongs",
+      "belonged",
+      "belonging"
+    ],
+    "emoji": "👤✅"
+  },
+  "belongings": {
+    "word": "belongings",
+    "definition": "the things that a person owns",
+    "variations": [
+      "belonging",
+      "belongings"
+    ],
+    "emoji": "🎒👕"
+  },
+  "bicycle": {
+    "word": "bicycle",
+    "definition": "a vehicle with two wheels that you ride by pedalling",
+    "variations": [
+      "bicycle",
+      "bicycles"
+    ],
+    "emoji": "🚲"
+  },
+  "bird": {
+    "word": "bird",
+    "definition": "an animal with feathers, wings and a beak",
+    "variations": [
+      "bird",
+      "birds"
+    ],
+    "emoji": "🐦🪶"
+  },
+  "blackboard": {
+    "word": "blackboard",
+    "definition": "a dark board in a classroom that teachers write on",
+    "variations": [
+      "blackboard",
+      "blackboards"
+    ],
+    "emoji": "⬛✍️"
+  },
+  "blind": {
+    "word": "blind",
+    "definition": "unable to see",
+    "variations": [
+      "blind",
+      "blinder",
+      "blindest"
+    ],
+    "emoji": "🙈"
+  },
+  "blink": {
+    "word": "blink",
+    "definition": "a very quick closing and opening of the eyes",
+    "variations": [
+      "blink",
+      "blinks",
+      "blinked",
+      "blinking"
+    ],
+    "emoji": "👁️"
+  },
+  "blouse": {
+    "word": "blouse",
+    "definition": "a shirt for a girl or woman",
+    "variations": [
+      "blouse",
+      "blouses"
+    ],
+    "emoji": "👚"
+  },
+  "bone": {
+    "word": "bone",
+    "definition": "the hard part inside the body of a person or animal",
+    "variations": [
+      "bone",
+      "bones"
+    ],
+    "emoji": "🦴"
+  },
+  "bowl": {
+    "word": "bowl",
+    "definition": "a round deep dish used for holding food",
+    "variations": [
+      "bowl",
+      "bowls"
+    ],
+    "emoji": "🥣"
+  },
+  "branch": {
+    "word": "branch",
+    "definition": "a part of a tree that grows out from the trunk",
+    "variations": [
+      "branch",
+      "branches"
+    ],
+    "emoji": "🌳"
+  },
+  "break": {
+    "word": "break",
+    "definition": "a short time to rest between work or lessons",
+    "variations": [
+      "break",
+      "breaks",
+      "lunch break",
+      "morning break"
+    ],
+    "emoji": "☕⏸️"
+  },
+  "breakfast": {
+    "word": "breakfast",
+    "definition": "the first meal of the day, eaten in the morning",
+    "variations": [
+      "breakfast",
+      "breakfasts"
+    ],
+    "emoji": "🍽️🌅"
+  },
+  "bribed": {
+    "word": "bribed",
+    "definition": "gave money or something valuable to make someone act unfairly",
+    "variations": [
+      "bribe",
+      "bribes",
+      "bribed",
+      "bribing"
+    ],
+    "emoji": "💵🤝⚠️"
+  },
+  "broke into": {
+    "word": "broke into",
+    "definition": "entered a place by force, usually to steal",
+    "variations": [
+      "break into",
+      "breaks into",
+      "broke into",
+      "broken into",
+      "breaking into"
+    ],
+    "emoji": "🚪⚠️"
+  },
+  "brush": {
+    "word": "brush",
+    "definition": "to clean with a brush",
+    "variations": [
+      "brush",
+      "brushes",
+      "brushing",
+      "brushed"
+    ],
+    "emoji": "🪥✨"
+  },
+  "bucket": {
+    "word": "bucket",
+    "definition": "an open container used for carrying water or other things",
+    "variations": [
+      "bucket",
+      "buckets"
+    ],
+    "emoji": "🪣"
+  },
+  "buffalo": {
+    "word": "buffalo",
+    "definition": "a large wild animal with horns",
+    "variations": [
+      "buffalo",
+      "buffaloes",
+      "buffalos"
+    ],
+    "emoji": "🐃"
+  },
+  "bull": {
+    "word": "bull",
+    "definition": "a male cow, usually big and strong",
+    "variations": [
+      "bull",
+      "bulls"
+    ],
+    "emoji": "🐂🐄"
+  },
+  "bunch": {
+    "word": "bunch",
+    "definition": "a group of things joined or held together, such as bananas",
+    "variations": [
+      "bunch",
+      "bunches"
+    ],
+    "emoji": "🍌🫶"
+  },
+  "burning": {
+    "word": "burning",
+    "definition": "on fire",
+    "variations": [
+      "burn",
+      "burns",
+      "burning",
+      "burned",
+      "burnt"
+    ],
+    "emoji": "🔥"
+  },
+  "butterfly": {
+    "word": "butterfly",
+    "definition": "an insect with large colourful wings",
+    "variations": [
+      "butterfly",
+      "butterflies"
+    ],
+    "emoji": "🦋"
+  },
+  "cabbage": {
+    "word": "cabbage",
+    "definition": "a round leafy vegetable",
+    "variations": [
+      "cabbage",
+      "cabbages"
+    ],
+    "emoji": "🥬"
+  },
+  "cactus": {
+    "word": "cactus",
+    "definition": "a plant that grows in dry places and has thick stems and spines",
+    "variations": [
+      "cactus",
+      "cacti",
+      "cactuses"
+    ],
+    "emoji": "🌵"
+  },
+  "calf": {
+    "word": "calf",
+    "definition": "a young cow or a young animal like a giraffe",
+    "variations": [
+      "calf",
+      "calves"
+    ],
+    "emoji": "🐄🦒"
+  },
+  "captain": {
+    "word": "captain",
+    "definition": "the leader of a team",
+    "variations": [
+      "captain",
+      "captains"
+    ],
+    "emoji": "🧑‍✈️🏆"
+  },
+  "carpenter": {
+    "word": "carpenter",
+    "definition": "a person whose job is making or repairing things made of wood",
+    "variations": [
+      "carpenter",
+      "carpenters"
+    ],
+    "emoji": "🪚🪵"
+  },
+  "carrot": {
+    "word": "carrot",
+    "definition": "a long orange vegetable that grows under the ground",
+    "variations": [
+      "carrot",
+      "carrots"
+    ],
+    "emoji": "🥕"
+  },
+  "cartoon": {
+    "word": "cartoon",
+    "definition": "a funny drawing or animated film story",
+    "variations": [
+      "cartoon",
+      "cartoons"
+    ],
+    "emoji": "📺😄"
+  },
+  "chapter": {
+    "word": "chapter",
+    "definition": "one main part of a book",
+    "variations": [
+      "chapter",
+      "chapters"
+    ],
+    "emoji": "📖"
+  },
+  "charged": {
+    "word": "charged",
+    "definition": "ran forward quickly to attack",
+    "variations": [
+      "charge",
+      "charges",
+      "charged",
+      "charging"
+    ],
+    "emoji": "🦁💨"
+  },
+  "chick": {
+    "word": "chick",
+    "definition": "a baby chicken",
+    "variations": [
+      "chick",
+      "chicks"
+    ],
+    "emoji": "🐥"
+  },
+  "classroom": {
+    "word": "classroom",
+    "definition": "a room where students learn",
+    "variations": [
+      "classroom",
+      "classrooms"
+    ],
+    "emoji": "🏫🪑"
+  },
+  "cleaning": {
+    "word": "cleaning",
+    "definition": "making something free from dirt",
+    "variations": [
+      "clean",
+      "cleans",
+      "cleaning",
+      "cleaned"
+    ],
+    "emoji": "🧼✨"
+  },
+  "comb": {
+    "word": "comb",
+    "definition": "to make hair neat using a comb",
+    "variations": [
+      "comb",
+      "combs",
+      "combed",
+      "combing"
+    ],
+    "emoji": "🪮"
+  },
+  "communication": {
+    "word": "communication",
+    "definition": "the act of sharing information with other people",
+    "variations": [
+      "communication",
+      "communications"
+    ],
+    "emoji": "💬📢"
+  },
+  "competencies": {
+    "word": "competencies",
+    "definition": "skills and abilities needed to do something well",
+    "variations": [
+      "competency",
+      "competencies"
+    ],
+    "emoji": "💡✅"
+  },
+  "competency": {
+    "word": "competency",
+    "definition": "an ability or skill to do something well",
+    "variations": [
+      "competency",
+      "competencies"
+    ],
+    "emoji": "✅🎯"
+  },
+  "competition": {
+    "word": "competition",
+    "definition": "an event where people or teams try to win",
+    "variations": [
+      "competition",
+      "competitions"
+    ],
+    "emoji": "🏆🏃"
+  },
+  "complain": {
+    "word": "complain",
+    "definition": "to say that you are not happy about something",
+    "variations": [
+      "complain",
+      "complains",
+      "complained",
+      "complaining",
+      "complaint"
+    ],
+    "emoji": "😟🗣️"
+  },
+  "compound": {
+    "word": "compound",
+    "definition": "the open area around a house or school",
+    "variations": [
+      "compound",
+      "compounds"
+    ],
+    "emoji": "🏫🌳"
+  },
+  "connect": {
+    "word": "connect",
+    "definition": "to join ideas or things together",
+    "variations": [
+      "connect",
+      "connects",
+      "connecting",
+      "connected"
+    ],
+    "emoji": "🔗➡️"
+  },
+  "construct": {
+    "word": "construct",
+    "definition": "to make or form something, such as a sentence",
+    "variations": [
+      "construct",
+      "constructs",
+      "constructed",
+      "constructing"
+    ],
+    "emoji": "🛠️✍️"
+  },
+  "cooking": {
+    "word": "cooking",
+    "definition": "preparing food with heat",
+    "variations": [
+      "cook",
+      "cooks",
+      "cooking",
+      "cooked"
+    ],
+    "emoji": "🍲👩‍🍳"
+  },
+  "corruption": {
+    "word": "corruption",
+    "definition": "dishonest behaviour, especially when someone uses power or money in a wrong way",
+    "variations": [
+      "corruption",
+      "corrupt"
+    ],
+    "emoji": "💰⚖️🚫"
+  },
+  "cost": {
+    "word": "cost",
+    "definition": "to have a price; to need a certain amount of money to buy",
+    "variations": [
+      "cost",
+      "costs"
+    ],
+    "emoji": "💰🏷️"
+  },
+  "crack": {
+    "word": "crack",
+    "definition": "to break something hard so that it opens",
+    "variations": [
+      "crack",
+      "cracks",
+      "cracked",
+      "cracking"
+    ],
+    "emoji": "🥚💥"
+  },
+  "crow": {
+    "word": "crow",
+    "definition": "a black bird with a loud call",
+    "variations": [
+      "crow",
+      "crows"
+    ],
+    "emoji": "🐦⚫"
+  },
+  "daily routine": {
+    "word": "daily routine",
+    "definition": "the things a person usually does every day",
+    "variations": [
+      "daily routine",
+      "daily routines"
+    ],
+    "emoji": "📅🔁"
+  },
+  "dancing": {
+    "word": "dancing",
+    "definition": "moving your body to music",
+    "variations": [
+      "dance",
+      "dances",
+      "dancing",
+      "danced"
+    ],
+    "emoji": "💃🎶"
+  },
+  "defence": {
+    "word": "defence",
+    "definition": "protection against attack or danger",
+    "variations": [
+      "defence",
+      "defences"
+    ],
+    "emoji": "🛡️"
+  },
+  "delivery": {
+    "word": "delivery",
+    "definition": "the way something is spoken or presented",
+    "variations": [
+      "delivery",
+      "deliveries"
+    ],
+    "emoji": "🗣️🎤"
+  },
+  "describe": {
+    "word": "describe",
+    "definition": "to tell or explain what someone or something is like",
+    "variations": [
+      "describe",
+      "describes",
+      "describing",
+      "described"
+    ],
+    "emoji": "💬📝"
+  },
+  "differentiate": {
+    "word": "differentiate",
+    "definition": "to show or see the difference between things",
+    "variations": [
+      "differentiate",
+      "differentiates",
+      "differentiated",
+      "differentiating"
+    ],
+    "emoji": "↔️🧠"
+  },
+  "digging": {
+    "word": "digging",
+    "definition": "making a hole or turning soil with a tool",
+    "variations": [
+      "dig",
+      "digs",
+      "digging",
+      "dug"
+    ],
+    "emoji": "⛏️🌱"
+  },
+  "discharged": {
+    "word": "discharged",
+    "definition": "allowed to leave hospital after treatment",
+    "variations": [
+      "discharge",
+      "discharges",
+      "discharging",
+      "discharged"
+    ],
+    "emoji": "🏥✅"
+  },
+  "dismayed": {
+    "word": "dismayed",
+    "definition": "feeling worried, upset, or disappointed",
+    "variations": [
+      "dismay",
+      "dismayed",
+      "dismaying"
+    ],
+    "emoji": "😟🌧️"
+  },
+  "doctor": {
+    "word": "doctor",
+    "definition": "a person trained to treat sick or injured people",
+    "variations": [
+      "doctor",
+      "doctors"
+    ],
+    "emoji": "🩺👨‍⚕️👩‍⚕️"
+  },
+  "domestic chores": {
+    "word": "domestic chores",
+    "definition": "jobs you do at home, such as cleaning or washing",
+    "variations": [
+      "domestic chore",
+      "domestic chores",
+      "chore",
+      "chores"
+    ],
+    "emoji": "🧹🏠"
+  },
+  "donkey": {
+    "word": "donkey",
+    "definition": "an animal like a small horse, used for carrying things",
+    "variations": [
+      "donkey",
+      "donkeys"
+    ],
+    "emoji": "🫏"
+  },
+  "drone": {
+    "word": "drone",
+    "definition": "a small flying machine that has no pilot inside it",
+    "variations": [
+      "drone",
+      "drones"
+    ],
+    "emoji": "🚁"
+  },
+  "drum": {
+    "word": "drum",
+    "definition": "a musical instrument you hit to make sound",
+    "variations": [
+      "drum",
+      "drums"
+    ],
+    "emoji": "🥁🎵"
+  },
+  "duck": {
+    "word": "duck",
+    "definition": "a bird that can swim and has a flat beak",
+    "variations": [
+      "duck",
+      "ducks"
+    ],
+    "emoji": "🦆"
+  },
+  "eagle": {
+    "word": "eagle",
+    "definition": "a large bird with strong wings and sharp eyes",
+    "variations": [
+      "eagle",
+      "eagles"
+    ],
+    "emoji": "🦅"
+  },
+  "eggplant": {
+    "word": "eggplant",
+    "definition": "a purple vegetable with soft flesh inside",
+    "variations": [
+      "eggplant",
+      "eggplants"
+    ],
+    "emoji": "🍆"
+  },
+  "elephant": {
+    "word": "elephant",
+    "definition": "a very large animal with a trunk",
+    "variations": [
+      "elephant",
+      "elephants"
+    ],
+    "emoji": "🐘"
+  },
+  "enemy": {
+    "word": "enemy",
+    "definition": "someone or something that is against another person or thing",
+    "variations": [
+      "enemy",
+      "enemies"
+    ],
+    "emoji": "⚔️🚫"
+  },
+  "environment": {
+    "word": "environment",
+    "definition": "the natural world around us, including land, air, water, plants and animals",
+    "variations": [
+      "environment",
+      "environments"
+    ],
+    "emoji": "🌍🌿"
+  },
+  "every day": {
+    "word": "every day",
+    "definition": "on each day; daily",
+    "variations": [
+      "every day"
+    ],
+    "emoji": "📅☀️"
+  },
+  "every morning": {
+    "word": "every morning",
+    "definition": "on each morning",
+    "variations": [
+      "every morning"
+    ],
+    "emoji": "🌅"
+  },
+  "every week": {
+    "word": "every week",
+    "definition": "once each week",
+    "variations": [
+      "every week"
+    ],
+    "emoji": "📆"
+  },
+  "examine": {
+    "word": "examine",
+    "definition": "to look at something or someone carefully to check it",
+    "variations": [
+      "examine",
+      "examines",
+      "examining",
+      "examined"
+    ],
+    "emoji": "🔍🩺"
+  },
+  "exchange": {
+    "word": "exchange",
+    "definition": "to give something and receive something in return, or to take turns",
+    "variations": [
+      "exchange",
+      "exchanges",
+      "exchanging",
+      "exchanged"
+    ],
+    "emoji": "🔄🗣️"
+  },
+  "expensive": {
+    "word": "expensive",
+    "definition": "costing a lot of money",
+    "variations": [
+      "expensive"
+    ],
+    "emoji": "💸"
+  },
+  "experience": {
+    "word": "experience",
+    "definition": "something that happens to you and that you learn or feel from",
+    "variations": [
+      "experience",
+      "experiences"
+    ],
+    "emoji": "✨🧠"
+  },
+  "farm": {
+    "word": "farm",
+    "definition": "land where crops are grown or animals are kept",
+    "variations": [
+      "farm",
+      "farms"
+    ],
+    "emoji": "🚜🐄🌾"
+  },
+  "farmer": {
+    "word": "farmer",
+    "definition": "a person who grows crops or keeps animals",
+    "variations": [
+      "farmer",
+      "farmers"
+    ],
+    "emoji": "👨‍🌾🐄"
+  },
+  "feature": {
+    "word": "feature",
+    "definition": "an important part or quality of something",
+    "variations": [
+      "feature",
+      "features"
+    ],
+    "emoji": "⭐🧩"
+  },
+  "features": {
+    "word": "features",
+    "definition": "important parts or qualities of something",
+    "variations": [
+      "feature",
+      "features"
+    ],
+    "emoji": "🔍🧩"
+  },
+  "female": {
+    "word": "female",
+    "definition": "of the sex that can lay eggs or give birth",
+    "variations": [
+      "female",
+      "females"
+    ],
+    "emoji": "♀️🐔"
+  },
+  "fetch": {
+    "word": "fetch",
+    "definition": "to go and bring something back",
+    "variations": [
+      "fetch",
+      "fetches",
+      "fetched",
+      "fetching"
+    ],
+    "emoji": "🪵🚶"
+  },
+  "firewood": {
+    "word": "firewood",
+    "definition": "wood used for making a fire",
+    "variations": [
+      "firewood"
+    ],
+    "emoji": "🪵🔥"
+  },
+  "fix": {
+    "word": "fix",
+    "definition": "to repair something that is broken or not working properly",
+    "variations": [
+      "fix",
+      "fixes",
+      "fixing",
+      "fixed"
+    ],
+    "emoji": "🔧🛠️"
+  },
+  "flamingo": {
+    "word": "flamingo",
+    "definition": "a pink bird with long legs",
+    "variations": [
+      "flamingo",
+      "flamingos"
+    ],
+    "emoji": "🦩"
+  },
+  "foal": {
+    "word": "foal",
+    "definition": "a young horse",
+    "variations": [
+      "foal",
+      "foals"
+    ],
+    "emoji": "🐴"
+  },
+  "football": {
+    "word": "football",
+    "definition": "a game in which players kick a ball to score goals",
+    "variations": [
+      "football"
+    ],
+    "emoji": "⚽🥅"
+  },
+  "forbidden": {
+    "word": "forbidden",
+    "definition": "not allowed",
+    "variations": [
+      "forbid",
+      "forbids",
+      "forbidden",
+      "forbade"
+    ],
+    "emoji": "🚫⛔"
+  },
+  "fresh": {
+    "word": "fresh",
+    "definition": "new, clean, and good to eat or use",
+    "variations": [
+      "fresh",
+      "fresher",
+      "freshest"
+    ],
+    "emoji": "✨🥭"
+  },
+  "fruit": {
+    "word": "fruit",
+    "definition": "food that grows on trees or plants, such as mangoes or bananas",
+    "variations": [
+      "fruit",
+      "fruits"
+    ],
+    "emoji": "🍎🍌🥭"
+  },
+  "gather": {
+    "word": "gather",
+    "definition": "to come together in one place",
+    "variations": [
+      "gather",
+      "gathered",
+      "gathering",
+      "gathers"
+    ],
+    "emoji": "👥📍"
+  },
+  "Geography": {
+    "word": "Geography",
+    "definition": "the study of places, land, weather and people on Earth",
+    "variations": [
+      "Geography"
+    ],
+    "emoji": "🗺️🌍"
+  },
+  "giraffe": {
+    "word": "giraffe",
+    "definition": "a very tall animal with a long neck",
+    "variations": [
+      "giraffe",
+      "giraffes"
+    ],
+    "emoji": "🦒"
+  },
+  "goose": {
+    "word": "goose",
+    "definition": "a large water bird with a long neck",
+    "variations": [
+      "goose",
+      "geese"
+    ],
+    "emoji": "🪿"
+  },
+  "grandmother": {
+    "word": "grandmother",
+    "definition": "the mother of your mother or father",
+    "variations": [
+      "grandmother",
+      "grandmothers"
+    ],
+    "emoji": "👵❤️"
+  },
+  "grasshopper": {
+    "word": "grasshopper",
+    "definition": "an insect with long back legs for jumping",
+    "variations": [
+      "grasshopper",
+      "grasshoppers"
+    ],
+    "emoji": "🦗"
+  },
+  "group": {
+    "word": "group",
+    "definition": "a number of people or things together",
+    "variations": [
+      "group",
+      "groups"
+    ],
+    "emoji": "👥"
+  },
+  "hare": {
+    "word": "hare",
+    "definition": "an animal like a rabbit, but usually bigger with longer ears",
+    "variations": [
+      "hare",
+      "hares"
+    ],
+    "emoji": "🐇"
+  },
+  "healthy": {
+    "word": "healthy",
+    "definition": "well and not ill",
+    "variations": [
+      "healthy",
+      "healthier",
+      "healthiest"
+    ],
+    "emoji": "💪😊🍎"
+  },
+  "hen": {
+    "word": "hen",
+    "definition": "a female chicken",
+    "variations": [
+      "hen",
+      "hens"
+    ],
+    "emoji": "🐔"
+  },
+  "hind leg": {
+    "word": "hind leg",
+    "definition": "a back leg of an animal",
+    "variations": [
+      "hind leg",
+      "hind legs"
+    ],
+    "emoji": "🦵🐾"
+  },
+  "hospital": {
+    "word": "hospital",
+    "definition": "a place where sick or injured people go to get treatment",
+    "variations": [
+      "hospital",
+      "hospitals"
+    ],
+    "emoji": "🏥🩺"
+  },
+  "hungry": {
+    "word": "hungry",
+    "definition": "needing or wanting food",
+    "variations": [
+      "hungry"
+    ],
+    "emoji": "🍽️😋"
+  },
+  "hunt": {
+    "word": "hunt",
+    "definition": "to look for and catch animals or birds",
+    "variations": [
+      "hunt",
+      "hunts",
+      "hunting",
+      "hunted"
+    ],
+    "emoji": "🏹🐦"
+  },
+  "idea": {
+    "word": "idea",
+    "definition": "a thought or plan in your mind",
+    "variations": [
+      "idea",
+      "ideas"
+    ],
+    "emoji": "💡🧠"
+  },
+  "incident": {
+    "word": "incident",
+    "definition": "an event or something that happened, especially an unusual one",
+    "variations": [
+      "incident",
+      "incidents"
+    ],
+    "emoji": "⚠️"
+  },
+  "injury": {
+    "word": "injury",
+    "definition": "harm or damage done to the body",
+    "variations": [
+      "injury",
+      "injuries"
+    ],
+    "emoji": "🤕"
+  },
+  "insect": {
+    "word": "insect",
+    "definition": "a very small animal with six legs, such as an ant or a butterfly",
+    "variations": [
+      "insect",
+      "insects"
+    ],
+    "emoji": "🐜🦋"
+  },
+  "interview": {
+    "word": "interview",
+    "definition": "a meeting where one person asks questions and another answers them",
+    "variations": [
+      "interview",
+      "interviews",
+      "interviewed",
+      "interviewing"
+    ],
+    "emoji": "🎤🗣️"
+  },
+  "intonation": {
+    "word": "intonation",
+    "definition": "the rise and fall of the voice when speaking",
+    "variations": [
+      "intonation",
+      "intonations"
+    ],
+    "emoji": "🎵🗣️"
+  },
+  "justice": {
+    "word": "justice",
+    "definition": "fair treatment and doing what is right according to the law",
+    "variations": [
+      "justice"
+    ],
+    "emoji": "⚖️"
+  },
+  "kitchen": {
+    "word": "kitchen",
+    "definition": "a room where food is cooked",
+    "variations": [
+      "kitchen",
+      "kitchens"
+    ],
+    "emoji": "🍳🏠"
+  },
+  "laptop": {
+    "word": "laptop",
+    "definition": "a small portable computer",
+    "variations": [
+      "laptop",
+      "laptops"
+    ],
+    "emoji": "💻"
+  },
+  "lemon": {
+    "word": "lemon",
+    "definition": "a yellow fruit with a sour taste",
+    "variations": [
+      "lemon",
+      "lemons"
+    ],
+    "emoji": "🍋"
+  },
+  "lesson": {
+    "word": "lesson",
+    "definition": "a time when students learn about a subject",
+    "variations": [
+      "lesson",
+      "lessons"
+    ],
+    "emoji": "📚🏫"
+  },
+  "lion": {
+    "word": "lion",
+    "definition": "a large wild cat with a powerful body",
+    "variations": [
+      "lion",
+      "lions"
+    ],
+    "emoji": "🦁"
+  },
+  "listen": {
+    "word": "listen",
+    "definition": "to pay attention to sounds or to what someone is saying",
+    "variations": [
+      "listen",
+      "listens",
+      "listening",
+      "listened"
+    ],
+    "emoji": "👂🎧"
+  },
+  "mango": {
+    "word": "mango",
+    "definition": "a sweet yellow or orange fruit",
+    "variations": [
+      "mango",
+      "mangoes"
+    ],
+    "emoji": "🥭"
+  },
+  "millipede": {
+    "word": "millipede",
+    "definition": "a small animal with a long body and many legs",
+    "variations": [
+      "millipede",
+      "millipedes"
+    ],
+    "emoji": "🐛🦵"
+  },
+  "misplace": {
+    "word": "misplace",
+    "definition": "to put something in the wrong place and not find it easily",
+    "variations": [
+      "misplace",
+      "misplaces",
+      "misplaced",
+      "misplacing"
+    ],
+    "emoji": "🔍📚"
+  },
+  "moment": {
+    "word": "moment",
+    "definition": "a very short time; now",
+    "variations": [
+      "moment",
+      "moments"
+    ],
+    "emoji": "⏰✨"
+  },
+  "monkey": {
+    "word": "monkey",
+    "definition": "an animal that can climb trees and has a long tail",
+    "variations": [
+      "monkey",
+      "monkeys"
+    ],
+    "emoji": "🐒"
+  },
+  "mopping": {
+    "word": "mopping",
+    "definition": "cleaning a floor with a mop",
+    "variations": [
+      "mop",
+      "mops",
+      "mopping",
+      "mopped"
+    ],
+    "emoji": "🪣🧽"
+  },
+  "mounted": {
+    "word": "mounted",
+    "definition": "fixed something onto another thing",
+    "variations": [
+      "mount",
+      "mounts",
+      "mounted",
+      "mounting"
+    ],
+    "emoji": "🔧📷"
+  },
+  "multi-syllable": {
+    "word": "multi-syllable",
+    "definition": "having more than one syllable or beat when spoken",
+    "variations": [
+      "multi-syllable",
+      "multi-syllable words",
+      "multisyllabic"
+    ],
+    "emoji": "🗣️🔤"
+  },
+  "name": {
+    "word": "name",
+    "definition": "to say what a person, animal, or thing is called",
+    "variations": [
+      "name",
+      "names",
+      "naming",
+      "named"
+    ],
+    "emoji": "🏷️🗣️"
+  },
+  "narrated": {
+    "word": "narrated",
+    "definition": "told a story or described what happened",
+    "variations": [
+      "narrate",
+      "narrates",
+      "narrated",
+      "narrating"
+    ],
+    "emoji": "🗣️📖"
+  },
+  "national park": {
+    "word": "national park",
+    "definition": "a large protected area where animals and plants live safely",
+    "variations": [
+      "national park",
+      "national parks"
+    ],
+    "emoji": "🏞️🦓"
+  },
+  "neck": {
+    "word": "neck",
+    "definition": "the part of the body between the head and the shoulders",
+    "variations": [
+      "neck",
+      "necks"
+    ],
+    "emoji": "🦒🧍"
+  },
+  "neighbour": {
+    "word": "neighbour",
+    "definition": "a person who lives near another person",
+    "variations": [
+      "neighbour",
+      "neighbours"
+    ],
+    "emoji": "🏠👋"
+  },
+  "netball": {
+    "word": "netball",
+    "definition": "a team game played with a ball and a hoop",
+    "variations": [
+      "netball"
+    ],
+    "emoji": "🏐⛹️"
+  },
+  "noticed": {
+    "word": "noticed",
+    "definition": "saw, heard, or became aware of something",
+    "variations": [
+      "notice",
+      "notices",
+      "noticed",
+      "noticing"
+    ],
+    "emoji": "👀💡"
+  },
+  "object": {
+    "word": "object",
+    "definition": "a thing that you can see or touch",
+    "variations": [
+      "object",
+      "objects"
+    ],
+    "emoji": "📦🧸"
+  },
+  "ongoing": {
+    "word": "ongoing",
+    "definition": "still happening; continuing now",
+    "variations": [
+      "ongoing"
+    ],
+    "emoji": "🔄⏳"
+  },
+  "onion": {
+    "word": "onion",
+    "definition": "a round vegetable with many layers and a strong smell",
+    "variations": [
+      "onion",
+      "onions"
+    ],
+    "emoji": "🧅"
+  },
+  "opening": {
+    "word": "opening",
+    "definition": "moving something so it is not closed",
+    "variations": [
+      "open",
+      "opens",
+      "opening",
+      "opened"
+    ],
+    "emoji": "🚪📖"
+  },
+  "orange": {
+    "word": "orange",
+    "definition": "a round juicy fruit with orange skin",
+    "variations": [
+      "orange",
+      "oranges"
+    ],
+    "emoji": "🍊"
+  },
+  "ostrich": {
+    "word": "ostrich",
+    "definition": "a very large bird that cannot fly",
+    "variations": [
+      "ostrich",
+      "ostriches"
+    ],
+    "emoji": "🪶🐦"
+  },
+  "owl": {
+    "word": "owl",
+    "definition": "a bird that usually hunts at night",
+    "variations": [
+      "owl",
+      "owls"
+    ],
+    "emoji": "🦉"
+  },
+  "papaya": {
+    "word": "papaya",
+    "definition": "a large soft fruit with orange flesh and black seeds",
+    "variations": [
+      "papaya",
+      "papayas"
+    ],
+    "emoji": "🍈🥭"
+  },
+  "parade": {
+    "word": "parade",
+    "definition": "a group of people moving or standing together in an organised way",
+    "variations": [
+      "parade",
+      "parades",
+      "closing parade"
+    ],
+    "emoji": "🎺🚶"
+  },
+  "participate": {
+    "word": "participate",
+    "definition": "to take part in an activity",
+    "variations": [
+      "participate",
+      "participates",
+      "participating",
+      "participated"
+    ],
+    "emoji": "🤝⚽"
+  },
+  "passage": {
+    "word": "passage",
+    "definition": "a short piece of writing to read",
+    "variations": [
+      "passage",
+      "passages"
+    ],
+    "emoji": "📖📝"
+  },
+  "patients": {
+    "word": "patients",
+    "definition": "people who are receiving medical care or treatment",
+    "variations": [
+      "patient",
+      "patients"
+    ],
+    "emoji": "🏥🩺"
+  },
+  "peck": {
+    "word": "peck",
+    "definition": "to hit or pick with a bird’s beak",
+    "variations": [
+      "peck",
+      "pecks",
+      "pecked",
+      "pecking"
+    ],
+    "emoji": "🐔👉"
+  },
+  "pencil": {
+    "word": "pencil",
+    "definition": "a tool used for writing or drawing",
+    "variations": [
+      "pencil",
+      "pencils"
+    ],
+    "emoji": "✏️"
+  },
+  "period": {
+    "word": "period",
+    "definition": "a set time for one lesson at school",
+    "variations": [
+      "period",
+      "periods"
+    ],
+    "emoji": "⏰📚"
+  },
+  "personal pronoun": {
+    "word": "personal pronoun",
+    "definition": "a word like I, you, he, she, it, we or they that is used instead of a noun",
+    "variations": [
+      "personal pronoun",
+      "personal pronouns"
+    ],
+    "emoji": "📝👤"
+  },
+  "pick": {
+    "word": "pick",
+    "definition": "to take something from where it is growing or lying",
+    "variations": [
+      "pick",
+      "picks",
+      "picking",
+      "picked"
+    ],
+    "emoji": "🖐️🥭"
+  },
+  "pineapple": {
+    "word": "pineapple",
+    "definition": "a large tropical fruit with rough skin and sweet yellow flesh",
+    "variations": [
+      "pineapple",
+      "pineapples"
+    ],
+    "emoji": "🍍"
+  },
+  "pinned": {
+    "word": "pinned",
+    "definition": "fixed or placed something firmly in one place",
+    "variations": [
+      "pin",
+      "pins",
+      "pinned",
+      "pinning"
+    ],
+    "emoji": "📌"
+  },
+  "plait": {
+    "word": "plait",
+    "definition": "to twist or weave hair into strands",
+    "variations": [
+      "plait",
+      "plaits",
+      "plaited",
+      "plaiting"
+    ],
+    "emoji": "🧑‍🦱"
+  },
+  "plant": {
+    "word": "plant",
+    "definition": "a living thing that grows in soil, like a flower or tree",
+    "variations": [
+      "plant",
+      "plants"
+    ],
+    "emoji": "🌱🪴"
+  },
+  "playground": {
+    "word": "playground",
+    "definition": "an outdoor place where children play or do activities",
+    "variations": [
+      "playground",
+      "playgrounds"
+    ],
+    "emoji": "🏫⚽🛝"
+  },
+  "plural": {
+    "word": "plural",
+    "definition": "meaning more than one person, animal or thing",
+    "variations": [
+      "plural",
+      "plurals"
+    ],
+    "emoji": "🔢➕"
+  },
+  "policeman": {
+    "word": "policeman",
+    "definition": "a male police officer",
+    "variations": [
+      "policeman",
+      "policemen"
+    ],
+    "emoji": "👮🚓"
+  },
+  "possess": {
+    "word": "possess",
+    "definition": "to have or own something",
+    "variations": [
+      "possess",
+      "possesses",
+      "possessed",
+      "possessing"
+    ],
+    "emoji": "✋📘"
+  },
+  "possession": {
+    "word": "possession",
+    "definition": "something that belongs to someone, or the state of owning something",
+    "variations": [
+      "possession",
+      "possessions"
+    ],
+    "emoji": "👜🙋"
+  },
+  "poultry farm": {
+    "word": "poultry farm",
+    "definition": "a place where people keep chickens and other birds for eggs or meat",
+    "variations": [
+      "poultry farm",
+      "poultry farms"
+    ],
+    "emoji": "🐔🥚"
+  },
+  "predators": {
+    "word": "predators",
+    "definition": "animals that hunt and eat other animals",
+    "variations": [
+      "predator",
+      "predators"
+    ],
+    "emoji": "🦅🦊🐍"
+  },
+  "pretended": {
+    "word": "pretended",
+    "definition": "acted as if something was true when it was not",
+    "variations": [
+      "pretend",
+      "pretends",
+      "pretended",
+      "pretending"
+    ],
+    "emoji": "🎭🤥"
+  },
+  "pronoun": {
+    "word": "pronoun",
+    "definition": "a word used instead of a noun, such as he, she, or they",
+    "variations": [
+      "pronoun",
+      "pronouns"
+    ],
+    "emoji": "🔤💬"
+  },
+  "pronounce": {
+    "word": "pronounce",
+    "definition": "to say a word correctly",
+    "variations": [
+      "pronounce",
+      "pronounces",
+      "pronouncing",
+      "pronounced"
+    ],
+    "emoji": "🗣️🔊"
+  },
+  "pronunciation": {
+    "word": "pronunciation",
+    "definition": "the way a word is said",
+    "variations": [
+      "pronunciation",
+      "pronunciations"
+    ],
+    "emoji": "🗣️🔊"
+  },
+  "proud": {
+    "word": "proud",
+    "definition": "feeling very pleased with yourself, sometimes too much",
+    "variations": [
+      "proud",
+      "prouder",
+      "proudest",
+      "pride"
+    ],
+    "emoji": "😌🌹"
+  },
+  "pumpkin": {
+    "word": "pumpkin",
+    "definition": "a large round vegetable with hard skin and soft flesh inside",
+    "variations": [
+      "pumpkin",
+      "pumpkins"
+    ],
+    "emoji": "🎃🥬"
+  },
+  "pupil": {
+    "word": "pupil",
+    "definition": "a child who is learning at school",
+    "variations": [
+      "pupil",
+      "pupils"
+    ],
+    "emoji": "🧒📘"
+  },
+  "queue": {
+    "word": "queue",
+    "definition": "a line of people waiting for something",
+    "variations": [
+      "queue",
+      "queues",
+      "queued",
+      "queuing"
+    ],
+    "emoji": "🧍🧍‍♀️➡️"
+  },
+  "rabbit": {
+    "word": "rabbit",
+    "definition": "a small animal with long ears and strong back legs",
+    "variations": [
+      "rabbit",
+      "rabbits"
+    ],
+    "emoji": "🐇"
+  },
+  "rat": {
+    "word": "rat",
+    "definition": "a small animal with a long tail, like a large mouse",
+    "variations": [
+      "rat",
+      "rats"
+    ],
+    "emoji": "🐀"
+  },
+  "razor-blade": {
+    "word": "razor-blade",
+    "definition": "a very sharp thin piece of metal used for shaving or cutting",
+    "variations": [
+      "razor-blade",
+      "razor-blades",
+      "razor blade",
+      "razor blades"
+    ],
+    "emoji": "🪒⚠️"
+  },
+  "read": {
+    "word": "read",
+    "definition": "to look at and understand written words",
+    "variations": [
+      "read",
+      "reads",
+      "reading"
+    ],
+    "emoji": "📖👀"
+  },
+  "reading": {
+    "word": "reading",
+    "definition": "looking at words and understanding them",
+    "variations": [
+      "read",
+      "reads",
+      "reading"
+    ],
+    "emoji": "📖👀"
+  },
+  "recite": {
+    "word": "recite",
+    "definition": "to say something aloud from memory or with practice",
+    "variations": [
+      "recite",
+      "recites",
+      "recited",
+      "reciting"
+    ],
+    "emoji": "🗣️📖"
+  },
+  "regularly": {
+    "word": "regularly",
+    "definition": "again and again, following a usual pattern",
+    "variations": [
+      "regularly"
+    ],
+    "emoji": "⏰🔁"
+  },
+  "remote": {
+    "word": "remote",
+    "definition": "far away from towns or other places",
+    "variations": [
+      "remote"
+    ],
+    "emoji": "🏞️📍"
+  },
+  "replace": {
+    "word": "replace",
+    "definition": "to take the place of something else",
+    "variations": [
+      "replace",
+      "replaces",
+      "replaced",
+      "replacing"
+    ],
+    "emoji": "🔁"
+  },
+  "report": {
+    "word": "report",
+    "definition": "to tell or write what you have seen or learned",
+    "variations": [
+      "report",
+      "reports",
+      "reported",
+      "reporting"
+    ],
+    "emoji": "📝🗣️"
+  },
+  "rich": {
+    "word": "rich",
+    "definition": "having a lot of money or valuable things",
+    "variations": [
+      "rich",
+      "richer",
+      "richest"
+    ],
+    "emoji": "💰🏠"
+  },
+  "riding": {
+    "word": "riding",
+    "definition": "travelling on something like a bicycle",
+    "variations": [
+      "ride",
+      "rides",
+      "riding",
+      "rode"
+    ],
+    "emoji": "🚲🌟"
+  },
+  "ripe": {
+    "word": "ripe",
+    "definition": "ready to eat because it has fully grown and become sweet or soft",
+    "variations": [
+      "ripe",
+      "riper",
+      "ripest"
+    ],
+    "emoji": "🍌🥭"
+  },
+  "rope": {
+    "word": "rope",
+    "definition": "a thick strong cord made by twisting fibres together",
+    "variations": [
+      "rope",
+      "ropes"
+    ],
+    "emoji": "🪢"
+  },
+  "rose": {
+    "word": "rose",
+    "definition": "a flower with a sweet smell and often with thorns",
+    "variations": [
+      "rose",
+      "roses"
+    ],
+    "emoji": "🌹"
+  },
+  "routine": {
+    "word": "routine",
+    "definition": "something you do regularly, often in the same way each day",
+    "variations": [
+      "routine",
+      "routines"
+    ],
+    "emoji": "⏰📅"
+  },
+  "ruler": {
+    "word": "ruler",
+    "definition": "a straight tool used for measuring or drawing lines",
+    "variations": [
+      "ruler",
+      "rulers"
+    ],
+    "emoji": "📏"
+  },
+  "running": {
+    "word": "running",
+    "definition": "moving very fast on your feet",
+    "variations": [
+      "run",
+      "runs",
+      "running",
+      "ran"
+    ],
+    "emoji": "🏃💨"
+  },
+  "sailor": {
+    "word": "sailor",
+    "definition": "a person who works on or travels by boat or ship",
+    "variations": [
+      "sailor",
+      "sailors"
+    ],
+    "emoji": "⛵🧑‍✈️"
+  },
+  "scissors": {
+    "word": "scissors",
+    "definition": "a tool with two sharp blades used for cutting",
+    "variations": [
+      "scissors"
+    ],
+    "emoji": "✂️"
+  },
+  "scorer": {
+    "word": "scorer",
+    "definition": "a person who gets points or goals in a game",
+    "variations": [
+      "scorer",
+      "scorers"
+    ],
+    "emoji": "⚽🥅"
+  },
+  "searching": {
+    "word": "searching",
+    "definition": "looking carefully for someone or something",
+    "variations": [
+      "search",
+      "searches",
+      "searched",
+      "searching"
+    ],
+    "emoji": "🔍"
+  },
+  "sentence": {
+    "word": "sentence",
+    "definition": "a group of words that makes a complete meaning",
+    "variations": [
+      "sentence",
+      "sentences"
+    ],
+    "emoji": "✏️📄"
+  },
+  "shells": {
+    "word": "shells",
+    "definition": "hard outer coverings of eggs, nuts, or some animals",
+    "variations": [
+      "shell",
+      "shells"
+    ],
+    "emoji": "🥚🐚"
+  },
+  "shivered": {
+    "word": "shivered",
+    "definition": "shook because of fear or cold",
+    "variations": [
+      "shiver",
+      "shivers",
+      "shivered",
+      "shivering"
+    ],
+    "emoji": "🥶😨"
+  },
+  "siblings": {
+    "word": "siblings",
+    "definition": "brothers and sisters",
+    "variations": [
+      "sibling",
+      "siblings"
+    ],
+    "emoji": "👫"
+  },
+  "singing": {
+    "word": "singing",
+    "definition": "making music with your voice",
+    "variations": [
+      "sing",
+      "sings",
+      "singing",
+      "sang",
+      "sung"
+    ],
+    "emoji": "🎤🎵"
+  },
+  "singular": {
+    "word": "singular",
+    "definition": "meaning one person, animal or thing",
+    "variations": [
+      "singular"
+    ],
+    "emoji": "1️⃣"
+  },
+  "skin": {
+    "word": "skin",
+    "definition": "the outer covering of a person or animal's body",
+    "variations": [
+      "skin",
+      "skins"
+    ],
+    "emoji": "🧍🐾"
+  },
+  "smoke": {
+    "word": "smoke",
+    "definition": "the grey or black gas that rises when something burns",
+    "variations": [
+      "smoke",
+      "smokes"
+    ],
+    "emoji": "🔥💨"
+  },
+  "snarled": {
+    "word": "snarled",
+    "definition": "made a fierce angry sound, like an angry dog or lion",
+    "variations": [
+      "snarl",
+      "snarls",
+      "snarled",
+      "snarling"
+    ],
+    "emoji": "🦁😠"
+  },
+  "speak": {
+    "word": "speak",
+    "definition": "to say words with your voice",
+    "variations": [
+      "speak",
+      "speaks",
+      "speaking",
+      "spoke"
+    ],
+    "emoji": "🗣️💬"
+  },
+  "spectacles": {
+    "word": "spectacles",
+    "definition": "glasses that people wear to help them see",
+    "variations": [
+      "spectacle",
+      "spectacles"
+    ],
+    "emoji": "👓"
+  },
+  "spider": {
+    "word": "spider",
+    "definition": "a small animal with eight legs that makes webs",
+    "variations": [
+      "spider",
+      "spiders"
+    ],
+    "emoji": "🕷️🕸️"
+  },
+  "sports day": {
+    "word": "sports day",
+    "definition": "a school day when pupils play games and take part in sports",
+    "variations": [
+      "sports day",
+      "sports days"
+    ],
+    "emoji": "🏃⚽🏅"
+  },
+  "spot": {
+    "word": "spot",
+    "definition": "a small round mark or patch of colour",
+    "variations": [
+      "spot",
+      "spots"
+    ],
+    "emoji": "⚪🦒"
+  },
+  "stomach ache": {
+    "word": "stomach ache",
+    "definition": "pain in your stomach",
+    "variations": [
+      "stomach ache",
+      "stomach aches"
+    ],
+    "emoji": "🤒🫃"
+  },
+  "stove": {
+    "word": "stove",
+    "definition": "a piece of equipment used for cooking food",
+    "variations": [
+      "stove",
+      "stoves"
+    ],
+    "emoji": "🍳🔥"
+  },
+  "stress": {
+    "word": "stress",
+    "definition": "the extra force given to one part of a word when speaking",
+    "variations": [
+      "stress",
+      "stresses"
+    ],
+    "emoji": "🗣️🔤"
+  },
+  "stubborn": {
+    "word": "stubborn",
+    "definition": "not willing to change your mind or listen to others",
+    "variations": [
+      "stubborn"
+    ],
+    "emoji": "😤"
+  },
+  "studying": {
+    "word": "studying",
+    "definition": "spending time learning",
+    "variations": [
+      "study",
+      "studies",
+      "studying",
+      "studied"
+    ],
+    "emoji": "📚✏️"
+  },
+  "surprised": {
+    "word": "surprised",
+    "definition": "feeling shocked because something unexpected happened",
+    "variations": [
+      "surprised",
+      "surprise",
+      "surprises",
+      "surprising"
+    ],
+    "emoji": "😮✨"
+  },
+  "survive": {
+    "word": "survive",
+    "definition": "to stay alive",
+    "variations": [
+      "survive",
+      "survives",
+      "survived",
+      "surviving"
+    ],
+    "emoji": "💪🌿"
+  },
+  "sweep": {
+    "word": "sweep",
+    "definition": "to clean the floor or ground with a broom",
+    "variations": [
+      "sweep",
+      "sweeps",
+      "swept",
+      "sweeping"
+    ],
+    "emoji": "🧹"
+  },
+  "sweeping": {
+    "word": "sweeping",
+    "definition": "cleaning a floor or ground with a broom",
+    "variations": [
+      "sweep",
+      "sweeps",
+      "sweeping",
+      "swept"
+    ],
+    "emoji": "🧹🏠"
+  },
+  "sweet": {
+    "word": "sweet",
+    "definition": "having a sugary taste",
+    "variations": [
+      "sweet",
+      "sweeter",
+      "sweetest"
+    ],
+    "emoji": "🍊😋"
+  },
+  "swimming": {
+    "word": "swimming",
+    "definition": "moving through water using your body",
+    "variations": [
+      "swim",
+      "swims",
+      "swimming",
+      "swam"
+    ],
+    "emoji": "🏊💦"
+  },
+  "syllable": {
+    "word": "syllable",
+    "definition": "a beat or part of a word when you say it",
+    "variations": [
+      "syllable",
+      "syllables"
+    ],
+    "emoji": "🔤🎵"
+  },
+  "tail": {
+    "word": "tail",
+    "definition": "the long part at the back of an animal's body",
+    "variations": [
+      "tail",
+      "tails"
+    ],
+    "emoji": "🐒🐄"
+  },
+  "teaching": {
+    "word": "teaching",
+    "definition": "showing someone how to learn or do something",
+    "variations": [
+      "teach",
+      "teaches",
+      "teaching",
+      "taught"
+    ],
+    "emoji": "👩‍🏫📘"
+  },
+  "team": {
+    "word": "team",
+    "definition": "a group of people who play or work together",
+    "variations": [
+      "team",
+      "teams"
+    ],
+    "emoji": "👥🏅"
+  },
+  "term": {
+    "word": "term",
+    "definition": "one of the school time periods in a year",
+    "variations": [
+      "term",
+      "terms"
+    ],
+    "emoji": "📚🏫"
+  },
+  "tomato": {
+    "word": "tomato",
+    "definition": "a soft red fruit often used as a vegetable in cooking",
+    "variations": [
+      "tomato",
+      "tomatoes"
+    ],
+    "emoji": "🍅"
+  },
+  "toothbrush": {
+    "word": "toothbrush",
+    "definition": "a small brush used for cleaning teeth",
+    "variations": [
+      "toothbrush",
+      "toothbrushes"
+    ],
+    "emoji": "🪥😁"
+  },
+  "torch": {
+    "word": "torch",
+    "definition": "a small light that you carry in your hand",
+    "variations": [
+      "torch",
+      "torches"
+    ],
+    "emoji": "🔦"
+  },
+  "tough": {
+    "word": "tough",
+    "definition": "difficult or hard to do",
+    "variations": [
+      "tough"
+    ],
+    "emoji": "💪😓"
+  },
+  "trip": {
+    "word": "trip",
+    "definition": "a journey to a place",
+    "variations": [
+      "trip",
+      "trips"
+    ],
+    "emoji": "🧳🚌"
+  },
+  "trousers": {
+    "word": "trousers",
+    "definition": "clothes that cover the legs separately from the waist to the ankles",
+    "variations": [
+      "trouser",
+      "trousers"
+    ],
+    "emoji": "👖"
+  },
+  "tsetse fly": {
+    "word": "tsetse fly",
+    "definition": "a biting fly found in Africa",
+    "variations": [
+      "tsetse fly",
+      "tsetse flies"
+    ],
+    "emoji": "🪰"
+  },
+  "typical": {
+    "word": "typical",
+    "definition": "usual or normal for a person, thing, or situation",
+    "variations": [
+      "typical"
+    ],
+    "emoji": "📝🔄"
+  },
+  "ugali": {
+    "word": "ugali",
+    "definition": "a thick food made from maize flour and water",
+    "variations": [
+      "ugali"
+    ],
+    "emoji": "🥣🌽"
+  },
+  "umbrella": {
+    "word": "umbrella",
+    "definition": "an object you use to protect yourself from rain or sun",
+    "variations": [
+      "umbrella",
+      "umbrellas"
+    ],
+    "emoji": "☂️🌧️"
+  },
+  "uncle": {
+    "word": "uncle",
+    "definition": "the brother of your mother or father, or the husband of your aunt",
+    "variations": [
+      "uncle",
+      "uncles"
+    ],
+    "emoji": "👨🏠"
+  },
+  "uniform": {
+    "word": "uniform",
+    "definition": "special clothes worn by members of a school or group",
+    "variations": [
+      "uniform",
+      "uniforms"
+    ],
+    "emoji": "👕🏫"
+  },
+  "verb": {
+    "word": "verb",
+    "definition": "a word that shows an action or a state, like run or eat",
+    "variations": [
+      "verb",
+      "verbs"
+    ],
+    "emoji": "📝🏃"
+  },
+  "village": {
+    "word": "village",
+    "definition": "a small place where people live, usually smaller than a town",
+    "variations": [
+      "village",
+      "villages"
+    ],
+    "emoji": "🏡🌳"
+  },
+  "visit": {
+    "word": "visit",
+    "definition": "to go and see a person or a place for a short time",
+    "variations": [
+      "visit",
+      "visits",
+      "visiting",
+      "visited"
+    ],
+    "emoji": "🚶🏠"
+  },
+  "vocabulary": {
+    "word": "vocabulary",
+    "definition": "all the words a person knows or uses in a language",
+    "variations": [
+      "vocabulary",
+      "vocabularies"
+    ],
+    "emoji": "📚🔤"
+  },
+  "vowel": {
+    "word": "vowel",
+    "definition": "a speech sound or letter like a, e, i, o, u",
+    "variations": [
+      "vowel",
+      "vowels"
+    ],
+    "emoji": "🔠🗣️"
+  },
+  "vowels": {
+    "word": "vowels",
+    "definition": "speech sounds made without blocking the air, like a, e, i, o, u",
+    "variations": [
+      "vowel",
+      "vowels"
+    ],
+    "emoji": "🔤"
+  },
+  "wake up": {
+    "word": "wake up",
+    "definition": "to stop sleeping",
+    "variations": [
+      "wake up",
+      "wakes up",
+      "waking up",
+      "woke up"
+    ],
+    "emoji": "🌅⏰"
+  },
+  "walking stick": {
+    "word": "walking stick",
+    "definition": "a stick used to help a person walk",
+    "variations": [
+      "walking stick",
+      "walking sticks"
+    ],
+    "emoji": "🦯"
+  },
+  "washing": {
+    "word": "washing",
+    "definition": "cleaning something with water and often soap",
+    "variations": [
+      "wash",
+      "washes",
+      "washing",
+      "washed"
+    ],
+    "emoji": "🧼💧"
+  },
+  "wasp": {
+    "word": "wasp",
+    "definition": "an insect like a bee that can sting",
+    "variations": [
+      "wasp",
+      "wasps"
+    ],
+    "emoji": "🐝⚠️"
+  },
+  "watching": {
+    "word": "watching",
+    "definition": "looking at something carefully for some time",
+    "variations": [
+      "watch",
+      "watches",
+      "watching",
+      "watched"
+    ],
+    "emoji": "👀📺"
+  },
+  "watering": {
+    "word": "watering",
+    "definition": "pouring water on plants",
+    "variations": [
+      "water",
+      "waters",
+      "watering",
+      "watered"
+    ],
+    "emoji": "💧🌷"
+  },
+  "watermelon": {
+    "word": "watermelon",
+    "definition": "a large fruit with green skin and soft red inside",
+    "variations": [
+      "watermelon",
+      "watermelons"
+    ],
+    "emoji": "🍉"
+  },
+  "weigh": {
+    "word": "weigh",
+    "definition": "to measure how heavy something is",
+    "variations": [
+      "weigh",
+      "weighs",
+      "weighed",
+      "weighing"
+    ],
+    "emoji": "⚖️"
+  },
+  "wheelbarrow": {
+    "word": "wheelbarrow",
+    "definition": "a small cart with one wheel, used for carrying things",
+    "variations": [
+      "wheelbarrow",
+      "wheelbarrows"
+    ],
+    "emoji": "🛒🛞"
+  },
+  "wild": {
+    "word": "wild",
+    "definition": "a natural place where animals live freely and are not controlled by people",
+    "variations": [
+      "wild"
+    ],
+    "emoji": "🌿🦁"
+  },
+  "window": {
+    "word": "window",
+    "definition": "an opening in a wall or vehicle that lets in light and air",
+    "variations": [
+      "window",
+      "windows"
+    ],
+    "emoji": "🪟"
+  },
+  "woodpecker": {
+    "word": "woodpecker",
+    "definition": "a bird that hits tree trunks with its beak",
+    "variations": [
+      "woodpecker",
+      "woodpeckers"
+    ],
+    "emoji": "🐦🌳"
+  },
+  "write": {
+    "word": "write",
+    "definition": "to make letters or words on paper or another surface",
+    "variations": [
+      "write",
+      "writes",
+      "writing",
+      "wrote",
+      "written"
+    ],
+    "emoji": "✍️📝"
+  },
+  "zebra": {
+    "word": "zebra",
+    "definition": "an African animal with black and white stripes",
+    "variations": [
+      "zebra",
+      "zebras"
+    ],
+    "emoji": "🦓"
+  }
+}

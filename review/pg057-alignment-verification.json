@@ -1,0 +1,23 @@
+{
+  "date": "2026-09-10",
+  "bundleVersion": "45",
+  "sourceNote": 98,
+  "section": "pg057_sec001",
+  "textId": "pg057_n0002",
+  "change": "Explicit left alignment on the instruction container, retained across translation and narration word wrapping.",
+  "desktop": {
+    "width": 1280,
+    "instructionLeft": 192,
+    "sectionLeft": 192,
+    "textAlign": "left",
+    "narrationWordDisplay": "inline"
+  },
+  "mobileBothReadingModes": {
+    "width": 390,
+    "instructionLeft": 16,
+    "sectionLeft": 16,
+    "textAlign": "left",
+    "scrollWidth": 390
+  },
+  "offlinePageMatchesDisk": true
+}

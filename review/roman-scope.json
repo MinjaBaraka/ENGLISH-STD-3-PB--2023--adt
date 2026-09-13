@@ -1,0 +1,2776 @@
+{
+  "version": 1,
+  "voice": "Daniel",
+  "language": "en-GB",
+  "scannedSections": 103,
+  "sections": [
+    "pg003_sec001",
+    "pg006_sec001",
+    "pg007_sec002",
+    "pg007_sec003",
+    "pg008_sec001",
+    "pg012_sec001",
+    "pg014_sec001",
+    "pg015_sec001",
+    "pg016_sec002",
+    "pg017_sec001",
+    "pg018_sec001",
+    "pg020_sec001",
+    "pg022_sec001",
+    "pg023_sec001",
+    "pg025_sec001",
+    "pg026_sec003",
+    "pg027_sec002",
+    "pg027_sec003",
+    "pg028_sec001",
+    "pg029_sec002",
+    "pg031_sec001",
+    "pg031_sec002",
+    "pg032_sec001",
+    "pg035_sec002",
+    "pg036_sec001",
+    "pg037_sec001",
+    "pg038_sec002",
+    "pg038_sec003",
+    "pg039_sec001",
+    "pg039_sec002",
+    "pg040_sec002",
+    "pg041_sec001",
+    "pg042_sec001",
+    "pg043_sec001",
+    "pg043_sec002",
+    "pg044_sec002",
+    "pg046_sec001",
+    "pg047_sec001",
+    "pg049_sec001",
+    "pg049_sec002",
+    "pg050_sec001",
+    "pg051_sec001",
+    "pg052_sec002",
+    "pg053_sec001",
+    "pg054_sec001",
+    "pg054_sec002",
+    "pg055_sec001",
+    "pg055_sec002",
+    "pg056_sec001",
+    "pg057_sec001",
+    "pg057_sec002",
+    "pg058_sec001",
+    "pg059_sec002",
+    "pg060_sec001",
+    "pg061_sec001",
+    "pg062_sec001",
+    "pg062_sec002",
+    "pg063_sec001",
+    "pg063_sec002",
+    "pg064_sec001",
+    "pg066_sec002",
+    "pg067_sec001",
+    "pg068_sec001",
+    "pg069_sec001",
+    "pg069_sec002",
+    "pg069_sec003",
+    "pg070_sec001",
+    "pg070_sec002",
+    "pg071_sec002"
+  ],
+  "textIds": [
+    "pg003_n0005_page",
+    "pg003_n0007_page",
+    "pg006_n0004",
+    "pg006_n0004_easy_read",
+    "pg006_n0005",
+    "pg006_n0005_easy_read",
+    "pg007_n0015",
+    "pg007_n0015_easy_read",
+    "pg007_n0016",
+    "pg007_n0016_easy_read",
+    "pg007_n0020",
+    "pg007_n0020_easy_read",
+    "pg008_n0011",
+    "pg008_n0011_easy_read",
+    "pg008_n0030",
+    "pg008_n0030_easy_read",
+    "pg012_n0010",
+    "pg012_n0010_easy_read",
+    "pg012_n0012",
+    "pg012_n0012_easy_read",
+    "pg012_n0013",
+    "pg012_n0013_easy_read",
+    "pg012_n0014",
+    "pg012_n0014_easy_read",
+    "pg012_n0015",
+    "pg012_n0015_easy_read",
+    "pg012_n0016",
+    "pg012_n0016_easy_read",
+    "pg012_n0017",
+    "pg012_n0017_easy_read",
+    "pg012_n0019",
+    "pg012_n0019_easy_read",
+    "pg012_n0020",
+    "pg012_n0020_easy_read",
+    "pg012_n0021",
+    "pg012_n0021_easy_read",
+    "pg012_n0022",
+    "pg012_n0022_easy_read",
+    "pg014_n0018",
+    "pg014_n0018_easy_read",
+    "pg014_n0021",
+    "pg014_n0021_easy_read",
+    "pg014_n0024",
+    "pg014_n0024_easy_read",
+    "pg014_n0027",
+    "pg014_n0027_easy_read",
+    "pg014_n0030",
+    "pg014_n0030_easy_read",
+    "pg014_n0033",
+    "pg014_n0033_easy_read",
+    "pg014_n0036",
+    "pg014_n0036_easy_read",
+    "pg015_n0006",
+    "pg015_n0006_easy_read",
+    "pg015_n0007",
+    "pg015_n0007_easy_read",
+    "pg015_n0008",
+    "pg015_n0008_easy_read",
+    "pg015_n0009",
+    "pg015_n0009_easy_read",
+    "pg015_n0010",
+    "pg015_n0010_easy_read",
+    "pg015_n0011",
+    "pg015_n0011_easy_read",
+    "pg016_n0016",
+    "pg016_n0016_easy_read",
+    "pg017_n0002",
+    "pg017_n0002_easy_read",
+    "pg017_n0013",
+    "pg017_n0013_easy_read",
+    "pg018_n0004",
+    "pg018_n0004_easy_read",
+    "pg020_n0006",
+    "pg020_n0006_easy_read",
+    "pg020_n0008",
+    "pg020_n0008_easy_read",
+    "pg022_n0001",
+    "pg022_n0001_easy_read",
+    "pg023_n0002",
+    "pg023_n0002_easy_read",
+    "pg023_n0004",
+    "pg023_n0004_easy_read",
+    "pg024_n0025",
+    "pg024_n0025_easy_read",
+    "pg024_n0028",
+    "pg024_n0028_easy_read",
+    "pg024_n0031",
+    "pg024_n0031_easy_read",
+    "pg024_n0034",
+    "pg024_n0034_easy_read",
+    "pg025_n0002",
+    "pg025_n0002_easy_read",
+    "pg025_n0004",
+    "pg025_n0004_easy_read",
+    "pg025_n0006",
+    "pg025_n0006_easy_read",
+    "pg025_n0008",
+    "pg025_n0008_easy_read",
+    "pg025_n0010",
+    "pg025_n0010_easy_read",
+    "pg025_n0012",
+    "pg025_n0012_easy_read",
+    "pg026_n0014",
+    "pg026_n0014_easy_read",
+    "pg027_n0013",
+    "pg027_n0029",
+    "pg028_n0008",
+    "pg028_n0008_easy_read",
+    "pg028_n0012",
+    "pg028_n0012_easy_read",
+    "pg028_n0016",
+    "pg028_n0016_easy_read",
+    "pg028_n0020",
+    "pg028_n0020_easy_read",
+    "pg028_n0024",
+    "pg028_n0024_easy_read",
+    "pg029_n0002",
+    "pg029_n0002_easy_read",
+    "pg029_n0005",
+    "pg029_n0005_easy_read",
+    "pg029_n0009",
+    "pg029_n0009_easy_read",
+    "pg029_n0013",
+    "pg029_n0013_easy_read",
+    "pg031_n0002",
+    "pg031_n0002_easy_read",
+    "pg031_n0005",
+    "pg031_n0005_easy_read",
+    "pg031_n0009",
+    "pg031_n0009_easy_read",
+    "pg031_n0013",
+    "pg031_n0013_easy_read",
+    "pg031_n0018",
+    "pg031_n0018_easy_read",
+    "pg031_n0028",
+    "pg031_n0028_easy_read",
+    "pg032_n0002",
+    "pg032_n0002_easy_read",
+    "pg032_n0004",
+    "pg035_n0018",
+    "pg035_n0018_easy_read",
+    "pg035_n0020",
+    "pg035_n0020_easy_read",
+    "pg035_n0021",
+    "pg035_n0021_easy_read",
+    "pg035_n0022",
+    "pg035_n0022_easy_read",
+    "pg035_n0023",
+    "pg035_n0023_easy_read",
+    "pg036_n0002",
+    "pg036_n0002_easy_read",
+    "pg037_n0009",
+    "pg037_n0009_easy_read",
+    "pg038_n0007",
+    "pg038_n0007_easy_read",
+    "pg038_n0010",
+    "pg038_n0010_easy_read",
+    "pg038_n0014",
+    "pg038_n0014_easy_read",
+    "pg038_n0018",
+    "pg038_n0018_easy_read",
+    "pg038_n0022",
+    "pg038_n0022_easy_read",
+    "pg038_n0025",
+    "pg039_n0002",
+    "pg039_n0002_easy_read",
+    "pg039_n0018",
+    "pg039_n0018_easy_read",
+    "pg042_n0023",
+    "pg042_n0023_easy_read",
+    "pg042_n0024",
+    "pg042_n0024_easy_read",
+    "pg042_n0025",
+    "pg042_n0025_easy_read",
+    "pg042_n0026",
+    "pg042_n0026_easy_read",
+    "pg042_n0027",
+    "pg042_n0027_easy_read",
+    "pg043_n0004",
+    "pg043_n0004_easy_read",
+    "pg043_n0034",
+    "pg043_n0034_easy_read",
+    "pg044_n0016",
+    "pg044_n0016_easy_read",
+    "pg044_n0027",
+    "pg044_n0027_easy_read",
+    "pg046_n0002",
+    "pg046_n0002_easy_read",
+    "pg047_n0002",
+    "pg047_n0002_easy_read",
+    "pg049_n0002",
+    "pg049_n0002_easy_read",
+    "pg049_n0026",
+    "pg049_n0026_easy_read",
+    "pg049_n0036",
+    "pg049_n0036_easy_read",
+    "pg050_n0010",
+    "pg050_n0010_easy_read",
+    "pg050_n0013",
+    "pg050_n0013_easy_read",
+    "pg050_n0016",
+    "pg050_n0016_easy_read",
+    "pg050_n0019",
+    "pg050_n0019_easy_read",
+    "pg050_n0022",
+    "pg050_n0022_easy_read",
+    "pg050_n0025",
+    "pg050_n0025_easy_read",
+    "pg050_n0028",
+    "pg050_n0028_easy_read",
+    "pg051_n0002",
+    "pg051_n0002_easy_read",
+    "pg051_n0006",
+    "pg051_n0006_easy_read",
+    "pg051_n0010",
+    "pg051_n0010_easy_read",
+    "pg051_n0014",
+    "pg051_n0014_easy_read",
+    "pg051_n0018",
+    "pg051_n0018_easy_read",
+    "pg052_n0009",
+    "pg052_n0009_easy_read",
+    "pg053_n0002",
+    "pg053_n0002_easy_read",
+    "pg053_n0007",
+    "pg053_n0007_easy_read",
+    "pg053_n0011",
+    "pg053_n0011_easy_read",
+    "pg053_n0015",
+    "pg053_n0015_easy_read",
+    "pg053_n0019",
+    "pg053_n0019_easy_read",
+    "pg053_n0031",
+    "pg053_n0031_easy_read",
+    "pg053_n0035",
+    "pg053_n0035_easy_read",
+    "pg054_n0002",
+    "pg054_n0011",
+    "pg054_n0011_easy_read",
+    "pg054_n0014",
+    "pg054_n0014_easy_read",
+    "pg054_n0017",
+    "pg054_n0017_easy_read",
+    "pg054_n0020",
+    "pg054_n0020_easy_read",
+    "pg054_n0029",
+    "pg054_n0029_easy_read",
+    "pg054_n0033",
+    "pg054_n0033_easy_read",
+    "pg054_n0036",
+    "pg054_n0036_easy_read",
+    "pg055_n0003",
+    "pg055_n0003_easy_read",
+    "pg055_n0008",
+    "pg055_n0008_easy_read",
+    "pg055_n0013",
+    "pg055_n0013_easy_read",
+    "pg055_n0018",
+    "pg055_n0018_easy_read",
+    "pg055_n0023",
+    "pg055_n0023_easy_read",
+    "pg055_n0030",
+    "pg055_n0030_easy_read",
+    "pg055_n0039",
+    "pg055_n0039_easy_read",
+    "pg056_n0002",
+    "pg056_n0002_easy_read",
+    "pg056_n0006",
+    "pg056_n0006_easy_read",
+    "pg056_n0010",
+    "pg056_n0010_easy_read",
+    "pg056_n0030",
+    "pg056_n0030_easy_read",
+    "pg056_n0034",
+    "pg056_n0034_easy_read",
+    "pg056_n0038",
+    "pg056_n0038_easy_read",
+    "pg057_n0002",
+    "pg057_n0002_easy_read",
+    "pg057_n0011",
+    "pg057_n0011_easy_read",
+    "pg057_n0013",
+    "pg057_n0013_easy_read",
+    "pg057_n0015",
+    "pg057_n0015_easy_read",
+    "pg057_n0017",
+    "pg057_n0017_easy_read",
+    "pg057_n0023",
+    "pg057_n0023_easy_read",
+    "pg057_n0026",
+    "pg057_n0026_easy_read",
+    "pg058_n0003",
+    "pg058_n0003_easy_read",
+    "pg058_n0008",
+    "pg058_n0008_easy_read",
+    "pg058_n0013",
+    "pg058_n0013_easy_read",
+    "pg058_n0018",
+    "pg058_n0018_easy_read",
+    "pg058_n0023",
+    "pg058_n0023_easy_read",
+    "pg058_n0028",
+    "pg058_n0028_easy_read",
+    "pg059_n0015",
+    "pg059_n0015_easy_read",
+    "pg060_n0022",
+    "pg060_n0022_easy_read",
+    "pg061_n0004",
+    "pg061_n0004_easy_read",
+    "pg062_n0002",
+    "pg062_n0049",
+    "pg062_n0049_easy_read",
+    "pg063_n0011",
+    "pg063_n0015",
+    "pg063_n0015_easy_read",
+    "pg063_n0018",
+    "pg063_n0018_easy_read",
+    "pg063_n0021",
+    "pg063_n0021_easy_read",
+    "pg063_n0024",
+    "pg063_n0024_easy_read",
+    "pg063_n0027",
+    "pg063_n0027_easy_read",
+    "pg063_n0030",
+    "pg063_n0030_easy_read",
+    "pg063_n0033",
+    "pg063_n0033_easy_read",
+    "pg064_n0018",
+    "pg064_n0018_easy_read",
+    "pg064_n0021",
+    "pg064_n0021_easy_read",
+    "pg064_n0024",
+    "pg064_n0024_easy_read",
+    "pg066_n0015",
+    "pg066_n0015_easy_read",
+    "pg067_n0002",
+    "pg067_n0037",
+    "pg067_n0072",
+    "pg068_n0003",
+    "pg068_n0003_easy_read",
+    "pg068_n0006",
+    "pg068_n0006_easy_read",
+    "pg068_n0009",
+    "pg068_n0009_easy_read",
+    "pg068_n0012",
+    "pg068_n0012_easy_read",
+    "pg068_n0015",
+    "pg068_n0015_easy_read",
+    "pg068_n0018",
+    "pg068_n0018_easy_read",
+    "pg068_n0021",
+    "pg068_n0021_easy_read",
+    "pg068_n0024",
+    "pg068_n0024_easy_read",
+    "pg068_n0028",
+    "pg068_n0028_easy_read",
+    "pg068_n0029",
+    "pg068_n0029_easy_read",
+    "pg068_n0029_sentence2",
+    "pg068_n0029_sentence2_easy_read",
+    "pg068_n0029_sentence3",
+    "pg068_n0029_sentence3_easy_read",
+    "pg068_n0029_sentence4",
+    "pg068_n0029_sentence4_easy_read",
+    "pg069_n0003",
+    "pg069_n0003_easy_read",
+    "pg069_n0006",
+    "pg069_n0006_easy_read",
+    "pg069_n0009",
+    "pg069_n0009_easy_read",
+    "pg069_n0012",
+    "pg069_n0012_easy_read",
+    "pg069_n0015",
+    "pg069_n0015_easy_read",
+    "pg069_n0018",
+    "pg069_n0018_easy_read",
+    "pg069_n0021",
+    "pg069_n0021_easy_read",
+    "pg069_n0024",
+    "pg069_n0024_easy_read",
+    "pg069_n0038",
+    "pg069_n0038_easy_read",
+    "pg069_n0041",
+    "pg069_n0041_easy_read",
+    "pg069_n0044",
+    "pg069_n0044_easy_read",
+    "pg069_n0046",
+    "pg069_n0046_easy_read",
+    "pg070_n0003",
+    "pg070_n0003_easy_read",
+    "pg070_n0006",
+    "pg070_n0006_easy_read",
+    "pg070_n0009",
+    "pg070_n0009_easy_read",
+    "pg070_n0012",
+    "pg070_n0012_easy_read",
+    "pg070_n0015",
+    "pg070_n0015_easy_read",
+    "pg070_n0018",
+    "pg070_n0018_easy_read",
+    "pg070_n0021",
+    "pg070_n0021_easy_read",
+    "pg070_n0024",
+    "pg070_n0024_easy_read",
+    "pg070_n0027",
+    "pg070_n0027_easy_read",
+    "pg070_n0030",
+    "pg070_n0030_easy_read",
+    "pg071_n0015",
+    "pg071_n0018",
+    "pg071_n0018_easy_read",
+    "pg071_n0021",
+    "pg071_n0021_easy_read",
+    "pg071_n0024",
+    "pg071_n0024_easy_read",
+    "pg071_n0027",
+    "pg071_n0027_easy_read",
+    "pg071_n0030",
+    "pg071_n0030_easy_read",
+    "pg071_n0033",
+    "pg071_n0033_easy_read",
+    "pg071_n0036",
+    "pg071_n0036_easy_read",
+    "pg071_n0039",
+    "pg071_n0039_easy_read",
+    "pg071_n0042",
+    "pg071_n0042_easy_read",
+    "pg071_n0045",
+    "pg071_n0045_easy_read"
+  ],
+  "existingIds": [
+    "pg032_n0003",
+    "pg032_n0003_easy_read",
+    "pg032_n0004_easy_read",
+    "pg032_n0005",
+    "pg032_n0005_easy_read",
+    "pg032_n0006",
+    "pg032_n0006_easy_read",
+    "pg040_n0009",
+    "pg040_n0009_easy_read",
+    "pg041_n0013",
+    "pg041_n0013_easy_read"
+  ],
+  "entries": [
+    {
+      "section": "pg003_sec001",
+      "textId": "pg003_n0005_page",
+      "kind": "roman",
+      "printedText": "v",
+      "variants": [
+        "pg003_n0005_page"
+      ]
+    },
+    {
+      "section": "pg003_sec001",
+      "textId": "pg003_n0007_page",
+      "kind": "roman",
+      "printedText": "vi",
+      "variants": [
+        "pg003_n0007_page"
+      ]
+    },
+    {
+      "section": "pg006_sec001",
+      "textId": "pg006_n0004",
+      "kind": "standard-reference",
+      "printedText": "The English Pupil’s Book Standard Three has been prepared in accordance with the 2023 English Language Syllabus for Primary Education, Standards III–VI, issued by the Ministry of Education, Science and Technology.",
+      "variants": [
+        "pg006_n0004",
+        "pg006_n0004_easy_read"
+      ]
+    },
+    {
+      "section": "pg006_sec001",
+      "textId": "pg006_n0005",
+      "kind": "standard-reference",
+      "printedText": "This textbook is the Third Edition, improved from the Second Edition of 2021 of the English Pupil’s Book Standard Three, published by TIE in accordance with the 2016 Basic Education Syllabus for Standard III.",
+      "variants": [
+        "pg006_n0005",
+        "pg006_n0005_easy_read"
+      ]
+    },
+    {
+      "section": "pg007_sec002",
+      "textId": "pg007_n0015",
+      "kind": "letter",
+      "printedText": "(a) Listen to the words / observe the signed video and write the words.",
+      "variants": [
+        "pg007_n0015",
+        "pg007_n0015_easy_read"
+      ]
+    },
+    {
+      "section": "pg007_sec002",
+      "textId": "pg007_n0016",
+      "kind": "letter",
+      "printedText": "(b) Listen to the sentences / observe the signed video and write the sentences.",
+      "variants": [
+        "pg007_n0016",
+        "pg007_n0016_easy_read"
+      ]
+    },
+    {
+      "section": "pg007_sec003",
+      "textId": "pg007_n0020",
+      "kind": "letter",
+      "printedText": "(a) Study the following pictures and name them.",
+      "variants": [
+        "pg007_n0020",
+        "pg007_n0020_easy_read"
+      ]
+    },
+    {
+      "section": "pg008_sec001",
+      "textId": "pg008_n0011",
+      "kind": "letter",
+      "printedText": "(b)",
+      "variants": [
+        "pg008_n0011",
+        "pg008_n0011_easy_read"
+      ]
+    },
+    {
+      "section": "pg008_sec001",
+      "textId": "pg008_n0030",
+      "kind": "letter",
+      "printedText": "(c)",
+      "variants": [
+        "pg008_n0030",
+        "pg008_n0030_easy_read"
+      ]
+    },
+    {
+      "section": "pg012_sec001",
+      "textId": "pg012_n0010",
+      "kind": "letter",
+      "printedText": "(a) Listen to the short story/observe the signed video about Bahati’s room.",
+      "variants": [
+        "pg012_n0010",
+        "pg012_n0010_easy_read"
+      ]
+    },
+    {
+      "section": "pg012_sec001",
+      "textId": "pg012_n0012",
+      "kind": "roman",
+      "printedText": "(i) Where is the school bag?",
+      "variants": [
+        "pg012_n0012",
+        "pg012_n0012_easy_read"
+      ]
+    },
+    {
+      "section": "pg012_sec001",
+      "textId": "pg012_n0013",
+      "kind": "roman",
+      "printedText": "(ii) Where are the shoes?",
+      "variants": [
+        "pg012_n0013",
+        "pg012_n0013_easy_read"
+      ]
+    },
+    {
+      "section": "pg012_sec001",
+      "textId": "pg012_n0014",
+      "kind": "roman",
+      "printedText": "(iii) Where is the yellow blouse?",
+      "variants": [
+        "pg012_n0014",
+        "pg012_n0014_easy_read"
+      ]
+    },
+    {
+      "section": "pg012_sec001",
+      "textId": "pg012_n0015",
+      "kind": "roman",
+      "printedText": "(iv) Where is the pencil?",
+      "variants": [
+        "pg012_n0015",
+        "pg012_n0015_easy_read"
+      ]
+    },
+    {
+      "section": "pg012_sec001",
+      "textId": "pg012_n0016",
+      "kind": "roman",
+      "printedText": "(v) Where are the T-shirts?",
+      "variants": [
+        "pg012_n0016",
+        "pg012_n0016_easy_read"
+      ]
+    },
+    {
+      "section": "pg012_sec001",
+      "textId": "pg012_n0017",
+      "kind": "letter",
+      "printedText": "(b) Listen to the short story/Observe the signed video about The Proud Rose.",
+      "variants": [
+        "pg012_n0017",
+        "pg012_n0017_easy_read"
+      ]
+    },
+    {
+      "section": "pg012_sec001",
+      "textId": "pg012_n0019",
+      "kind": "roman",
+      "printedText": "(i) Why was the rose so proud itself?",
+      "variants": [
+        "pg012_n0019",
+        "pg012_n0019_easy_read"
+      ]
+    },
+    {
+      "section": "pg012_sec001",
+      "textId": "pg012_n0020",
+      "kind": "roman",
+      "printedText": "(ii) Where did the rose and cactus grow?",
+      "variants": [
+        "pg012_n0020",
+        "pg012_n0020_easy_read"
+      ]
+    },
+    {
+      "section": "pg012_sec001",
+      "textId": "pg012_n0021",
+      "kind": "roman",
+      "printedText": "(iii) Why did the rose complain?",
+      "variants": [
+        "pg012_n0021",
+        "pg012_n0021_easy_read"
+      ]
+    },
+    {
+      "section": "pg012_sec001",
+      "textId": "pg012_n0022",
+      "kind": "roman",
+      "printedText": "(iv) What did other plants tell the rose?",
+      "variants": [
+        "pg012_n0022",
+        "pg012_n0022_easy_read"
+      ]
+    },
+    {
+      "section": "pg014_sec001",
+      "textId": "pg014_n0018",
+      "kind": "roman",
+      "printedText": "(i)",
+      "variants": [
+        "pg014_n0018",
+        "pg014_n0018_easy_read"
+      ]
+    },
+    {
+      "section": "pg014_sec001",
+      "textId": "pg014_n0021",
+      "kind": "roman",
+      "printedText": "(ii)",
+      "variants": [
+        "pg014_n0021",
+        "pg014_n0021_easy_read"
+      ]
+    },
+    {
+      "section": "pg014_sec001",
+      "textId": "pg014_n0024",
+      "kind": "roman",
+      "printedText": "(iii)",
+      "variants": [
+        "pg014_n0024",
+        "pg014_n0024_easy_read"
+      ]
+    },
+    {
+      "section": "pg014_sec001",
+      "textId": "pg014_n0027",
+      "kind": "roman",
+      "printedText": "(iv)",
+      "variants": [
+        "pg014_n0027",
+        "pg014_n0027_easy_read"
+      ]
+    },
+    {
+      "section": "pg014_sec001",
+      "textId": "pg014_n0030",
+      "kind": "roman",
+      "printedText": "(v)",
+      "variants": [
+        "pg014_n0030",
+        "pg014_n0030_easy_read"
+      ]
+    },
+    {
+      "section": "pg014_sec001",
+      "textId": "pg014_n0033",
+      "kind": "roman",
+      "printedText": "(vi)",
+      "variants": [
+        "pg014_n0033",
+        "pg014_n0033_easy_read"
+      ]
+    },
+    {
+      "section": "pg014_sec001",
+      "textId": "pg014_n0036",
+      "kind": "roman",
+      "printedText": "(vii)",
+      "variants": [
+        "pg014_n0036",
+        "pg014_n0036_easy_read"
+      ]
+    },
+    {
+      "section": "pg015_sec001",
+      "textId": "pg015_n0006",
+      "kind": "roman",
+      "printedText": "(i) Have you ever been to a national park?",
+      "variants": [
+        "pg015_n0006",
+        "pg015_n0006_easy_read"
+      ]
+    },
+    {
+      "section": "pg015_sec001",
+      "textId": "pg015_n0007",
+      "kind": "roman",
+      "printedText": "(ii) What national parks do you know?",
+      "variants": [
+        "pg015_n0007",
+        "pg015_n0007_easy_read"
+      ]
+    },
+    {
+      "section": "pg015_sec001",
+      "textId": "pg015_n0008",
+      "kind": "roman",
+      "printedText": "(iii) What wild animals do you know?",
+      "variants": [
+        "pg015_n0008",
+        "pg015_n0008_easy_read"
+      ]
+    },
+    {
+      "section": "pg015_sec001",
+      "textId": "pg015_n0009",
+      "kind": "roman",
+      "printedText": "(iv) Which animals do you like the most? Why?",
+      "variants": [
+        "pg015_n0009",
+        "pg015_n0009_easy_read"
+      ]
+    },
+    {
+      "section": "pg015_sec001",
+      "textId": "pg015_n0010",
+      "kind": "roman",
+      "printedText": "(v) What birds do you know?",
+      "variants": [
+        "pg015_n0010",
+        "pg015_n0010_easy_read"
+      ]
+    },
+    {
+      "section": "pg015_sec001",
+      "textId": "pg015_n0011",
+      "kind": "roman",
+      "printedText": "(vi) Which birds do you like the most? Why?",
+      "variants": [
+        "pg015_n0011",
+        "pg015_n0011_easy_read"
+      ]
+    },
+    {
+      "section": "pg016_sec002",
+      "textId": "pg016_n0016",
+      "kind": "letter",
+      "printedText": "(a)",
+      "variants": [
+        "pg016_n0016",
+        "pg016_n0016_easy_read"
+      ]
+    },
+    {
+      "section": "pg017_sec001",
+      "textId": "pg017_n0002",
+      "kind": "letter",
+      "printedText": "(b)",
+      "variants": [
+        "pg017_n0002",
+        "pg017_n0002_easy_read"
+      ]
+    },
+    {
+      "section": "pg017_sec001",
+      "textId": "pg017_n0013",
+      "kind": "letter",
+      "printedText": "(c)",
+      "variants": [
+        "pg017_n0013",
+        "pg017_n0013_easy_read"
+      ]
+    },
+    {
+      "section": "pg018_sec001",
+      "textId": "pg018_n0004",
+      "kind": "letter",
+      "printedText": "(a)",
+      "variants": [
+        "pg018_n0004",
+        "pg018_n0004_easy_read"
+      ]
+    },
+    {
+      "section": "pg020_sec001",
+      "textId": "pg020_n0006",
+      "kind": "letter",
+      "printedText": "(b)",
+      "variants": [
+        "pg020_n0006",
+        "pg020_n0006_easy_read"
+      ]
+    },
+    {
+      "section": "pg020_sec001",
+      "textId": "pg020_n0008",
+      "kind": "letter",
+      "printedText": "(c)",
+      "variants": [
+        "pg020_n0008",
+        "pg020_n0008_easy_read"
+      ]
+    },
+    {
+      "section": "pg022_sec001",
+      "textId": "pg022_n0001",
+      "kind": "letter",
+      "printedText": "(d) Sing the following song.",
+      "variants": [
+        "pg022_n0001",
+        "pg022_n0001_easy_read"
+      ]
+    },
+    {
+      "section": "pg023_sec001",
+      "textId": "pg023_n0002",
+      "kind": "letter",
+      "printedText": "(e) Construct sentences orally/using sign language from the table below.",
+      "variants": [
+        "pg023_n0002",
+        "pg023_n0002_easy_read"
+      ]
+    },
+    {
+      "section": "pg023_sec001",
+      "textId": "pg023_n0004",
+      "kind": "letter",
+      "printedText": "(f) Make sentences orally/using sign language from the table below.",
+      "variants": [
+        "pg023_n0004",
+        "pg023_n0004_easy_read"
+      ]
+    },
+    {
+      "section": "pg025_sec001",
+      "textId": "pg024_n0025",
+      "kind": "roman",
+      "printedText": "(i)",
+      "variants": [
+        "pg024_n0025",
+        "pg024_n0025_easy_read"
+      ]
+    },
+    {
+      "section": "pg025_sec001",
+      "textId": "pg024_n0028",
+      "kind": "roman",
+      "printedText": "(ii)",
+      "variants": [
+        "pg024_n0028",
+        "pg024_n0028_easy_read"
+      ]
+    },
+    {
+      "section": "pg025_sec001",
+      "textId": "pg024_n0031",
+      "kind": "roman",
+      "printedText": "(iii)",
+      "variants": [
+        "pg024_n0031",
+        "pg024_n0031_easy_read"
+      ]
+    },
+    {
+      "section": "pg025_sec001",
+      "textId": "pg024_n0034",
+      "kind": "roman",
+      "printedText": "(iv)",
+      "variants": [
+        "pg024_n0034",
+        "pg024_n0034_easy_read"
+      ]
+    },
+    {
+      "section": "pg025_sec001",
+      "textId": "pg025_n0002",
+      "kind": "roman",
+      "printedText": "(v)",
+      "variants": [
+        "pg025_n0002",
+        "pg025_n0002_easy_read"
+      ]
+    },
+    {
+      "section": "pg025_sec001",
+      "textId": "pg025_n0004",
+      "kind": "roman",
+      "printedText": "(vi)",
+      "variants": [
+        "pg025_n0004",
+        "pg025_n0004_easy_read"
+      ]
+    },
+    {
+      "section": "pg025_sec001",
+      "textId": "pg025_n0006",
+      "kind": "roman",
+      "printedText": "(vii)",
+      "variants": [
+        "pg025_n0006",
+        "pg025_n0006_easy_read"
+      ]
+    },
+    {
+      "section": "pg025_sec001",
+      "textId": "pg025_n0008",
+      "kind": "roman",
+      "printedText": "(viii)",
+      "variants": [
+        "pg025_n0008",
+        "pg025_n0008_easy_read"
+      ]
+    },
+    {
+      "section": "pg025_sec001",
+      "textId": "pg025_n0010",
+      "kind": "roman",
+      "printedText": "(ix)",
+      "variants": [
+        "pg025_n0010",
+        "pg025_n0010_easy_read"
+      ]
+    },
+    {
+      "section": "pg025_sec001",
+      "textId": "pg025_n0012",
+      "kind": "roman",
+      "printedText": "(x)",
+      "variants": [
+        "pg025_n0012",
+        "pg025_n0012_easy_read"
+      ]
+    },
+    {
+      "section": "pg026_sec003",
+      "textId": "pg026_n0014",
+      "kind": "letter",
+      "printedText": "(a) Sing the following song.",
+      "variants": [
+        "pg026_n0014",
+        "pg026_n0014_easy_read"
+      ]
+    },
+    {
+      "section": "pg027_sec002",
+      "textId": "pg027_n0013",
+      "kind": "letter",
+      "printedText": "(b) Construct sentences orally/sign sentences from the table.",
+      "variants": [
+        "pg027_n0013"
+      ]
+    },
+    {
+      "section": "pg027_sec003",
+      "textId": "pg027_n0029",
+      "kind": "letter",
+      "printedText": "(c) Read the passage and answer the questions that follow.",
+      "variants": [
+        "pg027_n0029"
+      ]
+    },
+    {
+      "section": "pg028_sec001",
+      "textId": "pg028_n0008",
+      "kind": "roman",
+      "printedText": "(i)",
+      "variants": [
+        "pg028_n0008",
+        "pg028_n0008_easy_read"
+      ]
+    },
+    {
+      "section": "pg028_sec001",
+      "textId": "pg028_n0012",
+      "kind": "roman",
+      "printedText": "(ii)",
+      "variants": [
+        "pg028_n0012",
+        "pg028_n0012_easy_read"
+      ]
+    },
+    {
+      "section": "pg028_sec001",
+      "textId": "pg028_n0016",
+      "kind": "roman",
+      "printedText": "(iii)",
+      "variants": [
+        "pg028_n0016",
+        "pg028_n0016_easy_read"
+      ]
+    },
+    {
+      "section": "pg028_sec001",
+      "textId": "pg028_n0020",
+      "kind": "roman",
+      "printedText": "(iv)",
+      "variants": [
+        "pg028_n0020",
+        "pg028_n0020_easy_read"
+      ]
+    },
+    {
+      "section": "pg028_sec001",
+      "textId": "pg028_n0024",
+      "kind": "roman",
+      "printedText": "(v)",
+      "variants": [
+        "pg028_n0024",
+        "pg028_n0024_easy_read"
+      ]
+    },
+    {
+      "section": "pg028_sec001",
+      "textId": "pg029_n0002",
+      "kind": "roman",
+      "printedText": "(vi)",
+      "variants": [
+        "pg029_n0002",
+        "pg029_n0002_easy_read"
+      ]
+    },
+    {
+      "section": "pg028_sec001",
+      "textId": "pg029_n0005",
+      "kind": "roman",
+      "printedText": "(vii)",
+      "variants": [
+        "pg029_n0005",
+        "pg029_n0005_easy_read"
+      ]
+    },
+    {
+      "section": "pg029_sec002",
+      "textId": "pg029_n0009",
+      "kind": "letter",
+      "printedText": "(d)",
+      "variants": [
+        "pg029_n0009",
+        "pg029_n0009_easy_read"
+      ]
+    },
+    {
+      "section": "pg029_sec002",
+      "textId": "pg029_n0013",
+      "kind": "letter",
+      "printedText": "(e)",
+      "variants": [
+        "pg029_n0013",
+        "pg029_n0013_easy_read"
+      ]
+    },
+    {
+      "section": "pg031_sec001",
+      "textId": "pg031_n0002",
+      "kind": "letter",
+      "printedText": "(f)",
+      "variants": [
+        "pg031_n0002",
+        "pg031_n0002_easy_read"
+      ]
+    },
+    {
+      "section": "pg031_sec001",
+      "textId": "pg031_n0005",
+      "kind": "roman",
+      "printedText": "(i)",
+      "variants": [
+        "pg031_n0005",
+        "pg031_n0005_easy_read"
+      ]
+    },
+    {
+      "section": "pg031_sec001",
+      "textId": "pg031_n0009",
+      "kind": "roman",
+      "printedText": "(ii)",
+      "variants": [
+        "pg031_n0009",
+        "pg031_n0009_easy_read"
+      ]
+    },
+    {
+      "section": "pg031_sec001",
+      "textId": "pg031_n0013",
+      "kind": "roman",
+      "printedText": "(iii)",
+      "variants": [
+        "pg031_n0013",
+        "pg031_n0013_easy_read"
+      ]
+    },
+    {
+      "section": "pg031_sec002",
+      "textId": "pg031_n0018",
+      "kind": "letter",
+      "printedText": "(g) Sing or sign the following song.",
+      "variants": [
+        "pg031_n0018",
+        "pg031_n0018_easy_read"
+      ]
+    },
+    {
+      "section": "pg031_sec002",
+      "textId": "pg031_n0028",
+      "kind": "letter",
+      "printedText": "(a) Read the following passage.",
+      "variants": [
+        "pg031_n0028",
+        "pg031_n0028_easy_read"
+      ]
+    },
+    {
+      "section": "pg032_sec001",
+      "textId": "pg032_n0002",
+      "kind": "letter",
+      "printedText": "(b) Fill in the blanks with have or has.",
+      "variants": [
+        "pg032_n0002",
+        "pg032_n0002_easy_read"
+      ]
+    },
+    {
+      "section": "pg032_sec001",
+      "textId": "pg032_n0003",
+      "kind": "roman",
+      "printedText": "(i) Bora’s parents [[blank:item-1]] many hens.",
+      "variants": [
+        "pg032_n0003",
+        "pg032_n0003_easy_read"
+      ]
+    },
+    {
+      "section": "pg032_sec001",
+      "textId": "pg032_n0004",
+      "kind": "roman",
+      "printedText": "(ii) Bora [[blank:item-2]] four hens.",
+      "variants": [
+        "pg032_n0004",
+        "pg032_n0004_easy_read"
+      ]
+    },
+    {
+      "section": "pg032_sec001",
+      "textId": "pg032_n0005",
+      "kind": "roman",
+      "printedText": "(iii) Her white hen [[blank:item-3]] ten chicks.",
+      "variants": [
+        "pg032_n0005",
+        "pg032_n0005_easy_read"
+      ]
+    },
+    {
+      "section": "pg032_sec001",
+      "textId": "pg032_n0006",
+      "kind": "roman",
+      "printedText": "(iv) If the chicks grow, she will [[blank:item-4]] fourteen hens.",
+      "variants": [
+        "pg032_n0006",
+        "pg032_n0006_easy_read"
+      ]
+    },
+    {
+      "section": "pg035_sec002",
+      "textId": "pg035_n0018",
+      "kind": "letter",
+      "printedText": "(a)",
+      "variants": [
+        "pg035_n0018",
+        "pg035_n0018_easy_read"
+      ]
+    },
+    {
+      "section": "pg035_sec002",
+      "textId": "pg035_n0020",
+      "kind": "roman",
+      "printedText": "(i) What do you do every morning?",
+      "variants": [
+        "pg035_n0020",
+        "pg035_n0020_easy_read"
+      ]
+    },
+    {
+      "section": "pg035_sec002",
+      "textId": "pg035_n0021",
+      "kind": "roman",
+      "printedText": "(ii) What do you do every Sunday?",
+      "variants": [
+        "pg035_n0021",
+        "pg035_n0021_easy_read"
+      ]
+    },
+    {
+      "section": "pg035_sec002",
+      "textId": "pg035_n0022",
+      "kind": "roman",
+      "printedText": "(iii) What do you do every evening after dinner?",
+      "variants": [
+        "pg035_n0022",
+        "pg035_n0022_easy_read"
+      ]
+    },
+    {
+      "section": "pg035_sec002",
+      "textId": "pg035_n0023",
+      "kind": "roman",
+      "printedText": "(iv) What do you do in the holidays?",
+      "variants": [
+        "pg035_n0023",
+        "pg035_n0023_easy_read"
+      ]
+    },
+    {
+      "section": "pg036_sec001",
+      "textId": "pg036_n0002",
+      "kind": "letter",
+      "printedText": "(b) Study the pictures and read the sentences aloud or sign the sentences.",
+      "variants": [
+        "pg036_n0002",
+        "pg036_n0002_easy_read"
+      ]
+    },
+    {
+      "section": "pg037_sec001",
+      "textId": "pg037_n0009",
+      "kind": "letter",
+      "printedText": "(c) Sing the following song.",
+      "variants": [
+        "pg037_n0009",
+        "pg037_n0009_easy_read"
+      ]
+    },
+    {
+      "section": "pg038_sec002",
+      "textId": "pg038_n0007",
+      "kind": "letter",
+      "printedText": "(d)",
+      "variants": [
+        "pg038_n0007",
+        "pg038_n0007_easy_read"
+      ]
+    },
+    {
+      "section": "pg038_sec002",
+      "textId": "pg038_n0010",
+      "kind": "roman",
+      "printedText": "(i)",
+      "variants": [
+        "pg038_n0010",
+        "pg038_n0010_easy_read"
+      ]
+    },
+    {
+      "section": "pg038_sec002",
+      "textId": "pg038_n0014",
+      "kind": "roman",
+      "printedText": "(ii)",
+      "variants": [
+        "pg038_n0014",
+        "pg038_n0014_easy_read"
+      ]
+    },
+    {
+      "section": "pg038_sec002",
+      "textId": "pg038_n0018",
+      "kind": "roman",
+      "printedText": "(iii)",
+      "variants": [
+        "pg038_n0018",
+        "pg038_n0018_easy_read"
+      ]
+    },
+    {
+      "section": "pg038_sec002",
+      "textId": "pg038_n0022",
+      "kind": "roman",
+      "printedText": "(iv)",
+      "variants": [
+        "pg038_n0022",
+        "pg038_n0022_easy_read"
+      ]
+    },
+    {
+      "section": "pg038_sec003",
+      "textId": "pg038_n0025",
+      "kind": "letter",
+      "printedText": "(e) Make sentences orally/sign sentences from the table.",
+      "variants": [
+        "pg038_n0025"
+      ]
+    },
+    {
+      "section": "pg039_sec001",
+      "textId": "pg039_n0002",
+      "kind": "letter",
+      "printedText": "(f)",
+      "variants": [
+        "pg039_n0002",
+        "pg039_n0002_easy_read"
+      ]
+    },
+    {
+      "section": "pg039_sec002",
+      "textId": "pg039_n0018",
+      "kind": "letter",
+      "printedText": "(g)",
+      "variants": [
+        "pg039_n0018",
+        "pg039_n0018_easy_read"
+      ]
+    },
+    {
+      "section": "pg040_sec002",
+      "textId": "pg040_n0009",
+      "kind": "letter",
+      "printedText": "(h)",
+      "variants": [
+        "pg040_n0009",
+        "pg040_n0009_easy_read"
+      ]
+    },
+    {
+      "section": "pg041_sec001",
+      "textId": "pg041_n0013",
+      "kind": "letter",
+      "printedText": "(i)",
+      "variants": [
+        "pg041_n0013",
+        "pg041_n0013_easy_read"
+      ]
+    },
+    {
+      "section": "pg042_sec001",
+      "textId": "pg042_n0023",
+      "kind": "roman",
+      "printedText": "(i) What does Nasha do first after waking up?",
+      "variants": [
+        "pg042_n0023",
+        "pg042_n0023_easy_read"
+      ]
+    },
+    {
+      "section": "pg042_sec001",
+      "textId": "pg042_n0024",
+      "kind": "roman",
+      "printedText": "(ii) What does Nasha do after drinking tea?",
+      "variants": [
+        "pg042_n0024",
+        "pg042_n0024_easy_read"
+      ]
+    },
+    {
+      "section": "pg042_sec001",
+      "textId": "pg042_n0025",
+      "kind": "roman",
+      "printedText": "(iii) What time does Nasha go to sleep?",
+      "variants": [
+        "pg042_n0025",
+        "pg042_n0025_easy_read"
+      ]
+    },
+    {
+      "section": "pg042_sec001",
+      "textId": "pg042_n0026",
+      "kind": "roman",
+      "printedText": "(iv) What time do the lessons end?",
+      "variants": [
+        "pg042_n0026",
+        "pg042_n0026_easy_read"
+      ]
+    },
+    {
+      "section": "pg042_sec001",
+      "textId": "pg042_n0027",
+      "kind": "roman",
+      "printedText": "(v) What does Nasha do at home after school?",
+      "variants": [
+        "pg042_n0027",
+        "pg042_n0027_easy_read"
+      ]
+    },
+    {
+      "section": "pg043_sec001",
+      "textId": "pg043_n0004",
+      "kind": "letter",
+      "printedText": "(a)",
+      "variants": [
+        "pg043_n0004",
+        "pg043_n0004_easy_read"
+      ]
+    },
+    {
+      "section": "pg043_sec002",
+      "textId": "pg043_n0034",
+      "kind": "letter",
+      "printedText": "(b)",
+      "variants": [
+        "pg043_n0034",
+        "pg043_n0034_easy_read"
+      ]
+    },
+    {
+      "section": "pg044_sec002",
+      "textId": "pg044_n0016",
+      "kind": "letter",
+      "printedText": "(a)",
+      "variants": [
+        "pg044_n0016",
+        "pg044_n0016_easy_read"
+      ]
+    },
+    {
+      "section": "pg044_sec002",
+      "textId": "pg044_n0027",
+      "kind": "letter",
+      "printedText": "(b)",
+      "variants": [
+        "pg044_n0027",
+        "pg044_n0027_easy_read"
+      ]
+    },
+    {
+      "section": "pg046_sec001",
+      "textId": "pg046_n0002",
+      "kind": "letter",
+      "printedText": "(c)",
+      "variants": [
+        "pg046_n0002",
+        "pg046_n0002_easy_read"
+      ]
+    },
+    {
+      "section": "pg047_sec001",
+      "textId": "pg047_n0002",
+      "kind": "letter",
+      "printedText": "(d)",
+      "variants": [
+        "pg047_n0002",
+        "pg047_n0002_easy_read"
+      ]
+    },
+    {
+      "section": "pg049_sec001",
+      "textId": "pg049_n0002",
+      "kind": "letter",
+      "printedText": "(e)",
+      "variants": [
+        "pg049_n0002",
+        "pg049_n0002_easy_read"
+      ]
+    },
+    {
+      "section": "pg049_sec002",
+      "textId": "pg049_n0026",
+      "kind": "letter",
+      "printedText": "(a)",
+      "variants": [
+        "pg049_n0026",
+        "pg049_n0026_easy_read"
+      ]
+    },
+    {
+      "section": "pg049_sec002",
+      "textId": "pg049_n0036",
+      "kind": "letter",
+      "printedText": "(b)",
+      "variants": [
+        "pg049_n0036",
+        "pg049_n0036_easy_read"
+      ]
+    },
+    {
+      "section": "pg050_sec001",
+      "textId": "pg050_n0010",
+      "kind": "letter",
+      "printedText": "(c) Arrange the following sentences according to the pictures in (b) above.",
+      "variants": [
+        "pg050_n0010",
+        "pg050_n0010_easy_read"
+      ]
+    },
+    {
+      "section": "pg050_sec001",
+      "textId": "pg050_n0013",
+      "kind": "roman",
+      "printedText": "(i)",
+      "variants": [
+        "pg050_n0013",
+        "pg050_n0013_easy_read"
+      ]
+    },
+    {
+      "section": "pg050_sec001",
+      "textId": "pg050_n0016",
+      "kind": "roman",
+      "printedText": "(ii)",
+      "variants": [
+        "pg050_n0016",
+        "pg050_n0016_easy_read"
+      ]
+    },
+    {
+      "section": "pg050_sec001",
+      "textId": "pg050_n0019",
+      "kind": "roman",
+      "printedText": "(iii)",
+      "variants": [
+        "pg050_n0019",
+        "pg050_n0019_easy_read"
+      ]
+    },
+    {
+      "section": "pg050_sec001",
+      "textId": "pg050_n0022",
+      "kind": "roman",
+      "printedText": "(iv)",
+      "variants": [
+        "pg050_n0022",
+        "pg050_n0022_easy_read"
+      ]
+    },
+    {
+      "section": "pg050_sec001",
+      "textId": "pg050_n0025",
+      "kind": "roman",
+      "printedText": "(v)",
+      "variants": [
+        "pg050_n0025",
+        "pg050_n0025_easy_read"
+      ]
+    },
+    {
+      "section": "pg050_sec001",
+      "textId": "pg050_n0028",
+      "kind": "roman",
+      "printedText": "(vi)",
+      "variants": [
+        "pg050_n0028",
+        "pg050_n0028_easy_read"
+      ]
+    },
+    {
+      "section": "pg051_sec001",
+      "textId": "pg051_n0002",
+      "kind": "letter",
+      "printedText": "(d)",
+      "variants": [
+        "pg051_n0002",
+        "pg051_n0002_easy_read"
+      ]
+    },
+    {
+      "section": "pg051_sec001",
+      "textId": "pg051_n0006",
+      "kind": "roman",
+      "printedText": "(i)",
+      "variants": [
+        "pg051_n0006",
+        "pg051_n0006_easy_read"
+      ]
+    },
+    {
+      "section": "pg051_sec001",
+      "textId": "pg051_n0010",
+      "kind": "roman",
+      "printedText": "(ii)",
+      "variants": [
+        "pg051_n0010",
+        "pg051_n0010_easy_read"
+      ]
+    },
+    {
+      "section": "pg051_sec001",
+      "textId": "pg051_n0014",
+      "kind": "roman",
+      "printedText": "(iii)",
+      "variants": [
+        "pg051_n0014",
+        "pg051_n0014_easy_read"
+      ]
+    },
+    {
+      "section": "pg051_sec001",
+      "textId": "pg051_n0018",
+      "kind": "roman",
+      "printedText": "(iv)",
+      "variants": [
+        "pg051_n0018",
+        "pg051_n0018_easy_read"
+      ]
+    },
+    {
+      "section": "pg052_sec002",
+      "textId": "pg052_n0009",
+      "kind": "letter",
+      "printedText": "(a)",
+      "variants": [
+        "pg052_n0009",
+        "pg052_n0009_easy_read"
+      ]
+    },
+    {
+      "section": "pg053_sec001",
+      "textId": "pg053_n0002",
+      "kind": "roman",
+      "printedText": "(i)",
+      "variants": [
+        "pg053_n0002",
+        "pg053_n0002_easy_read"
+      ]
+    },
+    {
+      "section": "pg053_sec001",
+      "textId": "pg053_n0007",
+      "kind": "roman",
+      "printedText": "(ii)",
+      "variants": [
+        "pg053_n0007",
+        "pg053_n0007_easy_read"
+      ]
+    },
+    {
+      "section": "pg053_sec001",
+      "textId": "pg053_n0011",
+      "kind": "roman",
+      "printedText": "(iii)",
+      "variants": [
+        "pg053_n0011",
+        "pg053_n0011_easy_read"
+      ]
+    },
+    {
+      "section": "pg053_sec001",
+      "textId": "pg053_n0015",
+      "kind": "roman",
+      "printedText": "(iv)",
+      "variants": [
+        "pg053_n0015",
+        "pg053_n0015_easy_read"
+      ]
+    },
+    {
+      "section": "pg053_sec001",
+      "textId": "pg053_n0019",
+      "kind": "roman",
+      "printedText": "(v)",
+      "variants": [
+        "pg053_n0019",
+        "pg053_n0019_easy_read"
+      ]
+    },
+    {
+      "section": "pg053_sec001",
+      "textId": "pg053_n0031",
+      "kind": "roman",
+      "printedText": "(vi)",
+      "variants": [
+        "pg053_n0031",
+        "pg053_n0031_easy_read"
+      ]
+    },
+    {
+      "section": "pg053_sec001",
+      "textId": "pg053_n0035",
+      "kind": "roman",
+      "printedText": "(vii)",
+      "variants": [
+        "pg053_n0035",
+        "pg053_n0035_easy_read"
+      ]
+    },
+    {
+      "section": "pg054_sec001",
+      "textId": "pg054_n0002",
+      "kind": "letter",
+      "printedText": "(b) Use and to join the following sentences together.",
+      "variants": [
+        "pg054_n0002"
+      ]
+    },
+    {
+      "section": "pg054_sec001",
+      "textId": "pg054_n0011",
+      "kind": "roman",
+      "printedText": "(i)",
+      "variants": [
+        "pg054_n0011",
+        "pg054_n0011_easy_read"
+      ]
+    },
+    {
+      "section": "pg054_sec001",
+      "textId": "pg054_n0014",
+      "kind": "roman",
+      "printedText": "(ii)",
+      "variants": [
+        "pg054_n0014",
+        "pg054_n0014_easy_read"
+      ]
+    },
+    {
+      "section": "pg054_sec001",
+      "textId": "pg054_n0017",
+      "kind": "roman",
+      "printedText": "(iii)",
+      "variants": [
+        "pg054_n0017",
+        "pg054_n0017_easy_read"
+      ]
+    },
+    {
+      "section": "pg054_sec001",
+      "textId": "pg054_n0020",
+      "kind": "roman",
+      "printedText": "(iv)",
+      "variants": [
+        "pg054_n0020",
+        "pg054_n0020_easy_read"
+      ]
+    },
+    {
+      "section": "pg054_sec002",
+      "textId": "pg054_n0029",
+      "kind": "roman",
+      "printedText": "(i)",
+      "variants": [
+        "pg054_n0029",
+        "pg054_n0029_easy_read"
+      ]
+    },
+    {
+      "section": "pg054_sec002",
+      "textId": "pg054_n0033",
+      "kind": "roman",
+      "printedText": "(ii)",
+      "variants": [
+        "pg054_n0033",
+        "pg054_n0033_easy_read"
+      ]
+    },
+    {
+      "section": "pg054_sec002",
+      "textId": "pg054_n0036",
+      "kind": "roman",
+      "printedText": "(iii)",
+      "variants": [
+        "pg054_n0036",
+        "pg054_n0036_easy_read"
+      ]
+    },
+    {
+      "section": "pg055_sec001",
+      "textId": "pg055_n0003",
+      "kind": "roman",
+      "printedText": "(iv)",
+      "variants": [
+        "pg055_n0003",
+        "pg055_n0003_easy_read"
+      ]
+    },
+    {
+      "section": "pg055_sec001",
+      "textId": "pg055_n0008",
+      "kind": "roman",
+      "printedText": "(v)",
+      "variants": [
+        "pg055_n0008",
+        "pg055_n0008_easy_read"
+      ]
+    },
+    {
+      "section": "pg055_sec001",
+      "textId": "pg055_n0013",
+      "kind": "roman",
+      "printedText": "(vi)",
+      "variants": [
+        "pg055_n0013",
+        "pg055_n0013_easy_read"
+      ]
+    },
+    {
+      "section": "pg055_sec001",
+      "textId": "pg055_n0018",
+      "kind": "roman",
+      "printedText": "(vii)",
+      "variants": [
+        "pg055_n0018",
+        "pg055_n0018_easy_read"
+      ]
+    },
+    {
+      "section": "pg055_sec001",
+      "textId": "pg055_n0023",
+      "kind": "roman",
+      "printedText": "(viii)",
+      "variants": [
+        "pg055_n0023",
+        "pg055_n0023_easy_read"
+      ]
+    },
+    {
+      "section": "pg055_sec002",
+      "textId": "pg055_n0030",
+      "kind": "letter",
+      "printedText": "(a)",
+      "variants": [
+        "pg055_n0030",
+        "pg055_n0030_easy_read"
+      ]
+    },
+    {
+      "section": "pg055_sec002",
+      "textId": "pg055_n0039",
+      "kind": "roman",
+      "printedText": "(i)",
+      "variants": [
+        "pg055_n0039",
+        "pg055_n0039_easy_read"
+      ]
+    },
+    {
+      "section": "pg056_sec001",
+      "textId": "pg056_n0002",
+      "kind": "roman",
+      "printedText": "(ii)",
+      "variants": [
+        "pg056_n0002",
+        "pg056_n0002_easy_read"
+      ]
+    },
+    {
+      "section": "pg056_sec001",
+      "textId": "pg056_n0006",
+      "kind": "roman",
+      "printedText": "(iii)",
+      "variants": [
+        "pg056_n0006",
+        "pg056_n0006_easy_read"
+      ]
+    },
+    {
+      "section": "pg056_sec001",
+      "textId": "pg056_n0010",
+      "kind": "roman",
+      "printedText": "(iv)",
+      "variants": [
+        "pg056_n0010",
+        "pg056_n0010_easy_read"
+      ]
+    },
+    {
+      "section": "pg056_sec001",
+      "textId": "pg056_n0030",
+      "kind": "roman",
+      "printedText": "(v)",
+      "variants": [
+        "pg056_n0030",
+        "pg056_n0030_easy_read"
+      ]
+    },
+    {
+      "section": "pg056_sec001",
+      "textId": "pg056_n0034",
+      "kind": "roman",
+      "printedText": "(vi)",
+      "variants": [
+        "pg056_n0034",
+        "pg056_n0034_easy_read"
+      ]
+    },
+    {
+      "section": "pg056_sec001",
+      "textId": "pg056_n0038",
+      "kind": "roman",
+      "printedText": "(vii)",
+      "variants": [
+        "pg056_n0038",
+        "pg056_n0038_easy_read"
+      ]
+    },
+    {
+      "section": "pg057_sec001",
+      "textId": "pg057_n0002",
+      "kind": "letter",
+      "printedText": "(b) Use but to join the following sentences together.",
+      "variants": [
+        "pg057_n0002",
+        "pg057_n0002_easy_read"
+      ]
+    },
+    {
+      "section": "pg057_sec001",
+      "textId": "pg057_n0011",
+      "kind": "roman",
+      "printedText": "(i)",
+      "variants": [
+        "pg057_n0011",
+        "pg057_n0011_easy_read"
+      ]
+    },
+    {
+      "section": "pg057_sec001",
+      "textId": "pg057_n0013",
+      "kind": "roman",
+      "printedText": "(ii)",
+      "variants": [
+        "pg057_n0013",
+        "pg057_n0013_easy_read"
+      ]
+    },
+    {
+      "section": "pg057_sec001",
+      "textId": "pg057_n0015",
+      "kind": "roman",
+      "printedText": "(iii)",
+      "variants": [
+        "pg057_n0015",
+        "pg057_n0015_easy_read"
+      ]
+    },
+    {
+      "section": "pg057_sec001",
+      "textId": "pg057_n0017",
+      "kind": "roman",
+      "printedText": "(iv)",
+      "variants": [
+        "pg057_n0017",
+        "pg057_n0017_easy_read"
+      ]
+    },
+    {
+      "section": "pg057_sec002",
+      "textId": "pg057_n0023",
+      "kind": "roman",
+      "printedText": "(i)",
+      "variants": [
+        "pg057_n0023",
+        "pg057_n0023_easy_read"
+      ]
+    },
+    {
+      "section": "pg057_sec002",
+      "textId": "pg057_n0026",
+      "kind": "roman",
+      "printedText": "(ii)",
+      "variants": [
+        "pg057_n0026",
+        "pg057_n0026_easy_read"
+      ]
+    },
+    {
+      "section": "pg058_sec001",
+      "textId": "pg058_n0003",
+      "kind": "roman",
+      "printedText": "(iii)",
+      "variants": [
+        "pg058_n0003",
+        "pg058_n0003_easy_read"
+      ]
+    },
+    {
+      "section": "pg058_sec001",
+      "textId": "pg058_n0008",
+      "kind": "roman",
+      "printedText": "(iv)",
+      "variants": [
+        "pg058_n0008",
+        "pg058_n0008_easy_read"
+      ]
+    },
+    {
+      "section": "pg058_sec001",
+      "textId": "pg058_n0013",
+      "kind": "roman",
+      "printedText": "(v)",
+      "variants": [
+        "pg058_n0013",
+        "pg058_n0013_easy_read"
+      ]
+    },
+    {
+      "section": "pg058_sec001",
+      "textId": "pg058_n0018",
+      "kind": "roman",
+      "printedText": "(vi)",
+      "variants": [
+        "pg058_n0018",
+        "pg058_n0018_easy_read"
+      ]
+    },
+    {
+      "section": "pg058_sec001",
+      "textId": "pg058_n0023",
+      "kind": "roman",
+      "printedText": "(vii)",
+      "variants": [
+        "pg058_n0023",
+        "pg058_n0023_easy_read"
+      ]
+    },
+    {
+      "section": "pg058_sec001",
+      "textId": "pg058_n0028",
+      "kind": "roman",
+      "printedText": "(viii)",
+      "variants": [
+        "pg058_n0028",
+        "pg058_n0028_easy_read"
+      ]
+    },
+    {
+      "section": "pg059_sec002",
+      "textId": "pg059_n0015",
+      "kind": "letter",
+      "printedText": "(a)",
+      "variants": [
+        "pg059_n0015",
+        "pg059_n0015_easy_read"
+      ]
+    },
+    {
+      "section": "pg060_sec001",
+      "textId": "pg060_n0022",
+      "kind": "letter",
+      "printedText": "(b) Practise reading aloud/signing the following two-syllable words.",
+      "variants": [
+        "pg060_n0022",
+        "pg060_n0022_easy_read"
+      ]
+    },
+    {
+      "section": "pg061_sec001",
+      "textId": "pg061_n0004",
+      "kind": "letter",
+      "printedText": "(a)",
+      "variants": [
+        "pg061_n0004",
+        "pg061_n0004_easy_read"
+      ]
+    },
+    {
+      "section": "pg062_sec001",
+      "textId": "pg062_n0002",
+      "kind": "letter",
+      "printedText": "(b) Practise reading aloud/signing the following multi-syllable words.",
+      "variants": [
+        "pg062_n0002"
+      ]
+    },
+    {
+      "section": "pg062_sec002",
+      "textId": "pg062_n0049",
+      "kind": "letter",
+      "printedText": "(a) Read aloud/sign the following story and answer the questions that follow orally or using sign language.",
+      "variants": [
+        "pg062_n0049",
+        "pg062_n0049_easy_read"
+      ]
+    },
+    {
+      "section": "pg063_sec001",
+      "textId": "pg063_n0011",
+      "kind": "letter",
+      "printedText": "(b)",
+      "variants": [
+        "pg063_n0011"
+      ]
+    },
+    {
+      "section": "pg063_sec001",
+      "textId": "pg063_n0015",
+      "kind": "roman",
+      "printedText": "(i)",
+      "variants": [
+        "pg063_n0015",
+        "pg063_n0015_easy_read"
+      ]
+    },
+    {
+      "section": "pg063_sec001",
+      "textId": "pg063_n0018",
+      "kind": "roman",
+      "printedText": "(ii)",
+      "variants": [
+        "pg063_n0018",
+        "pg063_n0018_easy_read"
+      ]
+    },
+    {
+      "section": "pg063_sec001",
+      "textId": "pg063_n0021",
+      "kind": "roman",
+      "printedText": "(iii)",
+      "variants": [
+        "pg063_n0021",
+        "pg063_n0021_easy_read"
+      ]
+    },
+    {
+      "section": "pg063_sec001",
+      "textId": "pg063_n0024",
+      "kind": "roman",
+      "printedText": "(iv)",
+      "variants": [
+        "pg063_n0024",
+        "pg063_n0024_easy_read"
+      ]
+    },
+    {
+      "section": "pg063_sec001",
+      "textId": "pg063_n0027",
+      "kind": "roman",
+      "printedText": "(v)",
+      "variants": [
+        "pg063_n0027",
+        "pg063_n0027_easy_read"
+      ]
+    },
+    {
+      "section": "pg063_sec001",
+      "textId": "pg063_n0030",
+      "kind": "roman",
+      "printedText": "(vi)",
+      "variants": [
+        "pg063_n0030",
+        "pg063_n0030_easy_read"
+      ]
+    },
+    {
+      "section": "pg063_sec002",
+      "textId": "pg063_n0033",
+      "kind": "letter",
+      "printedText": "(c)",
+      "variants": [
+        "pg063_n0033",
+        "pg063_n0033_easy_read"
+      ]
+    },
+    {
+      "section": "pg064_sec001",
+      "textId": "pg064_n0018",
+      "kind": "roman",
+      "printedText": "(i)",
+      "variants": [
+        "pg064_n0018",
+        "pg064_n0018_easy_read"
+      ]
+    },
+    {
+      "section": "pg064_sec001",
+      "textId": "pg064_n0021",
+      "kind": "roman",
+      "printedText": "(ii)",
+      "variants": [
+        "pg064_n0021",
+        "pg064_n0021_easy_read"
+      ]
+    },
+    {
+      "section": "pg064_sec001",
+      "textId": "pg064_n0024",
+      "kind": "roman",
+      "printedText": "(iii)",
+      "variants": [
+        "pg064_n0024",
+        "pg064_n0024_easy_read"
+      ]
+    },
+    {
+      "section": "pg066_sec002",
+      "textId": "pg066_n0015",
+      "kind": "letter",
+      "printedText": "(a) Read the following words after the teacher.",
+      "variants": [
+        "pg066_n0015",
+        "pg066_n0015_easy_read"
+      ]
+    },
+    {
+      "section": "pg067_sec001",
+      "textId": "pg067_n0002",
+      "kind": "letter",
+      "printedText": "(a) Read the following words.",
+      "variants": [
+        "pg067_n0002"
+      ]
+    },
+    {
+      "section": "pg067_sec001",
+      "textId": "pg067_n0037",
+      "kind": "letter",
+      "printedText": "(a) Read the following words after the teacher.",
+      "variants": [
+        "pg067_n0037"
+      ]
+    },
+    {
+      "section": "pg067_sec001",
+      "textId": "pg067_n0072",
+      "kind": "letter",
+      "printedText": "(b) Read aloud / sign the following words.",
+      "variants": [
+        "pg067_n0072"
+      ]
+    },
+    {
+      "section": "pg068_sec001",
+      "textId": "pg068_n0003",
+      "kind": "letter",
+      "printedText": "(a) Read aloud/sign the following words.",
+      "variants": [
+        "pg068_n0003",
+        "pg068_n0003_easy_read"
+      ]
+    },
+    {
+      "section": "pg068_sec001",
+      "textId": "pg068_n0006",
+      "kind": "letter",
+      "printedText": "(b) Construct a sentence for each of the following words.",
+      "variants": [
+        "pg068_n0006",
+        "pg068_n0006_easy_read"
+      ]
+    },
+    {
+      "section": "pg068_sec001",
+      "textId": "pg068_n0009",
+      "kind": "roman",
+      "printedText": "(i)",
+      "variants": [
+        "pg068_n0009",
+        "pg068_n0009_easy_read"
+      ]
+    },
+    {
+      "section": "pg068_sec001",
+      "textId": "pg068_n0012",
+      "kind": "roman",
+      "printedText": "(ii)",
+      "variants": [
+        "pg068_n0012",
+        "pg068_n0012_easy_read"
+      ]
+    },
+    {
+      "section": "pg068_sec001",
+      "textId": "pg068_n0015",
+      "kind": "roman",
+      "printedText": "(iii)",
+      "variants": [
+        "pg068_n0015",
+        "pg068_n0015_easy_read"
+      ]
+    },
+    {
+      "section": "pg068_sec001",
+      "textId": "pg068_n0018",
+      "kind": "roman",
+      "printedText": "(iv)",
+      "variants": [
+        "pg068_n0018",
+        "pg068_n0018_easy_read"
+      ]
+    },
+    {
+      "section": "pg068_sec001",
+      "textId": "pg068_n0021",
+      "kind": "roman",
+      "printedText": "(v)",
+      "variants": [
+        "pg068_n0021",
+        "pg068_n0021_easy_read"
+      ]
+    },
+    {
+      "section": "pg068_sec001",
+      "textId": "pg068_n0024",
+      "kind": "roman",
+      "printedText": "(vi)",
+      "variants": [
+        "pg068_n0024",
+        "pg068_n0024_easy_read"
+      ]
+    },
+    {
+      "section": "pg068_sec001",
+      "textId": "pg068_n0028",
+      "kind": "letter",
+      "printedText": "(a) Read aloud the following sentences/sign the words in the following sentences.",
+      "variants": [
+        "pg068_n0028",
+        "pg068_n0028_easy_read"
+      ]
+    },
+    {
+      "section": "pg068_sec001",
+      "textId": "pg068_n0029",
+      "kind": "roman",
+      "printedText": "(i) I saw a ship.",
+      "variants": [
+        "pg068_n0029",
+        "pg068_n0029_easy_read"
+      ]
+    },
+    {
+      "section": "pg068_sec001",
+      "textId": "pg068_n0029_sentence2",
+      "kind": "roman",
+      "printedText": "(ii) I saw a sheep on the ship.",
+      "variants": [
+        "pg068_n0029_sentence2",
+        "pg068_n0029_sentence2_easy_read"
+      ]
+    },
+    {
+      "section": "pg068_sec001",
+      "textId": "pg068_n0029_sentence3",
+      "kind": "roman",
+      "printedText": "(iii) Tutu likes to bet.",
+      "variants": [
+        "pg068_n0029_sentence3",
+        "pg068_n0029_sentence3_easy_read"
+      ]
+    },
+    {
+      "section": "pg068_sec001",
+      "textId": "pg068_n0029_sentence4",
+      "kind": "roman",
+      "printedText": "(iv) Monde likes bats.",
+      "variants": [
+        "pg068_n0029_sentence4",
+        "pg068_n0029_sentence4_easy_read"
+      ]
+    },
+    {
+      "section": "pg069_sec001",
+      "textId": "pg069_n0003",
+      "kind": "roman",
+      "printedText": "(v)",
+      "variants": [
+        "pg069_n0003",
+        "pg069_n0003_easy_read"
+      ]
+    },
+    {
+      "section": "pg069_sec001",
+      "textId": "pg069_n0006",
+      "kind": "roman",
+      "printedText": "(vi)",
+      "variants": [
+        "pg069_n0006",
+        "pg069_n0006_easy_read"
+      ]
+    },
+    {
+      "section": "pg069_sec001",
+      "textId": "pg069_n0009",
+      "kind": "roman",
+      "printedText": "(vii)",
+      "variants": [
+        "pg069_n0009",
+        "pg069_n0009_easy_read"
+      ]
+    },
+    {
+      "section": "pg069_sec001",
+      "textId": "pg069_n0012",
+      "kind": "roman",
+      "printedText": "(viii)",
+      "variants": [
+        "pg069_n0012",
+        "pg069_n0012_easy_read"
+      ]
+    },
+    {
+      "section": "pg069_sec001",
+      "textId": "pg069_n0015",
+      "kind": "roman",
+      "printedText": "(ix)",
+      "variants": [
+        "pg069_n0015",
+        "pg069_n0015_easy_read"
+      ]
+    },
+    {
+      "section": "pg069_sec001",
+      "textId": "pg069_n0018",
+      "kind": "roman",
+      "printedText": "(x)",
+      "variants": [
+        "pg069_n0018",
+        "pg069_n0018_easy_read"
+      ]
+    },
+    {
+      "section": "pg069_sec001",
+      "textId": "pg069_n0021",
+      "kind": "roman",
+      "printedText": "(xi)",
+      "variants": [
+        "pg069_n0021",
+        "pg069_n0021_easy_read"
+      ]
+    },
+    {
+      "section": "pg069_sec001",
+      "textId": "pg069_n0024",
+      "kind": "roman",
+      "printedText": "(xii)",
+      "variants": [
+        "pg069_n0024",
+        "pg069_n0024_easy_read"
+      ]
+    },
+    {
+      "section": "pg069_sec002",
+      "textId": "pg069_n0046",
+      "kind": "letter",
+      "printedText": "(b) Recite/sign the following poem.",
+      "variants": [
+        "pg069_n0046",
+        "pg069_n0046_easy_read"
+      ]
+    },
+    {
+      "section": "pg069_sec003",
+      "textId": "pg069_n0038",
+      "kind": "letter",
+      "printedText": "(c) Read the following sentences.",
+      "variants": [
+        "pg069_n0038",
+        "pg069_n0038_easy_read"
+      ]
+    },
+    {
+      "section": "pg069_sec003",
+      "textId": "pg069_n0041",
+      "kind": "roman",
+      "printedText": "(i)",
+      "variants": [
+        "pg069_n0041",
+        "pg069_n0041_easy_read"
+      ]
+    },
+    {
+      "section": "pg069_sec003",
+      "textId": "pg069_n0044",
+      "kind": "roman",
+      "printedText": "(ii)",
+      "variants": [
+        "pg069_n0044",
+        "pg069_n0044_easy_read"
+      ]
+    },
+    {
+      "section": "pg070_sec001",
+      "textId": "pg070_n0003",
+      "kind": "roman",
+      "printedText": "(iii)",
+      "variants": [
+        "pg070_n0003",
+        "pg070_n0003_easy_read"
+      ]
+    },
+    {
+      "section": "pg070_sec001",
+      "textId": "pg070_n0006",
+      "kind": "roman",
+      "printedText": "(iv)",
+      "variants": [
+        "pg070_n0006",
+        "pg070_n0006_easy_read"
+      ]
+    },
+    {
+      "section": "pg070_sec001",
+      "textId": "pg070_n0009",
+      "kind": "roman",
+      "printedText": "(v)",
+      "variants": [
+        "pg070_n0009",
+        "pg070_n0009_easy_read"
+      ]
+    },
+    {
+      "section": "pg070_sec001",
+      "textId": "pg070_n0012",
+      "kind": "roman",
+      "printedText": "(vi)",
+      "variants": [
+        "pg070_n0012",
+        "pg070_n0012_easy_read"
+      ]
+    },
+    {
+      "section": "pg070_sec001",
+      "textId": "pg070_n0015",
+      "kind": "roman",
+      "printedText": "(vii)",
+      "variants": [
+        "pg070_n0015",
+        "pg070_n0015_easy_read"
+      ]
+    },
+    {
+      "section": "pg070_sec001",
+      "textId": "pg070_n0018",
+      "kind": "roman",
+      "printedText": "(viii)",
+      "variants": [
+        "pg070_n0018",
+        "pg070_n0018_easy_read"
+      ]
+    },
+    {
+      "section": "pg070_sec001",
+      "textId": "pg070_n0021",
+      "kind": "roman",
+      "printedText": "(ix)",
+      "variants": [
+        "pg070_n0021",
+        "pg070_n0021_easy_read"
+      ]
+    },
+    {
+      "section": "pg070_sec001",
+      "textId": "pg070_n0024",
+      "kind": "roman",
+      "printedText": "(x)",
+      "variants": [
+        "pg070_n0024",
+        "pg070_n0024_easy_read"
+      ]
+    },
+    {
+      "section": "pg070_sec001",
+      "textId": "pg070_n0027",
+      "kind": "roman",
+      "printedText": "(xi)",
+      "variants": [
+        "pg070_n0027",
+        "pg070_n0027_easy_read"
+      ]
+    },
+    {
+      "section": "pg070_sec002",
+      "textId": "pg070_n0030",
+      "kind": "letter",
+      "printedText": "(d)",
+      "variants": [
+        "pg070_n0030",
+        "pg070_n0030_easy_read"
+      ]
+    },
+    {
+      "section": "pg071_sec002",
+      "textId": "pg071_n0015",
+      "kind": "letter",
+      "printedText": "(e) Read the following sentences:",
+      "variants": [
+        "pg071_n0015"
+      ]
+    },
+    {
+      "section": "pg071_sec002",
+      "textId": "pg071_n0018",
+      "kind": "roman",
+      "printedText": "(i)",
+      "variants": [
+        "pg071_n0018",
+        "pg071_n0018_easy_read"
+      ]
+    },
+    {
+      "section": "pg071_sec002",
+      "textId": "pg071_n0021",
+      "kind": "roman",
+      "printedText": "(ii)",
+      "variants": [
+        "pg071_n0021",
+        "pg071_n0021_easy_read"
+      ]
+    },
+    {
+      "section": "pg071_sec002",
+      "textId": "pg071_n0024",
+      "kind": "roman",
+      "printedText": "(iii)",
+      "variants": [
+        "pg071_n0024",
+        "pg071_n0024_easy_read"
+      ]
+    },
+    {
+      "section": "pg071_sec002",
+      "textId": "pg071_n0027",
+      "kind": "roman",
+      "printedText": "(iv)",
+      "variants": [
+        "pg071_n0027",
+        "pg071_n0027_easy_read"
+      ]
+    },
+    {
+      "section": "pg071_sec002",
+      "textId": "pg071_n0030",
+      "kind": "roman",
+      "printedText": "(v)",
+      "variants": [
+        "pg071_n0030",
+        "pg071_n0030_easy_read"
+      ]
+    },
+    {
+      "section": "pg071_sec002",
+      "textId": "pg071_n0033",
+      "kind": "roman",
+      "printedText": "(vi)",
+      "variants": [
+        "pg071_n0033",
+        "pg071_n0033_easy_read"
+      ]
+    },
+    {
+      "section": "pg071_sec002",
+      "textId": "pg071_n0036",
+      "kind": "roman",
+      "printedText": "(vii)",
+      "variants": [
+        "pg071_n0036",
+        "pg071_n0036_easy_read"
+      ]
+    },
+    {
+      "section": "pg071_sec002",
+      "textId": "pg071_n0039",
+      "kind": "roman",
+      "printedText": "(viii)",
+      "variants": [
+        "pg071_n0039",
+        "pg071_n0039_easy_read"
+      ]
+    },
+    {
+      "section": "pg071_sec002",
+      "textId": "pg071_n0042",
+      "kind": "roman",
+      "printedText": "(ix)",
+      "variants": [
+        "pg071_n0042",
+        "pg071_n0042_easy_read"
+      ]
+    },
+    {
+      "section": "pg071_sec002",
+      "textId": "pg071_n0045",
+      "kind": "roman",
+      "printedText": "(x)",
+      "variants": [
+        "pg071_n0045",
+        "pg071_n0045_easy_read"
+      ]
+    }
+  ],
+  "contextDecisions": {
+    "pg041_n0013": "Activity letter i follows h on page 40; say the letter name.",
+    "pg006_n0004": "Standards III–VI means Standards three to six.",
+    "pg006_n0005": "Standard III means Standard three."
+  }
+}

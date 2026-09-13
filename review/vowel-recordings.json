@@ -1,0 +1,870 @@
+{
+  "pg066_n0019": {
+    "sourceHash": "881688078d4c4364",
+    "hash": "3a12534c5dabe2af",
+    "filename": "vowel-reference-3a12534c5dabe2af.mp3",
+    "duration": 1.13,
+    "voice": "Denelson83",
+    "language": "en-GB",
+    "provider": "ipa-reference",
+    "script": "ɪ",
+    "recordedPhoneme": "ɪ",
+    "wordTimestamps": [
+      {
+        "text": "ɪ",
+        "start": 0.1,
+        "end": 0.48
+      }
+    ],
+    "source": {
+      "baseId": "pg066_n0019",
+      "printedPhoneme": "ɪ",
+      "recordedPhoneme": "ɪ",
+      "sourceTitle": "File:Near-close near-front unrounded vowel.ogg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Near-close_near-front_unrounded_vowel.ogg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Near-close_near-front_unrounded_vowel.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sourceSha1": "90b0522dcb269043398b5c841cad38cc83083621",
+      "artist": "Denelson83",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "targetSoundDuration": 0.38
+    },
+    "sourceVerified": true,
+    "installedSha256": "1a176e8618b59ab63a3b783732a5b4d488593e20f03beb893799e3543f22b36e",
+    "verification": "source-labelled isolated vowel, source checksum and signal bounds checked; human listening review pending",
+    "timingMethod": "isolated vowel signal interval",
+    "listeningReviewed": false
+  },
+  "pg066_n0019_easy_read": {
+    "sourceHash": "881688078d4c4364",
+    "hash": "3a12534c5dabe2af",
+    "filename": "vowel-reference-3a12534c5dabe2af.mp3",
+    "duration": 1.13,
+    "voice": "Denelson83",
+    "language": "en-GB",
+    "provider": "ipa-reference",
+    "script": "ɪ",
+    "recordedPhoneme": "ɪ",
+    "wordTimestamps": [
+      {
+        "text": "ɪ",
+        "start": 0.1,
+        "end": 0.48
+      }
+    ],
+    "source": {
+      "baseId": "pg066_n0019",
+      "printedPhoneme": "ɪ",
+      "recordedPhoneme": "ɪ",
+      "sourceTitle": "File:Near-close near-front unrounded vowel.ogg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Near-close_near-front_unrounded_vowel.ogg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Near-close_near-front_unrounded_vowel.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sourceSha1": "90b0522dcb269043398b5c841cad38cc83083621",
+      "artist": "Denelson83",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "targetSoundDuration": 0.38
+    },
+    "sourceVerified": true,
+    "installedSha256": "1a176e8618b59ab63a3b783732a5b4d488593e20f03beb893799e3543f22b36e",
+    "verification": "source-labelled isolated vowel, source checksum and signal bounds checked; human listening review pending",
+    "timingMethod": "isolated vowel signal interval",
+    "listeningReviewed": false
+  },
+  "pg066_n0021": {
+    "sourceHash": "13544a90ac5f912f",
+    "hash": "86ae0600b4fc4d3e",
+    "filename": "vowel-reference-86ae0600b4fc4d3e.mp3",
+    "duration": 1.13,
+    "voice": "Denelson83",
+    "language": "en-GB",
+    "provider": "ipa-reference",
+    "script": "ʊ",
+    "recordedPhoneme": "ʊ",
+    "wordTimestamps": [
+      {
+        "text": "ʊ",
+        "start": 0.1,
+        "end": 0.48
+      }
+    ],
+    "source": {
+      "baseId": "pg066_n0021",
+      "printedPhoneme": "ʊ",
+      "recordedPhoneme": "ʊ",
+      "sourceTitle": "File:Near-close near-back rounded vowel.ogg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Near-close_near-back_rounded_vowel.ogg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Near-close_near-back_rounded_vowel.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sourceSha1": "a13e1766302a657f906d31104975c87e0b5a3587",
+      "artist": "Denelson83",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "targetSoundDuration": 0.38
+    },
+    "sourceVerified": true,
+    "installedSha256": "b402109b8827439a8ca051dfc6a6c82c8d3198d02146d7f6c1cf2f6c44280f3b",
+    "verification": "source-labelled isolated vowel, source checksum and signal bounds checked; human listening review pending",
+    "timingMethod": "isolated vowel signal interval",
+    "listeningReviewed": false
+  },
+  "pg066_n0021_easy_read": {
+    "sourceHash": "13544a90ac5f912f",
+    "hash": "86ae0600b4fc4d3e",
+    "filename": "vowel-reference-86ae0600b4fc4d3e.mp3",
+    "duration": 1.13,
+    "voice": "Denelson83",
+    "language": "en-GB",
+    "provider": "ipa-reference",
+    "script": "ʊ",
+    "recordedPhoneme": "ʊ",
+    "wordTimestamps": [
+      {
+        "text": "ʊ",
+        "start": 0.1,
+        "end": 0.48
+      }
+    ],
+    "source": {
+      "baseId": "pg066_n0021",
+      "printedPhoneme": "ʊ",
+      "recordedPhoneme": "ʊ",
+      "sourceTitle": "File:Near-close near-back rounded vowel.ogg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Near-close_near-back_rounded_vowel.ogg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Near-close_near-back_rounded_vowel.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sourceSha1": "a13e1766302a657f906d31104975c87e0b5a3587",
+      "artist": "Denelson83",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "targetSoundDuration": 0.38
+    },
+    "sourceVerified": true,
+    "installedSha256": "b402109b8827439a8ca051dfc6a6c82c8d3198d02146d7f6c1cf2f6c44280f3b",
+    "verification": "source-labelled isolated vowel, source checksum and signal bounds checked; human listening review pending",
+    "timingMethod": "isolated vowel signal interval",
+    "listeningReviewed": false
+  },
+  "pg066_n0023": {
+    "sourceHash": "8c6906ceef3226af",
+    "hash": "7891548c3cfaeb60",
+    "filename": "vowel-reference-7891548c3cfaeb60.mp3",
+    "duration": 1.13,
+    "voice": "Denelson83",
+    "language": "en-GB",
+    "provider": "ipa-reference",
+    "script": "ʌ",
+    "recordedPhoneme": "ʌ",
+    "wordTimestamps": [
+      {
+        "text": "ʌ",
+        "start": 0.1,
+        "end": 0.48
+      }
+    ],
+    "source": {
+      "baseId": "pg066_n0023",
+      "printedPhoneme": "ʌ",
+      "recordedPhoneme": "ʌ",
+      "sourceTitle": "File:Open-mid back unrounded vowel.ogg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Open-mid_back_unrounded_vowel.ogg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/92/Open-mid_back_unrounded_vowel.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sourceSha1": "68c363004297b56414c91cc6421345c98d981ffb",
+      "artist": "Denelson83",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "targetSoundDuration": 0.38
+    },
+    "sourceVerified": true,
+    "installedSha256": "102ff4ac0400d57c977d327f9c4024cabab74fe613ee4fb4831d4b01646f9c75",
+    "verification": "source-labelled isolated vowel, source checksum and signal bounds checked; human listening review pending",
+    "timingMethod": "isolated vowel signal interval",
+    "listeningReviewed": false
+  },
+  "pg066_n0023_easy_read": {
+    "sourceHash": "8c6906ceef3226af",
+    "hash": "7891548c3cfaeb60",
+    "filename": "vowel-reference-7891548c3cfaeb60.mp3",
+    "duration": 1.13,
+    "voice": "Denelson83",
+    "language": "en-GB",
+    "provider": "ipa-reference",
+    "script": "ʌ",
+    "recordedPhoneme": "ʌ",
+    "wordTimestamps": [
+      {
+        "text": "ʌ",
+        "start": 0.1,
+        "end": 0.48
+      }
+    ],
+    "source": {
+      "baseId": "pg066_n0023",
+      "printedPhoneme": "ʌ",
+      "recordedPhoneme": "ʌ",
+      "sourceTitle": "File:Open-mid back unrounded vowel.ogg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Open-mid_back_unrounded_vowel.ogg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/92/Open-mid_back_unrounded_vowel.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sourceSha1": "68c363004297b56414c91cc6421345c98d981ffb",
+      "artist": "Denelson83",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "targetSoundDuration": 0.38
+    },
+    "sourceVerified": true,
+    "installedSha256": "102ff4ac0400d57c977d327f9c4024cabab74fe613ee4fb4831d4b01646f9c75",
+    "verification": "source-labelled isolated vowel, source checksum and signal bounds checked; human listening review pending",
+    "timingMethod": "isolated vowel signal interval",
+    "listeningReviewed": false
+  },
+  "pg066_n0025": {
+    "sourceHash": "d91b4d256484d75e",
+    "hash": "95c76e7150b7373e",
+    "filename": "vowel-reference-95c76e7150b7373e.mp3",
+    "duration": 1.13,
+    "voice": "Denelson83",
+    "language": "en-GB",
+    "provider": "ipa-reference",
+    "script": "æ",
+    "recordedPhoneme": "æ",
+    "wordTimestamps": [
+      {
+        "text": "æ",
+        "start": 0.1,
+        "end": 0.48
+      }
+    ],
+    "source": {
+      "baseId": "pg066_n0025",
+      "printedPhoneme": "æ",
+      "recordedPhoneme": "æ",
+      "sourceTitle": "File:Near-open front unrounded vowel.ogg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Near-open_front_unrounded_vowel.ogg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Near-open_front_unrounded_vowel.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sourceSha1": "2c06253db9212940ea231f4f7fd135e3c551f02f",
+      "artist": "Denelson83",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "targetSoundDuration": 0.38
+    },
+    "sourceVerified": true,
+    "installedSha256": "2c9b27bc24025407055819bd83a9760b2ed505dacba5c81b6ca6ae53c61ec40a",
+    "verification": "source-labelled isolated vowel, source checksum and signal bounds checked; human listening review pending",
+    "timingMethod": "isolated vowel signal interval",
+    "listeningReviewed": false
+  },
+  "pg066_n0025_easy_read": {
+    "sourceHash": "d91b4d256484d75e",
+    "hash": "95c76e7150b7373e",
+    "filename": "vowel-reference-95c76e7150b7373e.mp3",
+    "duration": 1.13,
+    "voice": "Denelson83",
+    "language": "en-GB",
+    "provider": "ipa-reference",
+    "script": "æ",
+    "recordedPhoneme": "æ",
+    "wordTimestamps": [
+      {
+        "text": "æ",
+        "start": 0.1,
+        "end": 0.48
+      }
+    ],
+    "source": {
+      "baseId": "pg066_n0025",
+      "printedPhoneme": "æ",
+      "recordedPhoneme": "æ",
+      "sourceTitle": "File:Near-open front unrounded vowel.ogg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Near-open_front_unrounded_vowel.ogg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Near-open_front_unrounded_vowel.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sourceSha1": "2c06253db9212940ea231f4f7fd135e3c551f02f",
+      "artist": "Denelson83",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "targetSoundDuration": 0.38
+    },
+    "sourceVerified": true,
+    "installedSha256": "2c9b27bc24025407055819bd83a9760b2ed505dacba5c81b6ca6ae53c61ec40a",
+    "verification": "source-labelled isolated vowel, source checksum and signal bounds checked; human listening review pending",
+    "timingMethod": "isolated vowel signal interval",
+    "listeningReviewed": false
+  },
+  "pg066_n0027": {
+    "sourceHash": "b41b93c60b9abebd",
+    "hash": "39e63eb5aa29656c",
+    "filename": "vowel-reference-39e63eb5aa29656c.mp3",
+    "duration": 1.13,
+    "voice": "Denelson83 (2005 recording)",
+    "language": "en-GB",
+    "provider": "ipa-reference",
+    "script": "e",
+    "recordedPhoneme": "ɛ",
+    "wordTimestamps": [
+      {
+        "text": "e",
+        "start": 0.1,
+        "end": 0.48
+      }
+    ],
+    "source": {
+      "baseId": "pg066_n0027",
+      "printedPhoneme": "e",
+      "recordedPhoneme": "ɛ",
+      "sourceTitle": "File:Open-mid front unrounded vowel.ogg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Open-mid_front_unrounded_vowel.ogg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/archive/7/71/20110514201025%21Open-mid_front_unrounded_vowel.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sourceSha1": "2072ac51e95391966ef83de9f5c579d774e30df9",
+      "artist": "Denelson83 (2005 recording)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "targetSoundDuration": 0.38,
+      "sourceTimestamp": "2005-07-20T07:00:10Z"
+    },
+    "sourceVerified": true,
+    "installedSha256": "570ec2358c8afc2653d67b575dcdf861d4e0cd430ed9c471771be44d1b4195e5",
+    "verification": "source-labelled isolated vowel, source checksum and signal bounds checked; human listening review pending",
+    "timingMethod": "isolated vowel signal interval",
+    "listeningReviewed": false
+  },
+  "pg066_n0027_easy_read": {
+    "sourceHash": "b41b93c60b9abebd",
+    "hash": "39e63eb5aa29656c",
+    "filename": "vowel-reference-39e63eb5aa29656c.mp3",
+    "duration": 1.13,
+    "voice": "Denelson83 (2005 recording)",
+    "language": "en-GB",
+    "provider": "ipa-reference",
+    "script": "e",
+    "recordedPhoneme": "ɛ",
+    "wordTimestamps": [
+      {
+        "text": "e",
+        "start": 0.1,
+        "end": 0.48
+      }
+    ],
+    "source": {
+      "baseId": "pg066_n0027",
+      "printedPhoneme": "e",
+      "recordedPhoneme": "ɛ",
+      "sourceTitle": "File:Open-mid front unrounded vowel.ogg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Open-mid_front_unrounded_vowel.ogg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/archive/7/71/20110514201025%21Open-mid_front_unrounded_vowel.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sourceSha1": "2072ac51e95391966ef83de9f5c579d774e30df9",
+      "artist": "Denelson83 (2005 recording)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "targetSoundDuration": 0.38,
+      "sourceTimestamp": "2005-07-20T07:00:10Z"
+    },
+    "sourceVerified": true,
+    "installedSha256": "570ec2358c8afc2653d67b575dcdf861d4e0cd430ed9c471771be44d1b4195e5",
+    "verification": "source-labelled isolated vowel, source checksum and signal bounds checked; human listening review pending",
+    "timingMethod": "isolated vowel signal interval",
+    "listeningReviewed": false
+  },
+  "pg066_n0029": {
+    "sourceHash": "262c1af20ecbfcae",
+    "hash": "5c2b5b94dd5a395e",
+    "filename": "vowel-reference-5c2b5b94dd5a395e.mp3",
+    "duration": 1.13,
+    "voice": "Denelson83",
+    "language": "en-GB",
+    "provider": "ipa-reference",
+    "script": "ɒ",
+    "recordedPhoneme": "ɒ",
+    "wordTimestamps": [
+      {
+        "text": "ɒ",
+        "start": 0.1,
+        "end": 0.48
+      }
+    ],
+    "source": {
+      "baseId": "pg066_n0029",
+      "printedPhoneme": "ɒ",
+      "recordedPhoneme": "ɒ",
+      "sourceTitle": "File:Open back rounded vowel.ogg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Open_back_rounded_vowel.ogg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Open_back_rounded_vowel.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sourceSha1": "d63fba79b14b773c8b156a309dfff2241f0b6109",
+      "artist": "Denelson83",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "targetSoundDuration": 0.38
+    },
+    "sourceVerified": true,
+    "installedSha256": "a4c81e7ee0334133a0f390babd193617005785bc71ba8e90cc9bf9b0a1e96aa0",
+    "verification": "source-labelled isolated vowel, source checksum and signal bounds checked; human listening review pending",
+    "timingMethod": "isolated vowel signal interval",
+    "listeningReviewed": false
+  },
+  "pg066_n0029_easy_read": {
+    "sourceHash": "262c1af20ecbfcae",
+    "hash": "5c2b5b94dd5a395e",
+    "filename": "vowel-reference-5c2b5b94dd5a395e.mp3",
+    "duration": 1.13,
+    "voice": "Denelson83",
+    "language": "en-GB",
+    "provider": "ipa-reference",
+    "script": "ɒ",
+    "recordedPhoneme": "ɒ",
+    "wordTimestamps": [
+      {
+        "text": "ɒ",
+        "start": 0.1,
+        "end": 0.48
+      }
+    ],
+    "source": {
+      "baseId": "pg066_n0029",
+      "printedPhoneme": "ɒ",
+      "recordedPhoneme": "ɒ",
+      "sourceTitle": "File:Open back rounded vowel.ogg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Open_back_rounded_vowel.ogg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Open_back_rounded_vowel.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sourceSha1": "d63fba79b14b773c8b156a309dfff2241f0b6109",
+      "artist": "Denelson83",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "targetSoundDuration": 0.38
+    },
+    "sourceVerified": true,
+    "installedSha256": "a4c81e7ee0334133a0f390babd193617005785bc71ba8e90cc9bf9b0a1e96aa0",
+    "verification": "source-labelled isolated vowel, source checksum and signal bounds checked; human listening review pending",
+    "timingMethod": "isolated vowel signal interval",
+    "listeningReviewed": false
+  },
+  "pg066_n0031": {
+    "sourceHash": "c2b5c54018f4fd6e",
+    "hash": "af76281231ab58f1",
+    "filename": "vowel-reference-af76281231ab58f1.mp3",
+    "duration": 1.13,
+    "voice": "Denelson83",
+    "language": "en-GB",
+    "provider": "ipa-reference",
+    "script": "ə",
+    "recordedPhoneme": "ə",
+    "wordTimestamps": [
+      {
+        "text": "ə",
+        "start": 0.1,
+        "end": 0.48
+      }
+    ],
+    "source": {
+      "baseId": "pg066_n0031",
+      "printedPhoneme": "ə",
+      "recordedPhoneme": "ə",
+      "sourceTitle": "File:Mid-central vowel.ogg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Mid-central_vowel.ogg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Mid-central_vowel.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sourceSha1": "b46666835bad941e68d73fbf59a6134f9bf1a244",
+      "artist": "Denelson83",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "targetSoundDuration": 0.38
+    },
+    "sourceVerified": true,
+    "installedSha256": "3d921732102987cc6642a184d91b6d54e2e1b91daba9a20fe65368b1da3c777e",
+    "verification": "source-labelled isolated vowel, source checksum and signal bounds checked; human listening review pending",
+    "timingMethod": "isolated vowel signal interval",
+    "listeningReviewed": false
+  },
+  "pg066_n0031_easy_read": {
+    "sourceHash": "c2b5c54018f4fd6e",
+    "hash": "af76281231ab58f1",
+    "filename": "vowel-reference-af76281231ab58f1.mp3",
+    "duration": 1.13,
+    "voice": "Denelson83",
+    "language": "en-GB",
+    "provider": "ipa-reference",
+    "script": "ə",
+    "recordedPhoneme": "ə",
+    "wordTimestamps": [
+      {
+        "text": "ə",
+        "start": 0.1,
+        "end": 0.48
+      }
+    ],
+    "source": {
+      "baseId": "pg066_n0031",
+      "printedPhoneme": "ə",
+      "recordedPhoneme": "ə",
+      "sourceTitle": "File:Mid-central vowel.ogg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Mid-central_vowel.ogg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Mid-central_vowel.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sourceSha1": "b46666835bad941e68d73fbf59a6134f9bf1a244",
+      "artist": "Denelson83",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "targetSoundDuration": 0.38
+    },
+    "sourceVerified": true,
+    "installedSha256": "3d921732102987cc6642a184d91b6d54e2e1b91daba9a20fe65368b1da3c777e",
+    "verification": "source-labelled isolated vowel, source checksum and signal bounds checked; human listening review pending",
+    "timingMethod": "isolated vowel signal interval",
+    "listeningReviewed": false
+  },
+  "pg067_n0041": {
+    "sourceHash": "d2d781708370a28f",
+    "hash": "359c1751159284d0",
+    "filename": "vowel-reference-359c1751159284d0.mp3",
+    "duration": 1.55,
+    "voice": "Denelson83",
+    "language": "en-GB",
+    "provider": "ipa-reference",
+    "script": "iː",
+    "recordedPhoneme": "i",
+    "wordTimestamps": [
+      {
+        "text": "iː",
+        "start": 0.1,
+        "end": 0.9
+      }
+    ],
+    "source": {
+      "baseId": "pg067_n0041",
+      "printedPhoneme": "iː",
+      "recordedPhoneme": "i",
+      "sourceTitle": "File:Close front unrounded vowel.ogg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Close_front_unrounded_vowel.ogg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/91/Close_front_unrounded_vowel.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sourceSha1": "b474c0a364f4d3f7830df7cab1887ef3b9205d6e",
+      "artist": "Denelson83",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "targetSoundDuration": 0.8
+    },
+    "sourceVerified": true,
+    "installedSha256": "67339960f7852c24eb59c9ee5d7f36097afb6314dce89b083a499d1486d0c136",
+    "verification": "source-labelled isolated vowel, source checksum and signal bounds checked; human listening review pending",
+    "timingMethod": "isolated vowel signal interval",
+    "listeningReviewed": false
+  },
+  "pg067_n0041_easy_read": {
+    "sourceHash": "d2d781708370a28f",
+    "hash": "359c1751159284d0",
+    "filename": "vowel-reference-359c1751159284d0.mp3",
+    "duration": 1.55,
+    "voice": "Denelson83",
+    "language": "en-GB",
+    "provider": "ipa-reference",
+    "script": "iː",
+    "recordedPhoneme": "i",
+    "wordTimestamps": [
+      {
+        "text": "iː",
+        "start": 0.1,
+        "end": 0.9
+      }
+    ],
+    "source": {
+      "baseId": "pg067_n0041",
+      "printedPhoneme": "iː",
+      "recordedPhoneme": "i",
+      "sourceTitle": "File:Close front unrounded vowel.ogg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Close_front_unrounded_vowel.ogg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/91/Close_front_unrounded_vowel.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sourceSha1": "b474c0a364f4d3f7830df7cab1887ef3b9205d6e",
+      "artist": "Denelson83",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "targetSoundDuration": 0.8
+    },
+    "sourceVerified": true,
+    "installedSha256": "67339960f7852c24eb59c9ee5d7f36097afb6314dce89b083a499d1486d0c136",
+    "verification": "source-labelled isolated vowel, source checksum and signal bounds checked; human listening review pending",
+    "timingMethod": "isolated vowel signal interval",
+    "listeningReviewed": false
+  },
+  "pg067_n0043": {
+    "sourceHash": "62aa27abff596aa1",
+    "hash": "f58caa3dcc756823",
+    "filename": "vowel-reference-f58caa3dcc756823.mp3",
+    "duration": 1.55,
+    "voice": "Denelson83",
+    "language": "en-GB",
+    "provider": "ipa-reference",
+    "script": "ɔː",
+    "recordedPhoneme": "ɔ",
+    "wordTimestamps": [
+      {
+        "text": "ɔː",
+        "start": 0.1,
+        "end": 0.9
+      }
+    ],
+    "source": {
+      "baseId": "pg067_n0043",
+      "printedPhoneme": "ɔː",
+      "recordedPhoneme": "ɔ",
+      "sourceTitle": "File:Open-mid back rounded vowel.ogg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Open-mid_back_rounded_vowel.ogg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/Open-mid_back_rounded_vowel.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sourceSha1": "65ccf8f231e7d05a8a06b7522b7b24e040d1d0dc",
+      "artist": "Denelson83",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "targetSoundDuration": 0.8
+    },
+    "sourceVerified": true,
+    "installedSha256": "8af025bcaba9aa14c3c797a1cb593d9650ff2f6b13d78ae466353e1a92eafbc2",
+    "verification": "source-labelled isolated vowel, source checksum and signal bounds checked; human listening review pending",
+    "timingMethod": "isolated vowel signal interval",
+    "listeningReviewed": false
+  },
+  "pg067_n0043_easy_read": {
+    "sourceHash": "62aa27abff596aa1",
+    "hash": "f58caa3dcc756823",
+    "filename": "vowel-reference-f58caa3dcc756823.mp3",
+    "duration": 1.55,
+    "voice": "Denelson83",
+    "language": "en-GB",
+    "provider": "ipa-reference",
+    "script": "ɔː",
+    "recordedPhoneme": "ɔ",
+    "wordTimestamps": [
+      {
+        "text": "ɔː",
+        "start": 0.1,
+        "end": 0.9
+      }
+    ],
+    "source": {
+      "baseId": "pg067_n0043",
+      "printedPhoneme": "ɔː",
+      "recordedPhoneme": "ɔ",
+      "sourceTitle": "File:Open-mid back rounded vowel.ogg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Open-mid_back_rounded_vowel.ogg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/Open-mid_back_rounded_vowel.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sourceSha1": "65ccf8f231e7d05a8a06b7522b7b24e040d1d0dc",
+      "artist": "Denelson83",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "targetSoundDuration": 0.8
+    },
+    "sourceVerified": true,
+    "installedSha256": "8af025bcaba9aa14c3c797a1cb593d9650ff2f6b13d78ae466353e1a92eafbc2",
+    "verification": "source-labelled isolated vowel, source checksum and signal bounds checked; human listening review pending",
+    "timingMethod": "isolated vowel signal interval",
+    "listeningReviewed": false
+  },
+  "pg067_n0045": {
+    "sourceHash": "a22eea45aeb9f9a4",
+    "hash": "036d28c4d22ae8e1",
+    "filename": "vowel-reference-036d28c4d22ae8e1.mp3",
+    "duration": 1.55,
+    "voice": "Denelson83",
+    "language": "en-GB",
+    "provider": "ipa-reference",
+    "script": "uː",
+    "recordedPhoneme": "u",
+    "wordTimestamps": [
+      {
+        "text": "uː",
+        "start": 0.1,
+        "end": 0.9
+      }
+    ],
+    "source": {
+      "baseId": "pg067_n0045",
+      "printedPhoneme": "uː",
+      "recordedPhoneme": "u",
+      "sourceTitle": "File:Close back rounded vowel.ogg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Close_back_rounded_vowel.ogg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Close_back_rounded_vowel.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sourceSha1": "ec885fb9088c69e0ceed6c41cec7deb86dce4275",
+      "artist": "Denelson83",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "targetSoundDuration": 0.8
+    },
+    "sourceVerified": true,
+    "installedSha256": "e33127bb45144f5358bb608c2a151e6fbde1933756267b26950ea40049c02c34",
+    "verification": "source-labelled isolated vowel, source checksum and signal bounds checked; human listening review pending",
+    "timingMethod": "isolated vowel signal interval",
+    "listeningReviewed": false
+  },
+  "pg067_n0045_easy_read": {
+    "sourceHash": "a22eea45aeb9f9a4",
+    "hash": "036d28c4d22ae8e1",
+    "filename": "vowel-reference-036d28c4d22ae8e1.mp3",
+    "duration": 1.55,
+    "voice": "Denelson83",
+    "language": "en-GB",
+    "provider": "ipa-reference",
+    "script": "uː",
+    "recordedPhoneme": "u",
+    "wordTimestamps": [
+      {
+        "text": "uː",
+        "start": 0.1,
+        "end": 0.9
+      }
+    ],
+    "source": {
+      "baseId": "pg067_n0045",
+      "printedPhoneme": "uː",
+      "recordedPhoneme": "u",
+      "sourceTitle": "File:Close back rounded vowel.ogg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Close_back_rounded_vowel.ogg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Close_back_rounded_vowel.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sourceSha1": "ec885fb9088c69e0ceed6c41cec7deb86dce4275",
+      "artist": "Denelson83",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "targetSoundDuration": 0.8
+    },
+    "sourceVerified": true,
+    "installedSha256": "e33127bb45144f5358bb608c2a151e6fbde1933756267b26950ea40049c02c34",
+    "verification": "source-labelled isolated vowel, source checksum and signal bounds checked; human listening review pending",
+    "timingMethod": "isolated vowel signal interval",
+    "listeningReviewed": false
+  },
+  "pg067_n0047": {
+    "sourceHash": "c4d2b275174d1bb0",
+    "hash": "6d8fe2d964afe6f5",
+    "filename": "vowel-reference-6d8fe2d964afe6f5.mp3",
+    "duration": 1.55,
+    "voice": "Denelson83",
+    "language": "en-GB",
+    "provider": "ipa-reference",
+    "script": "ɑː",
+    "recordedPhoneme": "ɑ",
+    "wordTimestamps": [
+      {
+        "text": "ɑː",
+        "start": 0.1,
+        "end": 0.9
+      }
+    ],
+    "source": {
+      "baseId": "pg067_n0047",
+      "printedPhoneme": "ɑː",
+      "recordedPhoneme": "ɑ",
+      "sourceTitle": "File:Open back unrounded vowel.ogg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Open_back_unrounded_vowel.ogg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Open_back_unrounded_vowel.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sourceSha1": "2092f4fb872817eaa00a6df73cb0828038dd5462",
+      "artist": "Denelson83",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "targetSoundDuration": 0.8
+    },
+    "sourceVerified": true,
+    "installedSha256": "17a637d29caaebb9d4636674130031a5e2459b5ef9347b9761812ca3a386b61d",
+    "verification": "source-labelled isolated vowel, source checksum and signal bounds checked; human listening review pending",
+    "timingMethod": "isolated vowel signal interval",
+    "listeningReviewed": false
+  },
+  "pg067_n0047_easy_read": {
+    "sourceHash": "c4d2b275174d1bb0",
+    "hash": "6d8fe2d964afe6f5",
+    "filename": "vowel-reference-6d8fe2d964afe6f5.mp3",
+    "duration": 1.55,
+    "voice": "Denelson83",
+    "language": "en-GB",
+    "provider": "ipa-reference",
+    "script": "ɑː",
+    "recordedPhoneme": "ɑ",
+    "wordTimestamps": [
+      {
+        "text": "ɑː",
+        "start": 0.1,
+        "end": 0.9
+      }
+    ],
+    "source": {
+      "baseId": "pg067_n0047",
+      "printedPhoneme": "ɑː",
+      "recordedPhoneme": "ɑ",
+      "sourceTitle": "File:Open back unrounded vowel.ogg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Open_back_unrounded_vowel.ogg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Open_back_unrounded_vowel.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sourceSha1": "2092f4fb872817eaa00a6df73cb0828038dd5462",
+      "artist": "Denelson83",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "targetSoundDuration": 0.8
+    },
+    "sourceVerified": true,
+    "installedSha256": "17a637d29caaebb9d4636674130031a5e2459b5ef9347b9761812ca3a386b61d",
+    "verification": "source-labelled isolated vowel, source checksum and signal bounds checked; human listening review pending",
+    "timingMethod": "isolated vowel signal interval",
+    "listeningReviewed": false
+  },
+  "pg067_n0049": {
+    "sourceHash": "8c8e8572e4a535bf",
+    "hash": "aa0f02774bee0ddd",
+    "filename": "vowel-reference-aa0f02774bee0ddd.mp3",
+    "duration": 1.55,
+    "voice": "Denelson83",
+    "language": "en-GB",
+    "provider": "ipa-reference",
+    "script": "ɜː",
+    "recordedPhoneme": "ɜ",
+    "wordTimestamps": [
+      {
+        "text": "ɜː",
+        "start": 0.1,
+        "end": 0.9
+      }
+    ],
+    "source": {
+      "baseId": "pg067_n0049",
+      "printedPhoneme": "ɜː",
+      "recordedPhoneme": "ɜ",
+      "sourceTitle": "File:Open-mid central unrounded vowel.ogg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Open-mid_central_unrounded_vowel.ogg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/Open-mid_central_unrounded_vowel.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sourceSha1": "05536b10548e13bca862e9789380ed9cc439a16b",
+      "artist": "Denelson83",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "targetSoundDuration": 0.8,
+      "verifiedMirrorUrl": "https://www.internationalphoneticalphabet.org/ipa-sounds-folder/ogg/Open-mid_central_unrounded_vowel.ogg"
+    },
+    "sourceVerified": true,
+    "installedSha256": "9d05f19a34b81b526aed25bafbe9c0797446f5503349fb227c810c7677d71e8d",
+    "verification": "source-labelled isolated vowel, source checksum and signal bounds checked; human listening review pending",
+    "timingMethod": "isolated vowel signal interval",
+    "listeningReviewed": false
+  },
+  "pg067_n0049_easy_read": {
+    "sourceHash": "8c8e8572e4a535bf",
+    "hash": "aa0f02774bee0ddd",
+    "filename": "vowel-reference-aa0f02774bee0ddd.mp3",
+    "duration": 1.55,
+    "voice": "Denelson83",
+    "language": "en-GB",
+    "provider": "ipa-reference",
+    "script": "ɜː",
+    "recordedPhoneme": "ɜ",
+    "wordTimestamps": [
+      {
+        "text": "ɜː",
+        "start": 0.1,
+        "end": 0.9
+      }
+    ],
+    "source": {
+      "baseId": "pg067_n0049",
+      "printedPhoneme": "ɜː",
+      "recordedPhoneme": "ɜ",
+      "sourceTitle": "File:Open-mid central unrounded vowel.ogg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Open-mid_central_unrounded_vowel.ogg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/Open-mid_central_unrounded_vowel.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sourceSha1": "05536b10548e13bca862e9789380ed9cc439a16b",
+      "artist": "Denelson83",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "targetSoundDuration": 0.8,
+      "verifiedMirrorUrl": "https://www.internationalphoneticalphabet.org/ipa-sounds-folder/ogg/Open-mid_central_unrounded_vowel.ogg"
+    },
+    "sourceVerified": true,
+    "installedSha256": "9d05f19a34b81b526aed25bafbe9c0797446f5503349fb227c810c7677d71e8d",
+    "verification": "source-labelled isolated vowel, source checksum and signal bounds checked; human listening review pending",
+    "timingMethod": "isolated vowel signal interval",
+    "listeningReviewed": false
+  }
+}

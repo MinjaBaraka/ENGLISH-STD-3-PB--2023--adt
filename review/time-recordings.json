@@ -1,0 +1,6896 @@
+{
+  "pg040_n0009": {
+    "sourceHash": "026cc51228bbb964",
+    "hash": "e229d439e12e8a45",
+    "filename": "time-daniel-e229d439e12e8a45.mp3",
+    "duration": 0.832708,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "(h)",
+    "wordTimestamps": [
+      {
+        "text": "h",
+        "start": 0,
+        "end": 0.42
+      }
+    ],
+    "verification": "exact speech-recognition transcript match",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "H.",
+    "transcriptExact": true,
+    "recognitionWordDifferences": 0,
+    "timingMethod": "recognized word intervals",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg040_n0009_easy_read": {
+    "sourceHash": "026cc51228bbb964",
+    "hash": "e229d439e12e8a45",
+    "filename": "time-daniel-e229d439e12e8a45.mp3",
+    "duration": 0.832708,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "(h)",
+    "wordTimestamps": [
+      {
+        "text": "h",
+        "start": 0,
+        "end": 0.42
+      }
+    ],
+    "verification": "exact speech-recognition transcript match",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "H.",
+    "transcriptExact": true,
+    "recognitionWordDifferences": 0,
+    "timingMethod": "recognized word intervals",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg040_n0010": {
+    "sourceHash": "bdcdc29c3dd2ba94",
+    "hash": "143800157fa100e3",
+    "filename": "time-daniel-143800157fa100e3.mp3",
+    "duration": 4.617125,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "Read Shabani’s daily routine below and answer questions from the teacher.",
+    "wordTimestamps": [
+      {
+        "text": "Read",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "Shabani’s",
+        "start": 0.24,
+        "end": 0.78
+      },
+      {
+        "text": "daily",
+        "start": 0.78,
+        "end": 1.16
+      },
+      {
+        "text": "routine",
+        "start": 1.16,
+        "end": 1.56
+      },
+      {
+        "text": "below",
+        "start": 1.56,
+        "end": 2.08
+      },
+      {
+        "text": "and",
+        "start": 2.08,
+        "end": 2.34
+      },
+      {
+        "text": "answer",
+        "start": 2.34,
+        "end": 2.52
+      },
+      {
+        "text": "questions",
+        "start": 2.52,
+        "end": 3.12
+      },
+      {
+        "text": "from",
+        "start": 3.12,
+        "end": 3.58
+      },
+      {
+        "text": "the",
+        "start": 3.58,
+        "end": 3.74
+      },
+      {
+        "text": "teacher",
+        "start": 3.74,
+        "end": 4.08
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "Read Shabbones daily routine below and answer questions from the teacher.",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 1,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg040_n0010_easy_read": {
+    "sourceHash": "f8fa736e636ed9c3",
+    "hash": "37668a99fd88f37d",
+    "filename": "time-daniel-37668a99fd88f37d.mp3",
+    "duration": 5.197667,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "Read Shabani's daily routine below. Then answer the teacher's questions.",
+    "wordTimestamps": [
+      {
+        "text": "Read",
+        "start": 0,
+        "end": 0.22
+      },
+      {
+        "text": "Shabani's",
+        "start": 0.22,
+        "end": 0.78
+      },
+      {
+        "text": "daily",
+        "start": 0.78,
+        "end": 1.16
+      },
+      {
+        "text": "routine",
+        "start": 1.16,
+        "end": 1.56
+      },
+      {
+        "text": "below",
+        "start": 1.56,
+        "end": 2.18
+      },
+      {
+        "text": "Then",
+        "start": 2.76,
+        "end": 2.88
+      },
+      {
+        "text": "answer",
+        "start": 2.88,
+        "end": 3.1
+      },
+      {
+        "text": "the",
+        "start": 3.1,
+        "end": 3.44
+      },
+      {
+        "text": "teacher's",
+        "start": 3.44,
+        "end": 3.96
+      },
+      {
+        "text": "questions",
+        "start": 3.96,
+        "end": 4.44
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "Read Shabbones daily routine below, then answer the teacher's questions.",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 1,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg040_n0014": {
+    "sourceHash": "3e41709c0f221ba3",
+    "hash": "db2579f3a231b779",
+    "filename": "time-daniel-db2579f3a231b779.mp3",
+    "duration": 0.858542,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "Time",
+    "wordTimestamps": [
+      {
+        "text": "Time",
+        "start": 0,
+        "end": 0.36
+      }
+    ],
+    "verification": "exact speech-recognition transcript match",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "Time.",
+    "transcriptExact": true,
+    "recognitionWordDifferences": 0,
+    "timingMethod": "recognized word intervals",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg040_n0014_easy_read": {
+    "sourceHash": "3e41709c0f221ba3",
+    "hash": "db2579f3a231b779",
+    "filename": "time-daniel-db2579f3a231b779.mp3",
+    "duration": 0.858542,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "Time",
+    "wordTimestamps": [
+      {
+        "text": "Time",
+        "start": 0,
+        "end": 0.36
+      }
+    ],
+    "verification": "exact speech-recognition transcript match",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "Time.",
+    "transcriptExact": true,
+    "recognitionWordDifferences": 0,
+    "timingMethod": "recognized word intervals",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg040_n0016": {
+    "sourceHash": "deb5ac8e12741303",
+    "hash": "0c05a16f342bbb21",
+    "filename": "time-daniel-0c05a16f342bbb21.mp3",
+    "duration": 1.123,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "Activity",
+    "wordTimestamps": [
+      {
+        "text": "Activity",
+        "start": 0,
+        "end": 0.5
+      }
+    ],
+    "verification": "exact speech-recognition transcript match",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "activity.",
+    "transcriptExact": true,
+    "recognitionWordDifferences": 0,
+    "timingMethod": "recognized word intervals",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg040_n0016_easy_read": {
+    "sourceHash": "deb5ac8e12741303",
+    "hash": "0c05a16f342bbb21",
+    "filename": "time-daniel-0c05a16f342bbb21.mp3",
+    "duration": 1.123,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "Activity",
+    "wordTimestamps": [
+      {
+        "text": "Activity",
+        "start": 0,
+        "end": 0.5
+      }
+    ],
+    "verification": "exact speech-recognition transcript match",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "activity.",
+    "transcriptExact": true,
+    "recognitionWordDifferences": 0,
+    "timingMethod": "recognized word intervals",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg040_n0019": {
+    "sourceHash": "ed90b96e0fef7736",
+    "hash": "3f2186560732ff1c",
+    "filename": "time-daniel-3f2186560732ff1c.mp3",
+    "duration": 1.720667,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "five thirty am",
+    "wordTimestamps": [
+      {
+        "text": "05",
+        "start": 0,
+        "end": 0.28
+      },
+      {
+        "text": "30",
+        "start": 0.28,
+        "end": 0.76
+      },
+      {
+        "text": "am",
+        "start": 0.76,
+        "end": 1.2
+      }
+    ],
+    "verification": "exact speech-recognition transcript match",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "5.30 am",
+    "transcriptExact": true,
+    "recognitionWordDifferences": 0,
+    "timingMethod": "recognized word intervals",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": [
+      {
+        "hour": 5,
+        "minute": 30,
+        "period": "am"
+      }
+    ]
+  },
+  "pg040_n0019_easy_read": {
+    "sourceHash": "ed90b96e0fef7736",
+    "hash": "3f2186560732ff1c",
+    "filename": "time-daniel-3f2186560732ff1c.mp3",
+    "duration": 1.720667,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "five thirty am",
+    "wordTimestamps": [
+      {
+        "text": "05",
+        "start": 0,
+        "end": 0.28
+      },
+      {
+        "text": "30",
+        "start": 0.28,
+        "end": 0.76
+      },
+      {
+        "text": "am",
+        "start": 0.76,
+        "end": 1.2
+      }
+    ],
+    "verification": "exact speech-recognition transcript match",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "5.30 am",
+    "transcriptExact": true,
+    "recognitionWordDifferences": 0,
+    "timingMethod": "recognized word intervals",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": [
+      {
+        "hour": 5,
+        "minute": 30,
+        "period": "am"
+      }
+    ]
+  },
+  "pg040_n0021": {
+    "sourceHash": "c8ec358678871124",
+    "hash": "b441bd85902215fa",
+    "filename": "time-daniel-b441bd85902215fa.mp3",
+    "duration": 1.865208,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "gets up and have a bath",
+    "wordTimestamps": [
+      {
+        "text": "gets",
+        "start": 0,
+        "end": 0.2
+      },
+      {
+        "text": "up",
+        "start": 0.2,
+        "end": 0.44
+      },
+      {
+        "text": "and",
+        "start": 0.44,
+        "end": 0.64
+      },
+      {
+        "text": "have",
+        "start": 0.64,
+        "end": 0.84
+      },
+      {
+        "text": "a",
+        "start": 0.84,
+        "end": 0.92
+      },
+      {
+        "text": "bath",
+        "start": 0.92,
+        "end": 1.24
+      }
+    ],
+    "verification": "exact speech-recognition transcript match",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "gets up and have a bath.",
+    "transcriptExact": true,
+    "recognitionWordDifferences": 0,
+    "timingMethod": "recognized word intervals",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg040_n0021_easy_read": {
+    "sourceHash": "aae054ee82197bc2",
+    "hash": "9ce614b87970799b",
+    "filename": "time-daniel-9ce614b87970799b.mp3",
+    "duration": 2.466625,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "Shabani gets up and has a bath.",
+    "wordTimestamps": [
+      {
+        "text": "Shabani",
+        "start": 0,
+        "end": 0.44
+      },
+      {
+        "text": "gets",
+        "start": 0.44,
+        "end": 0.74
+      },
+      {
+        "text": "up",
+        "start": 0.74,
+        "end": 1.04
+      },
+      {
+        "text": "and",
+        "start": 1.04,
+        "end": 1.2
+      },
+      {
+        "text": "has",
+        "start": 1.2,
+        "end": 1.4
+      },
+      {
+        "text": "a",
+        "start": 1.4,
+        "end": 1.56
+      },
+      {
+        "text": "bath",
+        "start": 1.56,
+        "end": 1.8
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "Chabony gets up and has a bath.",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 1,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg040_n0024": {
+    "sourceHash": "bc7214e0fe68e90a",
+    "hash": "eb5b3b8ee3316f07",
+    "filename": "time-daniel-eb5b3b8ee3316f07.mp3",
+    "duration": 1.70325,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "six o'clock am",
+    "wordTimestamps": [
+      {
+        "text": "06",
+        "start": 0,
+        "end": 0.26
+      },
+      {
+        "text": "00",
+        "start": 0.46,
+        "end": 0.72
+      },
+      {
+        "text": "am",
+        "start": 0.72,
+        "end": 1.24
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "6 o'clock a.m.",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 2,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": [
+      {
+        "hour": 6,
+        "minute": 0,
+        "period": "am"
+      }
+    ]
+  },
+  "pg040_n0024_easy_read": {
+    "sourceHash": "bc7214e0fe68e90a",
+    "hash": "eb5b3b8ee3316f07",
+    "filename": "time-daniel-eb5b3b8ee3316f07.mp3",
+    "duration": 1.70325,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "six o'clock am",
+    "wordTimestamps": [
+      {
+        "text": "06",
+        "start": 0,
+        "end": 0.26
+      },
+      {
+        "text": "00",
+        "start": 0.46,
+        "end": 0.72
+      },
+      {
+        "text": "am",
+        "start": 0.72,
+        "end": 1.24
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "6 o'clock a.m.",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 2,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": [
+      {
+        "hour": 6,
+        "minute": 0,
+        "period": "am"
+      }
+    ]
+  },
+  "pg040_n0026": {
+    "sourceHash": "ee9526131fe63165",
+    "hash": "e4f62d6651a5db16",
+    "filename": "time-daniel-e4f62d6651a5db16.mp3",
+    "duration": 1.357167,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "have breakfast",
+    "wordTimestamps": [
+      {
+        "text": "have",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "breakfast",
+        "start": 0.44,
+        "end": 0.86
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "Have a break first.",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 3,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg040_n0026_easy_read": {
+    "sourceHash": "25c366ccf1f8c6ee",
+    "hash": "523cbbacd7d39a81",
+    "filename": "time-daniel-523cbbacd7d39a81.mp3",
+    "duration": 1.990667,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "Shabani has breakfast.",
+    "wordTimestamps": [
+      {
+        "text": "Shabani",
+        "start": 0,
+        "end": 0.44
+      },
+      {
+        "text": "has",
+        "start": 0.44,
+        "end": 0.72
+      },
+      {
+        "text": "breakfast",
+        "start": 1,
+        "end": 1.5
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "Chabony has Brett first.",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 3,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg040_n0029": {
+    "sourceHash": "781fc772d1d51119",
+    "hash": "0bf49ce6c509fa1b",
+    "filename": "time-daniel-0bf49ce6c509fa1b.mp3",
+    "duration": 1.726458,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "six thirty am",
+    "wordTimestamps": [
+      {
+        "text": "06",
+        "start": 0,
+        "end": 0.28
+      },
+      {
+        "text": "30",
+        "start": 0.28,
+        "end": 0.74
+      },
+      {
+        "text": "am",
+        "start": 0.74,
+        "end": 1.2
+      }
+    ],
+    "verification": "exact speech-recognition transcript match",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "6.30am",
+    "transcriptExact": true,
+    "recognitionWordDifferences": 0,
+    "timingMethod": "recognized word intervals",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": [
+      {
+        "hour": 6,
+        "minute": 30,
+        "period": "am"
+      }
+    ]
+  },
+  "pg040_n0029_easy_read": {
+    "sourceHash": "781fc772d1d51119",
+    "hash": "0bf49ce6c509fa1b",
+    "filename": "time-daniel-0bf49ce6c509fa1b.mp3",
+    "duration": 1.726458,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "six thirty am",
+    "wordTimestamps": [
+      {
+        "text": "06",
+        "start": 0,
+        "end": 0.28
+      },
+      {
+        "text": "30",
+        "start": 0.28,
+        "end": 0.74
+      },
+      {
+        "text": "am",
+        "start": 0.74,
+        "end": 1.2
+      }
+    ],
+    "verification": "exact speech-recognition transcript match",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "6.30am",
+    "transcriptExact": true,
+    "recognitionWordDifferences": 0,
+    "timingMethod": "recognized word intervals",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": [
+      {
+        "hour": 6,
+        "minute": 30,
+        "period": "am"
+      }
+    ]
+  },
+  "pg040_n0031": {
+    "sourceHash": "d636d7d4ac91aa25",
+    "hash": "a547f87efff1ceec",
+    "filename": "time-daniel-a547f87efff1ceec.mp3",
+    "duration": 2.908708,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "puts on the school uniform and goes to school",
+    "wordTimestamps": [
+      {
+        "text": "puts",
+        "start": 0,
+        "end": 0.3
+      },
+      {
+        "text": "on",
+        "start": 0.3,
+        "end": 0.4
+      },
+      {
+        "text": "the",
+        "start": 0.4,
+        "end": 0.52
+      },
+      {
+        "text": "school",
+        "start": 0.52,
+        "end": 0.76
+      },
+      {
+        "text": "uniform",
+        "start": 0.76,
+        "end": 1.14
+      },
+      {
+        "text": "and",
+        "start": 1.14,
+        "end": 1.58
+      },
+      {
+        "text": "goes",
+        "start": 1.58,
+        "end": 1.84
+      },
+      {
+        "text": "to",
+        "start": 1.84,
+        "end": 2.08
+      },
+      {
+        "text": "school",
+        "start": 2.08,
+        "end": 2.38
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "Cooks on the school uniform and goes to school.",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 1,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg040_n0031_easy_read": {
+    "sourceHash": "78dc0b1ba44ffb9e",
+    "hash": "f3a937d07197c3d8",
+    "filename": "time-daniel-f3a937d07197c3d8.mp3",
+    "duration": 3.534792,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "Shabani puts on the school uniform and goes to school.",
+    "wordTimestamps": [
+      {
+        "text": "Shabani",
+        "start": 0,
+        "end": 0.46
+      },
+      {
+        "text": "puts",
+        "start": 0.46,
+        "end": 0.76
+      },
+      {
+        "text": "on",
+        "start": 0.76,
+        "end": 1.02
+      },
+      {
+        "text": "the",
+        "start": 1.02,
+        "end": 1.16
+      },
+      {
+        "text": "school",
+        "start": 1.16,
+        "end": 1.4
+      },
+      {
+        "text": "uniform",
+        "start": 1.4,
+        "end": 1.8
+      },
+      {
+        "text": "and",
+        "start": 1.8,
+        "end": 2.2
+      },
+      {
+        "text": "goes",
+        "start": 2.2,
+        "end": 2.46
+      },
+      {
+        "text": "to",
+        "start": 2.46,
+        "end": 2.7
+      },
+      {
+        "text": "school",
+        "start": 2.7,
+        "end": 3.04
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "Shabbony puts on the school uniform and goes to school.",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 1,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg040_n0034": {
+    "sourceHash": "1c55c68141f3fffd",
+    "hash": "a959a3ebf56de6b8",
+    "filename": "time-daniel-a959a3ebf56de6b8.mp3",
+    "duration": 1.7355,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "seven o'clock am",
+    "wordTimestamps": [
+      {
+        "text": "07",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "00",
+        "start": 0.48,
+        "end": 0.76
+      },
+      {
+        "text": "am",
+        "start": 0.76,
+        "end": 1.04
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "7 o'clock am",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 2,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": [
+      {
+        "hour": 7,
+        "minute": 0,
+        "period": "am"
+      }
+    ]
+  },
+  "pg040_n0034_easy_read": {
+    "sourceHash": "1c55c68141f3fffd",
+    "hash": "a959a3ebf56de6b8",
+    "filename": "time-daniel-a959a3ebf56de6b8.mp3",
+    "duration": 1.7355,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "seven o'clock am",
+    "wordTimestamps": [
+      {
+        "text": "07",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "00",
+        "start": 0.48,
+        "end": 0.76
+      },
+      {
+        "text": "am",
+        "start": 0.76,
+        "end": 1.04
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "7 o'clock am",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 2,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": [
+      {
+        "hour": 7,
+        "minute": 0,
+        "period": "am"
+      }
+    ]
+  },
+  "pg040_n0036": {
+    "sourceHash": "e2c1aaecb351794c",
+    "hash": "6bd552220aca1849",
+    "filename": "time-daniel-6bd552220aca1849.mp3",
+    "duration": 1.758708,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "sweeps the compound",
+    "wordTimestamps": [
+      {
+        "text": "sweeps",
+        "start": 0,
+        "end": 0.42
+      },
+      {
+        "text": "the",
+        "start": 0.42,
+        "end": 0.56
+      },
+      {
+        "text": "compound",
+        "start": 0.56,
+        "end": 0.94
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "Suites the compound.",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 1,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg040_n0036_easy_read": {
+    "sourceHash": "54c4ae088315fece",
+    "hash": "5f3eae7ae2268815",
+    "filename": "time-daniel-5f3eae7ae2268815.mp3",
+    "duration": 2.305958,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "Shabani sweeps the compound.",
+    "wordTimestamps": [
+      {
+        "text": "Shabani",
+        "start": 0,
+        "end": 0.46
+      },
+      {
+        "text": "sweeps",
+        "start": 0.46,
+        "end": 0.8
+      },
+      {
+        "text": "the",
+        "start": 0.8,
+        "end": 1.12
+      },
+      {
+        "text": "compound",
+        "start": 1.12,
+        "end": 1.5
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "Shabbony sweeps the compound.",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 1,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg040_n0039": {
+    "sourceHash": "cfa284a7ac6dfcb2",
+    "hash": "c292e0935dcb4344",
+    "filename": "time-daniel-c292e0935dcb4344.mp3",
+    "duration": 1.805125,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "seven thirty am",
+    "wordTimestamps": [
+      {
+        "text": "07",
+        "start": 0,
+        "end": 0.34
+      },
+      {
+        "text": "30",
+        "start": 0.34,
+        "end": 0.76
+      },
+      {
+        "text": "am",
+        "start": 0.76,
+        "end": 1.38
+      }
+    ],
+    "verification": "exact speech-recognition transcript match",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "7 30 a.m.",
+    "transcriptExact": true,
+    "recognitionWordDifferences": 0,
+    "timingMethod": "recognized word intervals",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": [
+      {
+        "hour": 7,
+        "minute": 30,
+        "period": "am"
+      }
+    ]
+  },
+  "pg040_n0039_easy_read": {
+    "sourceHash": "cfa284a7ac6dfcb2",
+    "hash": "c292e0935dcb4344",
+    "filename": "time-daniel-c292e0935dcb4344.mp3",
+    "duration": 1.805125,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "seven thirty am",
+    "wordTimestamps": [
+      {
+        "text": "07",
+        "start": 0,
+        "end": 0.34
+      },
+      {
+        "text": "30",
+        "start": 0.34,
+        "end": 0.76
+      },
+      {
+        "text": "am",
+        "start": 0.76,
+        "end": 1.38
+      }
+    ],
+    "verification": "exact speech-recognition transcript match",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "7 30 a.m.",
+    "transcriptExact": true,
+    "recognitionWordDifferences": 0,
+    "timingMethod": "recognized word intervals",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": [
+      {
+        "hour": 7,
+        "minute": 30,
+        "period": "am"
+      }
+    ]
+  },
+  "pg040_n0041": {
+    "sourceHash": "30aa32aa0a422c34",
+    "hash": "a53872aa3dcf9b91",
+    "filename": "time-daniel-a53872aa3dcf9b91.mp3",
+    "duration": 1.819625,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "attends the morning parade",
+    "wordTimestamps": [
+      {
+        "text": "attends",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "the",
+        "start": 0.32,
+        "end": 0.54
+      },
+      {
+        "text": "morning",
+        "start": 0.54,
+        "end": 0.82
+      },
+      {
+        "text": "parade",
+        "start": 0.82,
+        "end": 1.3
+      }
+    ],
+    "verification": "exact speech-recognition transcript match",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "Attends the morning parade.",
+    "transcriptExact": true,
+    "recognitionWordDifferences": 0,
+    "timingMethod": "recognized word intervals",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg040_n0041_easy_read": {
+    "sourceHash": "0f7bd967a3fd188e",
+    "hash": "092117aa0ac5e851",
+    "filename": "time-daniel-092117aa0ac5e851.mp3",
+    "duration": 2.431792,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "Shabani attends the morning parade.",
+    "wordTimestamps": [
+      {
+        "text": "Shabani",
+        "start": 0,
+        "end": 0.46
+      },
+      {
+        "text": "attends",
+        "start": 0.46,
+        "end": 0.78
+      },
+      {
+        "text": "the",
+        "start": 0.78,
+        "end": 1.16
+      },
+      {
+        "text": "morning",
+        "start": 1.16,
+        "end": 1.4
+      },
+      {
+        "text": "parade",
+        "start": 1.4,
+        "end": 1.74
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "Shabbani attends the morning parade.",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 1,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg040_n0044": {
+    "sourceHash": "b637306b2022e855",
+    "hash": "e4af41c0ca799791",
+    "filename": "time-daniel-e4af41c0ca799791.mp3",
+    "duration": 1.494542,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "eight o'clock am",
+    "wordTimestamps": [
+      {
+        "text": "08",
+        "start": 0,
+        "end": 0.12
+      },
+      {
+        "text": "00",
+        "start": 0.24,
+        "end": 0.5
+      },
+      {
+        "text": "am",
+        "start": 0.5,
+        "end": 1.02
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "8 o'clock a.m.",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 2,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": [
+      {
+        "hour": 8,
+        "minute": 0,
+        "period": "am"
+      }
+    ]
+  },
+  "pg040_n0044_easy_read": {
+    "sourceHash": "b637306b2022e855",
+    "hash": "e4af41c0ca799791",
+    "filename": "time-daniel-e4af41c0ca799791.mp3",
+    "duration": 1.494542,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "eight o'clock am",
+    "wordTimestamps": [
+      {
+        "text": "08",
+        "start": 0,
+        "end": 0.12
+      },
+      {
+        "text": "00",
+        "start": 0.24,
+        "end": 0.5
+      },
+      {
+        "text": "am",
+        "start": 0.5,
+        "end": 1.02
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "8 o'clock a.m.",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 2,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": [
+      {
+        "hour": 8,
+        "minute": 0,
+        "period": "am"
+      }
+    ]
+  },
+  "pg040_n0046": {
+    "sourceHash": "d09ff2d05722de51",
+    "hash": "1f683622d7bc70ae",
+    "filename": "time-daniel-1f683622d7bc70ae.mp3",
+    "duration": 1.866042,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "attends the first period",
+    "wordTimestamps": [
+      {
+        "text": "attends",
+        "start": 0,
+        "end": 0.3
+      },
+      {
+        "text": "the",
+        "start": 0.3,
+        "end": 0.54
+      },
+      {
+        "text": "first",
+        "start": 0.54,
+        "end": 0.84
+      },
+      {
+        "text": "period",
+        "start": 0.84,
+        "end": 1.24
+      }
+    ],
+    "verification": "exact speech-recognition transcript match",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "attends the first period.",
+    "transcriptExact": true,
+    "recognitionWordDifferences": 0,
+    "timingMethod": "recognized word intervals",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg040_n0046_easy_read": {
+    "sourceHash": "84ef3c1bc12a6445",
+    "hash": "6e60be93d4c77ca4",
+    "filename": "time-daniel-6e60be93d4c77ca4.mp3",
+    "duration": 2.47825,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "Shabani attends the first period.",
+    "wordTimestamps": [
+      {
+        "text": "Shabani",
+        "start": 0,
+        "end": 0.46
+      },
+      {
+        "text": "attends",
+        "start": 0.46,
+        "end": 0.8
+      },
+      {
+        "text": "the",
+        "start": 0.8,
+        "end": 1.16
+      },
+      {
+        "text": "first",
+        "start": 1.16,
+        "end": 1.46
+      },
+      {
+        "text": "period",
+        "start": 1.46,
+        "end": 1.84
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "Shabbani attends the first period.",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 1,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg040_n0049": {
+    "sourceHash": "caead994a9bb86b8",
+    "hash": "b24e3ea3fc1a3f52",
+    "filename": "time-daniel-b24e3ea3fc1a3f52.mp3",
+    "duration": 1.494542,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "eight forty am.",
+    "wordTimestamps": [
+      {
+        "text": "08",
+        "start": 0,
+        "end": 0.12
+      },
+      {
+        "text": "40",
+        "start": 0.12,
+        "end": 0.53
+      },
+      {
+        "text": "am",
+        "start": 0.53,
+        "end": 0.94
+      }
+    ],
+    "verification": "exact speech-recognition transcript match",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "8.40am",
+    "transcriptExact": true,
+    "recognitionWordDifferences": 0,
+    "timingMethod": "recognized word intervals",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": [
+      {
+        "hour": 8,
+        "minute": 40,
+        "period": "am"
+      }
+    ]
+  },
+  "pg040_n0049_easy_read": {
+    "sourceHash": "caead994a9bb86b8",
+    "hash": "b24e3ea3fc1a3f52",
+    "filename": "time-daniel-b24e3ea3fc1a3f52.mp3",
+    "duration": 1.494542,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "eight forty am.",
+    "wordTimestamps": [
+      {
+        "text": "08",
+        "start": 0,
+        "end": 0.12
+      },
+      {
+        "text": "40",
+        "start": 0.12,
+        "end": 0.53
+      },
+      {
+        "text": "am",
+        "start": 0.53,
+        "end": 0.94
+      }
+    ],
+    "verification": "exact speech-recognition transcript match",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "8.40am",
+    "transcriptExact": true,
+    "recognitionWordDifferences": 0,
+    "timingMethod": "recognized word intervals",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": [
+      {
+        "hour": 8,
+        "minute": 40,
+        "period": "am"
+      }
+    ]
+  },
+  "pg040_n0051": {
+    "sourceHash": "f86a9f0d89ac1cc5",
+    "hash": "5783e8a7a8f607b4",
+    "filename": "time-daniel-5783e8a7a8f607b4.mp3",
+    "duration": 1.935708,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "attends the second period",
+    "wordTimestamps": [
+      {
+        "text": "attends",
+        "start": 0,
+        "end": 0.34
+      },
+      {
+        "text": "the",
+        "start": 0.34,
+        "end": 0.54
+      },
+      {
+        "text": "second",
+        "start": 0.54,
+        "end": 0.9
+      },
+      {
+        "text": "period",
+        "start": 0.9,
+        "end": 1.3
+      }
+    ],
+    "verification": "exact speech-recognition transcript match",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "Attends the second period.",
+    "transcriptExact": true,
+    "recognitionWordDifferences": 0,
+    "timingMethod": "recognized word intervals",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg040_n0051_easy_read": {
+    "sourceHash": "4eb2e0428ac17899",
+    "hash": "327b7a8ed82debec",
+    "filename": "time-daniel-327b7a8ed82debec.mp3",
+    "duration": 2.547958,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "Shabani attends the second period.",
+    "wordTimestamps": [
+      {
+        "text": "Shabani",
+        "start": 0,
+        "end": 0.46
+      },
+      {
+        "text": "attends",
+        "start": 0.46,
+        "end": 0.78
+      },
+      {
+        "text": "the",
+        "start": 0.78,
+        "end": 1.16
+      },
+      {
+        "text": "second",
+        "start": 1.16,
+        "end": 1.52
+      },
+      {
+        "text": "period",
+        "start": 1.52,
+        "end": 1.92
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "Shabbani attends the second period.",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 1,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg041_audio_question_01": {
+    "sourceHash": "063cc684cb99ea2d",
+    "hash": "34d8035b6490e60e",
+    "filename": "time-daniel-34d8035b6490e60e.mp3",
+    "duration": 2.700917,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "What time does Shabani have breakfast?",
+    "wordTimestamps": [
+      {
+        "text": "What",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "time",
+        "start": 0.16,
+        "end": 0.4600000000000001
+      },
+      {
+        "text": "does",
+        "start": 0.46,
+        "end": 0.7
+      },
+      {
+        "text": "Shabani",
+        "start": 0.7,
+        "end": 1.2
+      },
+      {
+        "text": "have",
+        "start": 1.2,
+        "end": 1.46
+      },
+      {
+        "text": "breakfast",
+        "start": 1.46,
+        "end": 1.98
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "What time does Chabony have breakfast?",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 1,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg041_audio_question_01_easy_read": {
+    "sourceHash": "063cc684cb99ea2d",
+    "hash": "34d8035b6490e60e",
+    "filename": "time-daniel-34d8035b6490e60e.mp3",
+    "duration": 2.700917,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "What time does Shabani have breakfast?",
+    "wordTimestamps": [
+      {
+        "text": "What",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "time",
+        "start": 0.16,
+        "end": 0.4600000000000001
+      },
+      {
+        "text": "does",
+        "start": 0.46,
+        "end": 0.7
+      },
+      {
+        "text": "Shabani",
+        "start": 0.7,
+        "end": 1.2
+      },
+      {
+        "text": "have",
+        "start": 1.2,
+        "end": 1.46
+      },
+      {
+        "text": "breakfast",
+        "start": 1.46,
+        "end": 1.98
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "What time does Chabony have breakfast?",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 1,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg041_audio_question_02": {
+    "sourceHash": "be7e7f0f09a2a5a1",
+    "hash": "6212711c6f66843b",
+    "filename": "time-daniel-6212711c6f66843b.mp3",
+    "duration": 4.082417,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "What time does Shabani put on the school uniform and go to school?",
+    "wordTimestamps": [
+      {
+        "text": "What",
+        "start": 0,
+        "end": 0.14
+      },
+      {
+        "text": "time",
+        "start": 0.14,
+        "end": 0.48
+      },
+      {
+        "text": "does",
+        "start": 0.48,
+        "end": 0.7
+      },
+      {
+        "text": "Shabani",
+        "start": 0.7,
+        "end": 1.2
+      },
+      {
+        "text": "put",
+        "start": 1.2,
+        "end": 1.48
+      },
+      {
+        "text": "on",
+        "start": 1.48,
+        "end": 1.68
+      },
+      {
+        "text": "the",
+        "start": 1.68,
+        "end": 1.8
+      },
+      {
+        "text": "school",
+        "start": 1.8,
+        "end": 2.04
+      },
+      {
+        "text": "uniform",
+        "start": 2.04,
+        "end": 2.42
+      },
+      {
+        "text": "and",
+        "start": 2.42,
+        "end": 2.84
+      },
+      {
+        "text": "go",
+        "start": 2.84,
+        "end": 3.08
+      },
+      {
+        "text": "to",
+        "start": 3.08,
+        "end": 3.24
+      },
+      {
+        "text": "school",
+        "start": 3.24,
+        "end": 3.54
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "What time does Shabbani put on the school uniform and go to school?",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 1,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg041_audio_question_02_easy_read": {
+    "sourceHash": "be7e7f0f09a2a5a1",
+    "hash": "6212711c6f66843b",
+    "filename": "time-daniel-6212711c6f66843b.mp3",
+    "duration": 4.082417,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "What time does Shabani put on the school uniform and go to school?",
+    "wordTimestamps": [
+      {
+        "text": "What",
+        "start": 0,
+        "end": 0.14
+      },
+      {
+        "text": "time",
+        "start": 0.14,
+        "end": 0.48
+      },
+      {
+        "text": "does",
+        "start": 0.48,
+        "end": 0.7
+      },
+      {
+        "text": "Shabani",
+        "start": 0.7,
+        "end": 1.2
+      },
+      {
+        "text": "put",
+        "start": 1.2,
+        "end": 1.48
+      },
+      {
+        "text": "on",
+        "start": 1.48,
+        "end": 1.68
+      },
+      {
+        "text": "the",
+        "start": 1.68,
+        "end": 1.8
+      },
+      {
+        "text": "school",
+        "start": 1.8,
+        "end": 2.04
+      },
+      {
+        "text": "uniform",
+        "start": 2.04,
+        "end": 2.42
+      },
+      {
+        "text": "and",
+        "start": 2.42,
+        "end": 2.84
+      },
+      {
+        "text": "go",
+        "start": 2.84,
+        "end": 3.08
+      },
+      {
+        "text": "to",
+        "start": 3.08,
+        "end": 3.24
+      },
+      {
+        "text": "school",
+        "start": 3.24,
+        "end": 3.54
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "What time does Shabbani put on the school uniform and go to school?",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 1,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg041_audio_question_03": {
+    "sourceHash": "8c904dd21941bb3b",
+    "hash": "640f8a6928126fa8",
+    "filename": "time-daniel-640f8a6928126fa8.mp3",
+    "duration": 3.002792,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "What time does Shabani sweep the compound?",
+    "wordTimestamps": [
+      {
+        "text": "What",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "time",
+        "start": 0.16,
+        "end": 0.48
+      },
+      {
+        "text": "does",
+        "start": 0.48,
+        "end": 0.72
+      },
+      {
+        "text": "Shabani",
+        "start": 0.72,
+        "end": 1.22
+      },
+      {
+        "text": "sweep",
+        "start": 1.22,
+        "end": 1.52
+      },
+      {
+        "text": "the",
+        "start": 1.52,
+        "end": 1.82
+      },
+      {
+        "text": "compound",
+        "start": 1.82,
+        "end": 2.2
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "What time does Shabbani sweep the compound?",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 1,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg041_audio_question_03_easy_read": {
+    "sourceHash": "8c904dd21941bb3b",
+    "hash": "640f8a6928126fa8",
+    "filename": "time-daniel-640f8a6928126fa8.mp3",
+    "duration": 3.002792,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "What time does Shabani sweep the compound?",
+    "wordTimestamps": [
+      {
+        "text": "What",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "time",
+        "start": 0.16,
+        "end": 0.48
+      },
+      {
+        "text": "does",
+        "start": 0.48,
+        "end": 0.72
+      },
+      {
+        "text": "Shabani",
+        "start": 0.72,
+        "end": 1.22
+      },
+      {
+        "text": "sweep",
+        "start": 1.22,
+        "end": 1.52
+      },
+      {
+        "text": "the",
+        "start": 1.52,
+        "end": 1.82
+      },
+      {
+        "text": "compound",
+        "start": 1.82,
+        "end": 2.2
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "What time does Shabbani sweep the compound?",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 1,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg041_audio_question_04": {
+    "sourceHash": "098967defa3ff052",
+    "hash": "da64907d0cfa675b",
+    "filename": "time-daniel-da64907d0cfa675b.mp3",
+    "duration": 3.10725,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "What time does Shabani attend the morning parade?",
+    "wordTimestamps": [
+      {
+        "text": "What",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "time",
+        "start": 0.16,
+        "end": 0.48
+      },
+      {
+        "text": "does",
+        "start": 0.48,
+        "end": 0.7
+      },
+      {
+        "text": "Shabani",
+        "start": 0.7,
+        "end": 1.2
+      },
+      {
+        "text": "attend",
+        "start": 1.2,
+        "end": 1.56
+      },
+      {
+        "text": "the",
+        "start": 1.56,
+        "end": 1.84
+      },
+      {
+        "text": "morning",
+        "start": 1.84,
+        "end": 2.1
+      },
+      {
+        "text": "parade",
+        "start": 2.1,
+        "end": 2.42
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "What time does Shabbani attend the morning parade?",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 1,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg041_audio_question_04_easy_read": {
+    "sourceHash": "098967defa3ff052",
+    "hash": "da64907d0cfa675b",
+    "filename": "time-daniel-da64907d0cfa675b.mp3",
+    "duration": 3.10725,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "What time does Shabani attend the morning parade?",
+    "wordTimestamps": [
+      {
+        "text": "What",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "time",
+        "start": 0.16,
+        "end": 0.48
+      },
+      {
+        "text": "does",
+        "start": 0.48,
+        "end": 0.7
+      },
+      {
+        "text": "Shabani",
+        "start": 0.7,
+        "end": 1.2
+      },
+      {
+        "text": "attend",
+        "start": 1.2,
+        "end": 1.56
+      },
+      {
+        "text": "the",
+        "start": 1.56,
+        "end": 1.84
+      },
+      {
+        "text": "morning",
+        "start": 1.84,
+        "end": 2.1
+      },
+      {
+        "text": "parade",
+        "start": 2.1,
+        "end": 2.42
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "What time does Shabbani attend the morning parade?",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 1,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg041_audio_question_05": {
+    "sourceHash": "50729637b6b3094e",
+    "hash": "c22d2784ca7c16a5",
+    "filename": "time-daniel-c22d2784ca7c16a5.mp3",
+    "duration": 3.153667,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "What time does Shabani attend the first period?",
+    "wordTimestamps": [
+      {
+        "text": "What",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "time",
+        "start": 0.16,
+        "end": 0.4600000000000001
+      },
+      {
+        "text": "does",
+        "start": 0.46,
+        "end": 0.72
+      },
+      {
+        "text": "Shabani",
+        "start": 0.72,
+        "end": 1.2
+      },
+      {
+        "text": "attend",
+        "start": 1.2,
+        "end": 1.56
+      },
+      {
+        "text": "the",
+        "start": 1.56,
+        "end": 1.84
+      },
+      {
+        "text": "first",
+        "start": 1.84,
+        "end": 2.12
+      },
+      {
+        "text": "period",
+        "start": 2.12,
+        "end": 2.52
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "What time does Shabbani attend the first period?",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 1,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg041_audio_question_05_easy_read": {
+    "sourceHash": "50729637b6b3094e",
+    "hash": "c22d2784ca7c16a5",
+    "filename": "time-daniel-c22d2784ca7c16a5.mp3",
+    "duration": 3.153667,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "What time does Shabani attend the first period?",
+    "wordTimestamps": [
+      {
+        "text": "What",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "time",
+        "start": 0.16,
+        "end": 0.4600000000000001
+      },
+      {
+        "text": "does",
+        "start": 0.46,
+        "end": 0.72
+      },
+      {
+        "text": "Shabani",
+        "start": 0.72,
+        "end": 1.2
+      },
+      {
+        "text": "attend",
+        "start": 1.2,
+        "end": 1.56
+      },
+      {
+        "text": "the",
+        "start": 1.56,
+        "end": 1.84
+      },
+      {
+        "text": "first",
+        "start": 1.84,
+        "end": 2.12
+      },
+      {
+        "text": "period",
+        "start": 2.12,
+        "end": 2.52
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "What time does Shabbani attend the first period?",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 1,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg041_audio_question_06": {
+    "sourceHash": "f7d1d5e3a7eaa351",
+    "hash": "ffd968c3bf8c4948",
+    "filename": "time-daniel-ffd968c3bf8c4948.mp3",
+    "duration": 3.223333,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "What time does Shabani attend the second period?",
+    "wordTimestamps": [
+      {
+        "text": "What",
+        "start": 0,
+        "end": 0.14
+      },
+      {
+        "text": "time",
+        "start": 0.14,
+        "end": 0.46
+      },
+      {
+        "text": "does",
+        "start": 0.46,
+        "end": 0.7
+      },
+      {
+        "text": "Shabani",
+        "start": 0.7,
+        "end": 1.2
+      },
+      {
+        "text": "attend",
+        "start": 1.2,
+        "end": 1.56
+      },
+      {
+        "text": "the",
+        "start": 1.56,
+        "end": 1.84
+      },
+      {
+        "text": "second",
+        "start": 1.84,
+        "end": 2.18
+      },
+      {
+        "text": "period",
+        "start": 2.18,
+        "end": 2.6
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "What time does Shavani attend the second period?",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 1,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg041_audio_question_06_easy_read": {
+    "sourceHash": "f7d1d5e3a7eaa351",
+    "hash": "ffd968c3bf8c4948",
+    "filename": "time-daniel-ffd968c3bf8c4948.mp3",
+    "duration": 3.223333,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "What time does Shabani attend the second period?",
+    "wordTimestamps": [
+      {
+        "text": "What",
+        "start": 0,
+        "end": 0.14
+      },
+      {
+        "text": "time",
+        "start": 0.14,
+        "end": 0.46
+      },
+      {
+        "text": "does",
+        "start": 0.46,
+        "end": 0.7
+      },
+      {
+        "text": "Shabani",
+        "start": 0.7,
+        "end": 1.2
+      },
+      {
+        "text": "attend",
+        "start": 1.2,
+        "end": 1.56
+      },
+      {
+        "text": "the",
+        "start": 1.56,
+        "end": 1.84
+      },
+      {
+        "text": "second",
+        "start": 1.84,
+        "end": 2.18
+      },
+      {
+        "text": "period",
+        "start": 2.18,
+        "end": 2.6
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "What time does Shavani attend the second period?",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 1,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg041_audio_question_07": {
+    "sourceHash": "c25f3e0682ce24d1",
+    "hash": "da0d0886a0b5fcb6",
+    "filename": "time-daniel-da0d0886a0b5fcb6.mp3",
+    "duration": 3.1885,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "What time does Shabani go for his morning break?",
+    "wordTimestamps": [
+      {
+        "text": "What",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "time",
+        "start": 0.16,
+        "end": 0.48
+      },
+      {
+        "text": "does",
+        "start": 0.48,
+        "end": 0.72
+      },
+      {
+        "text": "Shabani",
+        "start": 0.72,
+        "end": 1.2
+      },
+      {
+        "text": "go",
+        "start": 1.2,
+        "end": 1.46
+      },
+      {
+        "text": "for",
+        "start": 1.46,
+        "end": 1.72
+      },
+      {
+        "text": "his",
+        "start": 1.72,
+        "end": 1.92
+      },
+      {
+        "text": "morning",
+        "start": 1.92,
+        "end": 2.2
+      },
+      {
+        "text": "break",
+        "start": 2.2,
+        "end": 2.62
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "What time does Shabbani go for his morning break?",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 1,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg041_audio_question_07_easy_read": {
+    "sourceHash": "c25f3e0682ce24d1",
+    "hash": "da0d0886a0b5fcb6",
+    "filename": "time-daniel-da0d0886a0b5fcb6.mp3",
+    "duration": 3.1885,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "What time does Shabani go for his morning break?",
+    "wordTimestamps": [
+      {
+        "text": "What",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "time",
+        "start": 0.16,
+        "end": 0.48
+      },
+      {
+        "text": "does",
+        "start": 0.48,
+        "end": 0.72
+      },
+      {
+        "text": "Shabani",
+        "start": 0.72,
+        "end": 1.2
+      },
+      {
+        "text": "go",
+        "start": 1.2,
+        "end": 1.46
+      },
+      {
+        "text": "for",
+        "start": 1.46,
+        "end": 1.72
+      },
+      {
+        "text": "his",
+        "start": 1.72,
+        "end": 1.92
+      },
+      {
+        "text": "morning",
+        "start": 1.92,
+        "end": 2.2
+      },
+      {
+        "text": "break",
+        "start": 2.2,
+        "end": 2.62
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "What time does Shabbani go for his morning break?",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 1,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg041_audio_question_08": {
+    "sourceHash": "c4c53fa487e8d639",
+    "hash": "d0c06bd02effa640",
+    "filename": "time-daniel-d0c06bd02effa640.mp3",
+    "duration": 3.200125,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "What time does Shabani attend the sixth period?",
+    "wordTimestamps": [
+      {
+        "text": "What",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "time",
+        "start": 0.16,
+        "end": 0.4600000000000001
+      },
+      {
+        "text": "does",
+        "start": 0.46,
+        "end": 0.7
+      },
+      {
+        "text": "Shabani",
+        "start": 0.7,
+        "end": 1.2
+      },
+      {
+        "text": "attend",
+        "start": 1.2,
+        "end": 1.56
+      },
+      {
+        "text": "the",
+        "start": 1.56,
+        "end": 1.84
+      },
+      {
+        "text": "sixth",
+        "start": 1.84,
+        "end": 2.1
+      },
+      {
+        "text": "period",
+        "start": 2.1,
+        "end": 2.56
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "What time does Shabbani attend the sixth period?",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 1,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg041_audio_question_08_easy_read": {
+    "sourceHash": "c4c53fa487e8d639",
+    "hash": "d0c06bd02effa640",
+    "filename": "time-daniel-d0c06bd02effa640.mp3",
+    "duration": 3.200125,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "What time does Shabani attend the sixth period?",
+    "wordTimestamps": [
+      {
+        "text": "What",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "time",
+        "start": 0.16,
+        "end": 0.4600000000000001
+      },
+      {
+        "text": "does",
+        "start": 0.46,
+        "end": 0.7
+      },
+      {
+        "text": "Shabani",
+        "start": 0.7,
+        "end": 1.2
+      },
+      {
+        "text": "attend",
+        "start": 1.2,
+        "end": 1.56
+      },
+      {
+        "text": "the",
+        "start": 1.56,
+        "end": 1.84
+      },
+      {
+        "text": "sixth",
+        "start": 1.84,
+        "end": 2.1
+      },
+      {
+        "text": "period",
+        "start": 2.1,
+        "end": 2.56
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "What time does Shabbani attend the sixth period?",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 1,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg041_audio_question_09": {
+    "sourceHash": "a931c3f836bf4a22",
+    "hash": "cfa7fe00cf0fc99b",
+    "filename": "time-daniel-cfa7fe00cf0fc99b.mp3",
+    "duration": 3.234958,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "What time does Shabani go for his lunch break?",
+    "wordTimestamps": [
+      {
+        "text": "What",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "time",
+        "start": 0.16,
+        "end": 0.48
+      },
+      {
+        "text": "does",
+        "start": 0.48,
+        "end": 0.7
+      },
+      {
+        "text": "Shabani",
+        "start": 0.7,
+        "end": 1.2
+      },
+      {
+        "text": "go",
+        "start": 1.2,
+        "end": 1.46
+      },
+      {
+        "text": "for",
+        "start": 1.46,
+        "end": 1.72
+      },
+      {
+        "text": "his",
+        "start": 1.72,
+        "end": 1.94
+      },
+      {
+        "text": "lunch",
+        "start": 1.94,
+        "end": 2.2
+      },
+      {
+        "text": "break",
+        "start": 2.2,
+        "end": 2.68
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "What time does Shabbani go for his lunch break?",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 1,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg041_audio_question_09_easy_read": {
+    "sourceHash": "a931c3f836bf4a22",
+    "hash": "cfa7fe00cf0fc99b",
+    "filename": "time-daniel-cfa7fe00cf0fc99b.mp3",
+    "duration": 3.234958,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "What time does Shabani go for his lunch break?",
+    "wordTimestamps": [
+      {
+        "text": "What",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "time",
+        "start": 0.16,
+        "end": 0.48
+      },
+      {
+        "text": "does",
+        "start": 0.48,
+        "end": 0.7
+      },
+      {
+        "text": "Shabani",
+        "start": 0.7,
+        "end": 1.2
+      },
+      {
+        "text": "go",
+        "start": 1.2,
+        "end": 1.46
+      },
+      {
+        "text": "for",
+        "start": 1.46,
+        "end": 1.72
+      },
+      {
+        "text": "his",
+        "start": 1.72,
+        "end": 1.94
+      },
+      {
+        "text": "lunch",
+        "start": 1.94,
+        "end": 2.2
+      },
+      {
+        "text": "break",
+        "start": 2.2,
+        "end": 2.68
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "What time does Shabbani go for his lunch break?",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 1,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg041_audio_question_10": {
+    "sourceHash": "d349f3c3fcd4699d",
+    "hash": "c8de8cad0c4d9731",
+    "filename": "time-daniel-c8de8cad0c4d9731.mp3",
+    "duration": 3.118833,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "What time does Shabani attend the eighth period?",
+    "wordTimestamps": [
+      {
+        "text": "What",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "time",
+        "start": 0.16,
+        "end": 0.48
+      },
+      {
+        "text": "does",
+        "start": 0.48,
+        "end": 0.7
+      },
+      {
+        "text": "Shabani",
+        "start": 0.7,
+        "end": 1.2
+      },
+      {
+        "text": "attend",
+        "start": 1.2,
+        "end": 1.58
+      },
+      {
+        "text": "the",
+        "start": 1.58,
+        "end": 1.84
+      },
+      {
+        "text": "eighth",
+        "start": 1.84,
+        "end": 2.22
+      },
+      {
+        "text": "period",
+        "start": 2.22,
+        "end": 2.46
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "What time does Shabbani attend the 8th period?",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 2,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg041_audio_question_10_easy_read": {
+    "sourceHash": "d349f3c3fcd4699d",
+    "hash": "c8de8cad0c4d9731",
+    "filename": "time-daniel-c8de8cad0c4d9731.mp3",
+    "duration": 3.118833,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "What time does Shabani attend the eighth period?",
+    "wordTimestamps": [
+      {
+        "text": "What",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "time",
+        "start": 0.16,
+        "end": 0.48
+      },
+      {
+        "text": "does",
+        "start": 0.48,
+        "end": 0.7
+      },
+      {
+        "text": "Shabani",
+        "start": 0.7,
+        "end": 1.2
+      },
+      {
+        "text": "attend",
+        "start": 1.2,
+        "end": 1.58
+      },
+      {
+        "text": "the",
+        "start": 1.58,
+        "end": 1.84
+      },
+      {
+        "text": "eighth",
+        "start": 1.84,
+        "end": 2.22
+      },
+      {
+        "text": "period",
+        "start": 2.22,
+        "end": 2.46
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "What time does Shabbani attend the 8th period?",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 2,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg041_audio_question_11": {
+    "sourceHash": "dd5dc18d22ad2668",
+    "hash": "3b93d1b034f0c944",
+    "filename": "time-daniel-3b93d1b034f0c944.mp3",
+    "duration": 4.024417,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "What time does Shabani participate in sports and games?",
+    "wordTimestamps": [
+      {
+        "text": "What",
+        "start": 0,
+        "end": 0.18
+      },
+      {
+        "text": "time",
+        "start": 0.18,
+        "end": 0.46
+      },
+      {
+        "text": "does",
+        "start": 0.46,
+        "end": 0.72
+      },
+      {
+        "text": "Shabani",
+        "start": 0.72,
+        "end": 1.2
+      },
+      {
+        "text": "participate",
+        "start": 1.2,
+        "end": 1.72
+      },
+      {
+        "text": "in",
+        "start": 1.72,
+        "end": 2.26
+      },
+      {
+        "text": "sports",
+        "start": 2.26,
+        "end": 2.58
+      },
+      {
+        "text": "and",
+        "start": 2.58,
+        "end": 2.9
+      },
+      {
+        "text": "games",
+        "start": 2.9,
+        "end": 3.26
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "What time does Shabbony participate in sports and games?",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 1,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg041_audio_question_11_easy_read": {
+    "sourceHash": "dd5dc18d22ad2668",
+    "hash": "3b93d1b034f0c944",
+    "filename": "time-daniel-3b93d1b034f0c944.mp3",
+    "duration": 4.024417,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "What time does Shabani participate in sports and games?",
+    "wordTimestamps": [
+      {
+        "text": "What",
+        "start": 0,
+        "end": 0.18
+      },
+      {
+        "text": "time",
+        "start": 0.18,
+        "end": 0.46
+      },
+      {
+        "text": "does",
+        "start": 0.46,
+        "end": 0.72
+      },
+      {
+        "text": "Shabani",
+        "start": 0.72,
+        "end": 1.2
+      },
+      {
+        "text": "participate",
+        "start": 1.2,
+        "end": 1.72
+      },
+      {
+        "text": "in",
+        "start": 1.72,
+        "end": 2.26
+      },
+      {
+        "text": "sports",
+        "start": 2.26,
+        "end": 2.58
+      },
+      {
+        "text": "and",
+        "start": 2.58,
+        "end": 2.9
+      },
+      {
+        "text": "games",
+        "start": 2.9,
+        "end": 3.26
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "What time does Shabbony participate in sports and games?",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 1,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg041_audio_question_12": {
+    "sourceHash": "8147eb4d5823cc77",
+    "hash": "a102b136e4c5f5ed",
+    "filename": "time-daniel-a102b136e4c5f5ed.mp3",
+    "duration": 3.223333,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "What time does Shabani attend the closing parade?",
+    "wordTimestamps": [
+      {
+        "text": "What",
+        "start": 0,
+        "end": 0.14
+      },
+      {
+        "text": "time",
+        "start": 0.14,
+        "end": 0.48
+      },
+      {
+        "text": "does",
+        "start": 0.48,
+        "end": 0.72
+      },
+      {
+        "text": "Shabani",
+        "start": 0.72,
+        "end": 1.2
+      },
+      {
+        "text": "attend",
+        "start": 1.2,
+        "end": 1.56
+      },
+      {
+        "text": "the",
+        "start": 1.56,
+        "end": 1.84
+      },
+      {
+        "text": "closing",
+        "start": 1.84,
+        "end": 2.16
+      },
+      {
+        "text": "parade",
+        "start": 2.16,
+        "end": 2.62
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "What time does Shabbani attend the closing parade?",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 1,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg041_audio_question_12_easy_read": {
+    "sourceHash": "8147eb4d5823cc77",
+    "hash": "a102b136e4c5f5ed",
+    "filename": "time-daniel-a102b136e4c5f5ed.mp3",
+    "duration": 3.223333,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "What time does Shabani attend the closing parade?",
+    "wordTimestamps": [
+      {
+        "text": "What",
+        "start": 0,
+        "end": 0.14
+      },
+      {
+        "text": "time",
+        "start": 0.14,
+        "end": 0.48
+      },
+      {
+        "text": "does",
+        "start": 0.48,
+        "end": 0.72
+      },
+      {
+        "text": "Shabani",
+        "start": 0.72,
+        "end": 1.2
+      },
+      {
+        "text": "attend",
+        "start": 1.2,
+        "end": 1.56
+      },
+      {
+        "text": "the",
+        "start": 1.56,
+        "end": 1.84
+      },
+      {
+        "text": "closing",
+        "start": 1.84,
+        "end": 2.16
+      },
+      {
+        "text": "parade",
+        "start": 2.16,
+        "end": 2.62
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "What time does Shabbani attend the closing parade?",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 1,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg041_im003": {
+    "sourceHash": "deb082da410df08b",
+    "hash": "22b8d654825e4200",
+    "filename": "time-daniel-22b8d654825e4200.mp3",
+    "duration": 3.151625,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "Shabani’s daily routine, continued.",
+    "wordTimestamps": [
+      {
+        "text": "Shabani’s",
+        "start": 0,
+        "end": 0.68
+      },
+      {
+        "text": "daily",
+        "start": 0.68,
+        "end": 0.86
+      },
+      {
+        "text": "routine",
+        "start": 0.86,
+        "end": 1.32
+      },
+      {
+        "text": "continued",
+        "start": 1.96,
+        "end": 2.44
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "Shabbonese daily routine, continued.",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 1,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg041_im003_easy_read": {
+    "sourceHash": "deb082da410df08b",
+    "hash": "22b8d654825e4200",
+    "filename": "time-daniel-22b8d654825e4200.mp3",
+    "duration": 3.151625,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "Shabani’s daily routine, continued.",
+    "wordTimestamps": [
+      {
+        "text": "Shabani’s",
+        "start": 0,
+        "end": 0.68
+      },
+      {
+        "text": "daily",
+        "start": 0.68,
+        "end": 0.86
+      },
+      {
+        "text": "routine",
+        "start": 0.86,
+        "end": 1.32
+      },
+      {
+        "text": "continued",
+        "start": 1.96,
+        "end": 2.44
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "Shabbonese daily routine, continued.",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 1,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg041_n0002": {
+    "sourceHash": "8a1e750176300267",
+    "hash": "6176b81c0734bcf1",
+    "filename": "time-daniel-6176b81c0734bcf1.mp3",
+    "duration": 2.922208,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "nine twenty am attends the third period",
+    "wordTimestamps": [
+      {
+        "text": "09",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "20",
+        "start": 0.24,
+        "end": 0.63
+      },
+      {
+        "text": "am",
+        "start": 0.63,
+        "end": 1.02
+      },
+      {
+        "text": "attends",
+        "start": 1.02,
+        "end": 1.3
+      },
+      {
+        "text": "the",
+        "start": 1.3,
+        "end": 1.66
+      },
+      {
+        "text": "third",
+        "start": 1.66,
+        "end": 1.9
+      },
+      {
+        "text": "period",
+        "start": 1.9,
+        "end": 2.28
+      }
+    ],
+    "verification": "exact speech-recognition transcript match",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "9.20am attends the third period.",
+    "transcriptExact": true,
+    "recognitionWordDifferences": 0,
+    "timingMethod": "recognized word intervals",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": [
+      {
+        "hour": 9,
+        "minute": 20,
+        "period": "am"
+      }
+    ]
+  },
+  "pg041_n0002_easy_read": {
+    "sourceHash": "bc0bd0dcaaac318b",
+    "hash": "4aa524f078416f7b",
+    "filename": "time-daniel-4aa524f078416f7b.mp3",
+    "duration": 4.177958,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "At nine twenty am, Shabani attends the 3rd period.",
+    "wordTimestamps": [
+      {
+        "text": "At",
+        "start": 0,
+        "end": 0.12
+      },
+      {
+        "text": "09",
+        "start": 0.12,
+        "end": 0.38
+      },
+      {
+        "text": "20",
+        "start": 0.38,
+        "end": 0.91
+      },
+      {
+        "text": "am",
+        "start": 0.91,
+        "end": 1.44
+      },
+      {
+        "text": "Shabani",
+        "start": 1.68,
+        "end": 2.2
+      },
+      {
+        "text": "attends",
+        "start": 2.2,
+        "end": 2.56
+      },
+      {
+        "text": "the",
+        "start": 2.56,
+        "end": 2.92
+      },
+      {
+        "text": "3rd",
+        "start": 2.92,
+        "end": 3.14
+      },
+      {
+        "text": "period",
+        "start": 3.14,
+        "end": 3.54
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "At 9.20am, Chabony attends the third period.",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 2,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": [
+      {
+        "hour": 9,
+        "minute": 20,
+        "period": "am"
+      }
+    ]
+  },
+  "pg041_n0003": {
+    "sourceHash": "5879ea06726e830e",
+    "hash": "777f919f61f3c3f7",
+    "filename": "time-daniel-777f919f61f3c3f7.mp3",
+    "duration": 2.90375,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "ten o'clock am goes for his morning break",
+    "wordTimestamps": [
+      {
+        "text": "10",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "00",
+        "start": 0.28,
+        "end": 0.54
+      },
+      {
+        "text": "am",
+        "start": 0.54,
+        "end": 0.82
+      },
+      {
+        "text": "goes",
+        "start": 0.82,
+        "end": 1.2
+      },
+      {
+        "text": "for",
+        "start": 1.2,
+        "end": 1.44
+      },
+      {
+        "text": "his",
+        "start": 1.44,
+        "end": 1.62
+      },
+      {
+        "text": "morning",
+        "start": 1.62,
+        "end": 1.92
+      },
+      {
+        "text": "break",
+        "start": 1.92,
+        "end": 2.32
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "10 o'clock am goes for his morning break.",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 2,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": [
+      {
+        "hour": 10,
+        "minute": 0,
+        "period": "am"
+      }
+    ]
+  },
+  "pg041_n0003_easy_read": {
+    "sourceHash": "139d2234543d4885",
+    "hash": "68672365546cf011",
+    "filename": "time-daniel-68672365546cf011.mp3",
+    "duration": 4.177958,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "At ten o'clock am, Shabani goes for his morning break.",
+    "wordTimestamps": [
+      {
+        "text": "At",
+        "start": 0,
+        "end": 0.14
+      },
+      {
+        "text": "10",
+        "start": 0.14,
+        "end": 0.36
+      },
+      {
+        "text": "00",
+        "start": 0.52,
+        "end": 0.78
+      },
+      {
+        "text": "am",
+        "start": 0.78,
+        "end": 1.38
+      },
+      {
+        "text": "Shabani",
+        "start": 1.76,
+        "end": 2.16
+      },
+      {
+        "text": "goes",
+        "start": 2.16,
+        "end": 2.42
+      },
+      {
+        "text": "for",
+        "start": 2.42,
+        "end": 2.72
+      },
+      {
+        "text": "his",
+        "start": 2.72,
+        "end": 2.9
+      },
+      {
+        "text": "morning",
+        "start": 2.9,
+        "end": 3.18
+      },
+      {
+        "text": "break",
+        "start": 3.18,
+        "end": 3.6
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "At 10 o'clock a.m. Shabbony goes for his morning break.",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 3,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": [
+      {
+        "hour": 10,
+        "minute": 0,
+        "period": "am"
+      }
+    ]
+  },
+  "pg041_n0004": {
+    "sourceHash": "00f1beb4afe930f0",
+    "hash": "dfa42784850d1b15",
+    "filename": "time-daniel-dfa42784850d1b15.mp3",
+    "duration": 2.892125,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "ten thirty am attends the fourth period",
+    "wordTimestamps": [
+      {
+        "text": "10",
+        "start": 0,
+        "end": 0.18
+      },
+      {
+        "text": "30",
+        "start": 0.18,
+        "end": 0.5800000000000001
+      },
+      {
+        "text": "am",
+        "start": 0.5800000000000001,
+        "end": 0.98
+      },
+      {
+        "text": "attends",
+        "start": 0.98,
+        "end": 1.26
+      },
+      {
+        "text": "the",
+        "start": 1.26,
+        "end": 1.6
+      },
+      {
+        "text": "fourth",
+        "start": 1.6,
+        "end": 1.86
+      },
+      {
+        "text": "period",
+        "start": 1.86,
+        "end": 2.26
+      }
+    ],
+    "verification": "exact speech-recognition transcript match",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "10.30am attends the fourth period.",
+    "transcriptExact": true,
+    "recognitionWordDifferences": 0,
+    "timingMethod": "recognized word intervals",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": [
+      {
+        "hour": 10,
+        "minute": 30,
+        "period": "am"
+      }
+    ]
+  },
+  "pg041_n0004_easy_read": {
+    "sourceHash": "f9b14acf33535281",
+    "hash": "98e63c92df91e6ba",
+    "filename": "time-daniel-98e63c92df91e6ba.mp3",
+    "duration": 4.222875,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "At ten thirty am, Shabani attends the 4th period.",
+    "wordTimestamps": [
+      {
+        "text": "At",
+        "start": 0,
+        "end": 0.12
+      },
+      {
+        "text": "10",
+        "start": 0.12,
+        "end": 0.4
+      },
+      {
+        "text": "30",
+        "start": 0.4,
+        "end": 0.9400000000000001
+      },
+      {
+        "text": "am",
+        "start": 0.9400000000000001,
+        "end": 1.48
+      },
+      {
+        "text": "Shabani",
+        "start": 1.68,
+        "end": 2.22
+      },
+      {
+        "text": "attends",
+        "start": 2.22,
+        "end": 2.58
+      },
+      {
+        "text": "the",
+        "start": 2.58,
+        "end": 2.92
+      },
+      {
+        "text": "4th",
+        "start": 2.92,
+        "end": 3.16
+      },
+      {
+        "text": "period",
+        "start": 3.16,
+        "end": 3.6
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "At 10.30am, Chabani attends the fourth period.",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 2,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": [
+      {
+        "hour": 10,
+        "minute": 30,
+        "period": "am"
+      }
+    ]
+  },
+  "pg041_n0005": {
+    "sourceHash": "49365cfe8c1f1aa6",
+    "hash": "7a1fb7c06f2fa9f5",
+    "filename": "time-daniel-7a1fb7c06f2fa9f5.mp3",
+    "duration": 2.957333,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "eleven ten am attends the fifth period",
+    "wordTimestamps": [
+      {
+        "text": "11",
+        "start": 0,
+        "end": 0.3
+      },
+      {
+        "text": "10",
+        "start": 0.3,
+        "end": 0.62
+      },
+      {
+        "text": "am",
+        "start": 0.62,
+        "end": 1.06
+      },
+      {
+        "text": "attends",
+        "start": 1.3,
+        "end": 1.3
+      },
+      {
+        "text": "the",
+        "start": 1.3,
+        "end": 1.64
+      },
+      {
+        "text": "fifth",
+        "start": 1.64,
+        "end": 1.86
+      },
+      {
+        "text": "period",
+        "start": 1.86,
+        "end": 2.34
+      }
+    ],
+    "verification": "exact speech-recognition transcript match",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "11 10 a.m. attends the fifth period.",
+    "transcriptExact": true,
+    "recognitionWordDifferences": 0,
+    "timingMethod": "recognized word intervals",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": [
+      {
+        "hour": 11,
+        "minute": 10,
+        "period": "am"
+      }
+    ]
+  },
+  "pg041_n0005_easy_read": {
+    "sourceHash": "b6c4d3002ff152eb",
+    "hash": "09e2225b98f0f3c7",
+    "filename": "time-daniel-09e2225b98f0f3c7.mp3",
+    "duration": 4.21125,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "At eleven ten am, Shabani attends the 5th period.",
+    "wordTimestamps": [
+      {
+        "text": "At",
+        "start": 0,
+        "end": 0.12
+      },
+      {
+        "text": "11",
+        "start": 0.12,
+        "end": 0.4
+      },
+      {
+        "text": "10",
+        "start": 0.4,
+        "end": 0.82
+      },
+      {
+        "text": "am",
+        "start": 0.82,
+        "end": 1.34
+      },
+      {
+        "text": "Shabani",
+        "start": 1.64,
+        "end": 2.16
+      },
+      {
+        "text": "attends",
+        "start": 2.16,
+        "end": 2.52
+      },
+      {
+        "text": "the",
+        "start": 2.52,
+        "end": 2.88
+      },
+      {
+        "text": "5th",
+        "start": 2.88,
+        "end": 3.1
+      },
+      {
+        "text": "period",
+        "start": 3.1,
+        "end": 3.58
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "At 11.10 am, Chabani attends the fifth period.",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 2,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": [
+      {
+        "hour": 11,
+        "minute": 10,
+        "period": "am"
+      }
+    ]
+  },
+  "pg041_n0006": {
+    "sourceHash": "8e64d292db5abf26",
+    "hash": "f047a65b5e9a6678",
+    "filename": "time-daniel-f047a65b5e9a6678.mp3",
+    "duration": 3.201167,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "eleven fifty am attends the sixth period",
+    "wordTimestamps": [
+      {
+        "text": "11",
+        "start": 0,
+        "end": 0.26
+      },
+      {
+        "text": "50",
+        "start": 0.26,
+        "end": 0.73
+      },
+      {
+        "text": "am",
+        "start": 0.73,
+        "end": 1.2
+      },
+      {
+        "text": "attends",
+        "start": 1.2,
+        "end": 1.5
+      },
+      {
+        "text": "the",
+        "start": 1.5,
+        "end": 1.84
+      },
+      {
+        "text": "sixth",
+        "start": 1.84,
+        "end": 2.12
+      },
+      {
+        "text": "period",
+        "start": 2.12,
+        "end": 2.58
+      }
+    ],
+    "verification": "exact speech-recognition transcript match",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "11.50am attends the sixth period.",
+    "transcriptExact": true,
+    "recognitionWordDifferences": 0,
+    "timingMethod": "recognized word intervals",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": [
+      {
+        "hour": 11,
+        "minute": 50,
+        "period": "am"
+      }
+    ]
+  },
+  "pg041_n0006_easy_read": {
+    "sourceHash": "7ab0a5256812affe",
+    "hash": "6959f706ce4db55c",
+    "filename": "time-daniel-6959f706ce4db55c.mp3",
+    "duration": 4.455083,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "At eleven fifty am, Shabani attends the 6th period.",
+    "wordTimestamps": [
+      {
+        "text": "At",
+        "start": 0,
+        "end": 0.12
+      },
+      {
+        "text": "11",
+        "start": 0.12,
+        "end": 0.4
+      },
+      {
+        "text": "50",
+        "start": 0.4,
+        "end": 1.02
+      },
+      {
+        "text": "am",
+        "start": 1.02,
+        "end": 1.46
+      },
+      {
+        "text": "Shabani",
+        "start": 2.06,
+        "end": 2.38
+      },
+      {
+        "text": "attends",
+        "start": 2.38,
+        "end": 2.74
+      },
+      {
+        "text": "the",
+        "start": 2.74,
+        "end": 3.08
+      },
+      {
+        "text": "6th",
+        "start": 3.08,
+        "end": 3.36
+      },
+      {
+        "text": "period",
+        "start": 3.36,
+        "end": 3.84
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "At 11.50 am, Chabony attends the sixth period.",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 2,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": [
+      {
+        "hour": 11,
+        "minute": 50,
+        "period": "am"
+      }
+    ]
+  },
+  "pg041_n0007": {
+    "sourceHash": "9dd7953175f87224",
+    "hash": "de92160101fc3f37",
+    "filename": "time-daniel-de92160101fc3f37.mp3",
+    "duration": 3.194,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "twelve thirty pm goes for his lunch break",
+    "wordTimestamps": [
+      {
+        "text": "12",
+        "start": 0,
+        "end": 0.3
+      },
+      {
+        "text": "30",
+        "start": 0.3,
+        "end": 0.6
+      },
+      {
+        "text": "pm",
+        "start": 0.6,
+        "end": 0.98
+      },
+      {
+        "text": "goes",
+        "start": 0.98,
+        "end": 1.44
+      },
+      {
+        "text": "for",
+        "start": 1.44,
+        "end": 1.68
+      },
+      {
+        "text": "his",
+        "start": 1.68,
+        "end": 1.9
+      },
+      {
+        "text": "lunch",
+        "start": 1.9,
+        "end": 2.14
+      },
+      {
+        "text": "break",
+        "start": 2.14,
+        "end": 2.62
+      }
+    ],
+    "verification": "exact speech-recognition transcript match",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "12.30 pm goes for his lunch break.",
+    "transcriptExact": true,
+    "recognitionWordDifferences": 0,
+    "timingMethod": "recognized word intervals",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": [
+      {
+        "hour": 12,
+        "minute": 30,
+        "period": "pm"
+      }
+    ]
+  },
+  "pg041_n0007_easy_read": {
+    "sourceHash": "903a162b3f8716fa",
+    "hash": "ea048eaeeed90fb9",
+    "filename": "time-daniel-ea048eaeeed90fb9.mp3",
+    "duration": 4.431875,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "At twelve thirty pm, Shabani goes for his lunch break.",
+    "wordTimestamps": [
+      {
+        "text": "At",
+        "start": 0,
+        "end": 0.12
+      },
+      {
+        "text": "12",
+        "start": 0.12,
+        "end": 0.44
+      },
+      {
+        "text": "30",
+        "start": 0.44,
+        "end": 1.02
+      },
+      {
+        "text": "pm",
+        "start": 1.02,
+        "end": 1.6
+      },
+      {
+        "text": "Shabani",
+        "start": 1.84,
+        "end": 2.36
+      },
+      {
+        "text": "goes",
+        "start": 2.36,
+        "end": 2.66
+      },
+      {
+        "text": "for",
+        "start": 2.66,
+        "end": 2.92
+      },
+      {
+        "text": "his",
+        "start": 2.92,
+        "end": 3.14
+      },
+      {
+        "text": "lunch",
+        "start": 3.14,
+        "end": 3.38
+      },
+      {
+        "text": "break",
+        "start": 3.38,
+        "end": 3.88
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "At 12.30pm, Chabony goes for his lunch break.",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 1,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": [
+      {
+        "hour": 12,
+        "minute": 30,
+        "period": "pm"
+      }
+    ]
+  },
+  "pg041_n0008": {
+    "sourceHash": "6069b753f05dbb5e",
+    "hash": "9d68ab3ebbd14115",
+    "filename": "time-daniel-9d68ab3ebbd14115.mp3",
+    "duration": 2.997292,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "two thirty pm attends the seventh period",
+    "wordTimestamps": [
+      {
+        "text": "02",
+        "start": 0,
+        "end": 0.14
+      },
+      {
+        "text": "30",
+        "start": 0.14,
+        "end": 0.48
+      },
+      {
+        "text": "pm",
+        "start": 0.48,
+        "end": 0.82
+      },
+      {
+        "text": "attends",
+        "start": 0.82,
+        "end": 1.26
+      },
+      {
+        "text": "the",
+        "start": 1.26,
+        "end": 1.6
+      },
+      {
+        "text": "seventh",
+        "start": 1.6,
+        "end": 1.92
+      },
+      {
+        "text": "period",
+        "start": 1.92,
+        "end": 2.34
+      }
+    ],
+    "verification": "exact speech-recognition transcript match",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "2.30pm attends the seventh period.",
+    "transcriptExact": true,
+    "recognitionWordDifferences": 0,
+    "timingMethod": "recognized word intervals",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": [
+      {
+        "hour": 2,
+        "minute": 30,
+        "period": "pm"
+      }
+    ]
+  },
+  "pg041_n0008_easy_read": {
+    "sourceHash": "feb6859907f4f777",
+    "hash": "b2f1789c5c0ab4af",
+    "filename": "time-daniel-b2f1789c5c0ab4af.mp3",
+    "duration": 4.292542,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "At two thirty pm, Shabani attends the 7th period.",
+    "wordTimestamps": [
+      {
+        "text": "At",
+        "start": 0,
+        "end": 0.14
+      },
+      {
+        "text": "02",
+        "start": 0.14,
+        "end": 0.36
+      },
+      {
+        "text": "30",
+        "start": 0.36,
+        "end": 0.89
+      },
+      {
+        "text": "pm",
+        "start": 0.89,
+        "end": 1.42
+      },
+      {
+        "text": "Shabani",
+        "start": 1.64,
+        "end": 2.2
+      },
+      {
+        "text": "attends",
+        "start": 2.2,
+        "end": 2.56
+      },
+      {
+        "text": "the",
+        "start": 2.56,
+        "end": 2.9
+      },
+      {
+        "text": "7th",
+        "start": 2.9,
+        "end": 3.22
+      },
+      {
+        "text": "period",
+        "start": 3.22,
+        "end": 3.64
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "At 2.30pm, Chabani attends the seventh period.",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 2,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": [
+      {
+        "hour": 2,
+        "minute": 30,
+        "period": "pm"
+      }
+    ]
+  },
+  "pg041_n0009": {
+    "sourceHash": "4bf258347f551efc",
+    "hash": "b631a59c83f8a2c4",
+    "filename": "time-daniel-b631a59c83f8a2c4.mp3",
+    "duration": 2.86475,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "three ten pm attends the eighth period",
+    "wordTimestamps": [
+      {
+        "text": "03",
+        "start": 0,
+        "end": 0.22
+      },
+      {
+        "text": "10",
+        "start": 0.22,
+        "end": 0.52
+      },
+      {
+        "text": "pm",
+        "start": 0.52,
+        "end": 1
+      },
+      {
+        "text": "attends",
+        "start": 1.18,
+        "end": 1.24
+      },
+      {
+        "text": "the",
+        "start": 1.24,
+        "end": 1.58
+      },
+      {
+        "text": "eighth",
+        "start": 1.58,
+        "end": 1.8
+      },
+      {
+        "text": "period",
+        "start": 1.8,
+        "end": 2.22
+      }
+    ],
+    "verification": "exact speech-recognition transcript match",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "3 10 p.m. attends the eighth period.",
+    "transcriptExact": true,
+    "recognitionWordDifferences": 0,
+    "timingMethod": "recognized word intervals",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": [
+      {
+        "hour": 3,
+        "minute": 10,
+        "period": "pm"
+      }
+    ]
+  },
+  "pg041_n0009_easy_read": {
+    "sourceHash": "7f57bff13807af9c",
+    "hash": "10b2c0d496a64534",
+    "filename": "time-daniel-10b2c0d496a64534.mp3",
+    "duration": 4.071958,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "At three ten pm, Shabani attends the 8th period.",
+    "wordTimestamps": [
+      {
+        "text": "At",
+        "start": 0,
+        "end": 0.14
+      },
+      {
+        "text": "03",
+        "start": 0.14,
+        "end": 0.36
+      },
+      {
+        "text": "10",
+        "start": 0.36,
+        "end": 0.8400000000000001
+      },
+      {
+        "text": "pm",
+        "start": 0.8400000000000001,
+        "end": 1.32
+      },
+      {
+        "text": "Shabani",
+        "start": 1.56,
+        "end": 2.1
+      },
+      {
+        "text": "attends",
+        "start": 2.1,
+        "end": 2.44
+      },
+      {
+        "text": "the",
+        "start": 2.44,
+        "end": 2.8
+      },
+      {
+        "text": "8th",
+        "start": 2.8,
+        "end": 3.18
+      },
+      {
+        "text": "period",
+        "start": 3.18,
+        "end": 3.46
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "At 3.10pm, Shabbani attends the 8th period.",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 1,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": [
+      {
+        "hour": 3,
+        "minute": 10,
+        "period": "pm"
+      }
+    ]
+  },
+  "pg041_n0010": {
+    "sourceHash": "992ff797b1c0da22",
+    "hash": "b09041c78e9a080f",
+    "filename": "time-daniel-b09041c78e9a080f.mp3",
+    "duration": 3.979292,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "three fifty pm participates in sports and games",
+    "wordTimestamps": [
+      {
+        "text": "03",
+        "start": 0,
+        "end": 0.14
+      },
+      {
+        "text": "50",
+        "start": 0.14,
+        "end": 0.28
+      },
+      {
+        "text": "pm",
+        "start": 0.28,
+        "end": 1
+      },
+      {
+        "text": "participates",
+        "start": 1,
+        "end": 1.72
+      },
+      {
+        "text": "in",
+        "start": 1.72,
+        "end": 2.22
+      },
+      {
+        "text": "sports",
+        "start": 2.22,
+        "end": 2.56
+      },
+      {
+        "text": "and",
+        "start": 2.56,
+        "end": 2.86
+      },
+      {
+        "text": "games",
+        "start": 2.86,
+        "end": 3.22
+      }
+    ],
+    "verification": "exact speech-recognition transcript match",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "350 PM participates in sports and games.",
+    "transcriptExact": true,
+    "recognitionWordDifferences": 0,
+    "timingMethod": "recognized word intervals",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": [
+      {
+        "hour": 3,
+        "minute": 50,
+        "period": "pm"
+      }
+    ]
+  },
+  "pg041_n0010_easy_read": {
+    "sourceHash": "20eec7341a65977d",
+    "hash": "76838808f835c8ec",
+    "filename": "time-daniel-76838808f835c8ec.mp3",
+    "duration": 4.954292,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "At three fifty pm, Shabani takes part in sports and games.",
+    "wordTimestamps": [
+      {
+        "text": "At",
+        "start": 0,
+        "end": 0.14
+      },
+      {
+        "text": "03",
+        "start": 0.14,
+        "end": 0.36
+      },
+      {
+        "text": "50",
+        "start": 0.36,
+        "end": 0.92
+      },
+      {
+        "text": "pm",
+        "start": 0.92,
+        "end": 1.48
+      },
+      {
+        "text": "Shabani",
+        "start": 1.72,
+        "end": 2.24
+      },
+      {
+        "text": "takes",
+        "start": 2.24,
+        "end": 2.66
+      },
+      {
+        "text": "part",
+        "start": 2.66,
+        "end": 2.9
+      },
+      {
+        "text": "in",
+        "start": 2.9,
+        "end": 3.2
+      },
+      {
+        "text": "sports",
+        "start": 3.2,
+        "end": 3.48
+      },
+      {
+        "text": "and",
+        "start": 3.48,
+        "end": 3.84
+      },
+      {
+        "text": "games",
+        "start": 3.84,
+        "end": 4.4
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "At 3.50pm, Shabbony takes part in sports and games.",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 1,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": [
+      {
+        "hour": 3,
+        "minute": 50,
+        "period": "pm"
+      }
+    ]
+  },
+  "pg041_n0011": {
+    "sourceHash": "23d3222ac1a488cb",
+    "hash": "77638116d3167210",
+    "filename": "time-daniel-77638116d3167210.mp3",
+    "duration": 3.195083,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "five o'clock pm attends the closing parade",
+    "wordTimestamps": [
+      {
+        "text": "05",
+        "start": 0,
+        "end": 0.26
+      },
+      {
+        "text": "00",
+        "start": 0.46,
+        "end": 0.72
+      },
+      {
+        "text": "pm",
+        "start": 0.72,
+        "end": 1.24
+      },
+      {
+        "text": "attends",
+        "start": 1.46,
+        "end": 1.46
+      },
+      {
+        "text": "the",
+        "start": 1.46,
+        "end": 1.8
+      },
+      {
+        "text": "closing",
+        "start": 1.8,
+        "end": 2.12
+      },
+      {
+        "text": "parade",
+        "start": 2.12,
+        "end": 2.5
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "5 o'clock p.m. attends the closing parade.",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 2,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": [
+      {
+        "hour": 5,
+        "minute": 0,
+        "period": "pm"
+      }
+    ]
+  },
+  "pg041_n0011_easy_read": {
+    "sourceHash": "14add2cc632feecc",
+    "hash": "4e64c0d4f77ee1cc",
+    "filename": "time-daniel-4e64c0d4f77ee1cc.mp3",
+    "duration": 4.408625,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "At five o'clock pm, Shabani attends the closing parade.",
+    "wordTimestamps": [
+      {
+        "text": "At",
+        "start": 0,
+        "end": 0.14
+      },
+      {
+        "text": "05",
+        "start": 0.14,
+        "end": 0.4
+      },
+      {
+        "text": "00",
+        "start": 0.58,
+        "end": 0.86
+      },
+      {
+        "text": "pm",
+        "start": 0.86,
+        "end": 1.8599999999999999
+      },
+      {
+        "text": "Shabani",
+        "start": 1.86,
+        "end": 2.34
+      },
+      {
+        "text": "attends",
+        "start": 2.34,
+        "end": 2.68
+      },
+      {
+        "text": "the",
+        "start": 2.68,
+        "end": 3.02
+      },
+      {
+        "text": "closing",
+        "start": 3.02,
+        "end": 3.36
+      },
+      {
+        "text": "parade",
+        "start": 3.36,
+        "end": 3.76
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "At 5 o'clock p.m., Shabbani attends the closing parade.",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 3,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": [
+      {
+        "hour": 5,
+        "minute": 0,
+        "period": "pm"
+      }
+    ]
+  },
+  "pg041_n0013": {
+    "sourceHash": "02d7975fcc512e87",
+    "hash": "2fa16dc763e63e32",
+    "filename": "time-daniel-2fa16dc763e63e32.mp3",
+    "duration": 0.56575,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "(i)",
+    "wordTimestamps": [
+      {
+        "text": "i",
+        "start": 0,
+        "end": 0.18
+      }
+    ],
+    "verification": "exact speech-recognition transcript match",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "I",
+    "transcriptExact": true,
+    "recognitionWordDifferences": 0,
+    "timingMethod": "recognized word intervals",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg041_n0013_easy_read": {
+    "sourceHash": "02d7975fcc512e87",
+    "hash": "2fa16dc763e63e32",
+    "filename": "time-daniel-2fa16dc763e63e32.mp3",
+    "duration": 0.56575,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "(i)",
+    "wordTimestamps": [
+      {
+        "text": "i",
+        "start": 0,
+        "end": 0.18
+      }
+    ],
+    "verification": "exact speech-recognition transcript match",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "I",
+    "transcriptExact": true,
+    "recognitionWordDifferences": 0,
+    "timingMethod": "recognized word intervals",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg041_n0014": {
+    "sourceHash": "2478b1c0e882dec0",
+    "hash": "7d3d0040ef165cdf",
+    "filename": "time-daniel-7d3d0040ef165cdf.mp3",
+    "duration": 4.873958,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "In pairs, ask and answer the questions on Shabani’s daily routine.",
+    "wordTimestamps": [
+      {
+        "text": "In",
+        "start": 0,
+        "end": 0.12
+      },
+      {
+        "text": "pairs",
+        "start": 0.12,
+        "end": 0.42
+      },
+      {
+        "text": "ask",
+        "start": 0.9,
+        "end": 1.14
+      },
+      {
+        "text": "and",
+        "start": 1.14,
+        "end": 1.36
+      },
+      {
+        "text": "answer",
+        "start": 1.36,
+        "end": 1.6
+      },
+      {
+        "text": "the",
+        "start": 1.6,
+        "end": 1.9
+      },
+      {
+        "text": "questions",
+        "start": 1.9,
+        "end": 2.32
+      },
+      {
+        "text": "on",
+        "start": 2.32,
+        "end": 2.7
+      },
+      {
+        "text": "Shabani’s",
+        "start": 2.7,
+        "end": 3.26
+      },
+      {
+        "text": "daily",
+        "start": 3.26,
+        "end": 3.64
+      },
+      {
+        "text": "routine",
+        "start": 3.64,
+        "end": 4.12
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "In pairs, ask and answer the questions on Shabbones daily routine.",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 1,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg041_n0014_easy_read": {
+    "sourceHash": "9d00d1051f0aafda",
+    "hash": "83a7ce0ddb475fe8",
+    "filename": "time-daniel-83a7ce0ddb475fe8.mp3",
+    "duration": 5.359667,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "Work in pairs. Ask and answer the questions about Shabani’s daily routine.",
+    "wordTimestamps": [
+      {
+        "text": "Work",
+        "start": 0,
+        "end": 0.26
+      },
+      {
+        "text": "in",
+        "start": 0.26,
+        "end": 0.4
+      },
+      {
+        "text": "pairs",
+        "start": 0.4,
+        "end": 0.64
+      },
+      {
+        "text": "Ask",
+        "start": 1.56,
+        "end": 1.56
+      },
+      {
+        "text": "and",
+        "start": 1.56,
+        "end": 1.7
+      },
+      {
+        "text": "answer",
+        "start": 1.7,
+        "end": 2.06
+      },
+      {
+        "text": "the",
+        "start": 2.06,
+        "end": 2.26
+      },
+      {
+        "text": "questions",
+        "start": 2.26,
+        "end": 2.66
+      },
+      {
+        "text": "about",
+        "start": 2.66,
+        "end": 3.18
+      },
+      {
+        "text": "Shabani’s",
+        "start": 3.18,
+        "end": 3.96
+      },
+      {
+        "text": "daily",
+        "start": 3.96,
+        "end": 4.14
+      },
+      {
+        "text": "routine",
+        "start": 4.14,
+        "end": 4.68
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "Work in pairs, ask and answer the questions about Shabbani's daily routine.",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 1,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg041_n0015": {
+    "sourceHash": "371698c8b96929ae",
+    "hash": "eb85370c02dec7a2",
+    "filename": "time-daniel-eb85370c02dec7a2.mp3",
+    "duration": 1.633958,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "Exchange roles.",
+    "wordTimestamps": [
+      {
+        "text": "Exchange",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "text": "roles",
+        "start": 0.48,
+        "end": 0.92
+      }
+    ],
+    "verification": "exact speech-recognition transcript match",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "Exchange roles",
+    "transcriptExact": true,
+    "recognitionWordDifferences": 0,
+    "timingMethod": "recognized word intervals",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg041_n0015_easy_read": {
+    "sourceHash": "b1d9cadaabc9d2b5",
+    "hash": "153958de858cb8fe",
+    "filename": "time-daniel-153958de858cb8fe.mp3",
+    "duration": 1.353333,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "Change roles.",
+    "wordTimestamps": [
+      {
+        "text": "Change",
+        "start": 0,
+        "end": 0.3
+      },
+      {
+        "text": "roles",
+        "start": 0.3,
+        "end": 0.64
+      }
+    ],
+    "verification": "exact speech-recognition transcript match",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "Change roles.",
+    "transcriptExact": true,
+    "recognitionWordDifferences": 0,
+    "timingMethod": "recognized word intervals",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg041_n0016": {
+    "sourceHash": "7057ed0f9798a78a",
+    "hash": "e023a2cf6a11fceb",
+    "filename": "time-daniel-e023a2cf6a11fceb.mp3",
+    "duration": 1.064917,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "Example",
+    "wordTimestamps": [
+      {
+        "text": "Example",
+        "start": 0,
+        "end": 0.52
+      }
+    ],
+    "verification": "exact speech-recognition transcript match",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "Example",
+    "transcriptExact": true,
+    "recognitionWordDifferences": 0,
+    "timingMethod": "recognized word intervals",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg041_n0018": {
+    "sourceHash": "15c89afda7bc767b",
+    "hash": "a70cd2b53b47eed6",
+    "filename": "time-daniel-a70cd2b53b47eed6.mp3",
+    "duration": 2.818083,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "Asha: What time does Shabani get up?",
+    "wordTimestamps": [
+      {
+        "text": "Asha",
+        "start": 0,
+        "end": 0.3
+      },
+      {
+        "text": "What",
+        "start": 0.6,
+        "end": 0.82
+      },
+      {
+        "text": "time",
+        "start": 0.82,
+        "end": 1.16
+      },
+      {
+        "text": "does",
+        "start": 1.16,
+        "end": 1.4
+      },
+      {
+        "text": "Shabani",
+        "start": 1.4,
+        "end": 1.92
+      },
+      {
+        "text": "get",
+        "start": 1.92,
+        "end": 2.18
+      },
+      {
+        "text": "up",
+        "start": 2.18,
+        "end": 2.42
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "Asha, what time does Shabbani get up?",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 1,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg041_n0018_easy_read": {
+    "sourceHash": "15c89afda7bc767b",
+    "hash": "a70cd2b53b47eed6",
+    "filename": "time-daniel-a70cd2b53b47eed6.mp3",
+    "duration": 2.818083,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "Asha: What time does Shabani get up?",
+    "wordTimestamps": [
+      {
+        "text": "Asha",
+        "start": 0,
+        "end": 0.3
+      },
+      {
+        "text": "What",
+        "start": 0.6,
+        "end": 0.82
+      },
+      {
+        "text": "time",
+        "start": 0.82,
+        "end": 1.16
+      },
+      {
+        "text": "does",
+        "start": 1.16,
+        "end": 1.4
+      },
+      {
+        "text": "Shabani",
+        "start": 1.4,
+        "end": 1.92
+      },
+      {
+        "text": "get",
+        "start": 1.92,
+        "end": 2.18
+      },
+      {
+        "text": "up",
+        "start": 2.18,
+        "end": 2.42
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "Asha, what time does Shabbani get up?",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 1,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg041_n0019": {
+    "sourceHash": "d201fcce56ee7d1b",
+    "hash": "3fd9c3488ef46877",
+    "filename": "time-daniel-3fd9c3488ef46877.mp3",
+    "duration": 3.734333,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "Daudi: Shabani gets up at five thirty am.",
+    "wordTimestamps": [
+      {
+        "text": "Daudi",
+        "start": 0,
+        "end": 0.5
+      },
+      {
+        "text": "Shabani",
+        "start": 0.72,
+        "end": 1.22
+      },
+      {
+        "text": "gets",
+        "start": 1.22,
+        "end": 1.5
+      },
+      {
+        "text": "up",
+        "start": 1.5,
+        "end": 1.78
+      },
+      {
+        "text": "at",
+        "start": 1.78,
+        "end": 1.96
+      },
+      {
+        "text": "05",
+        "start": 1.96,
+        "end": 2.3
+      },
+      {
+        "text": "30",
+        "start": 2.3,
+        "end": 2.67
+      },
+      {
+        "text": "am",
+        "start": 2.67,
+        "end": 3.04
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "Daugherty, Shabbony gets up at 5.30am.",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 2,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": [
+      {
+        "hour": 5,
+        "minute": 30,
+        "period": "am"
+      }
+    ]
+  },
+  "pg041_n0019_easy_read": {
+    "sourceHash": "d201fcce56ee7d1b",
+    "hash": "3fd9c3488ef46877",
+    "filename": "time-daniel-3fd9c3488ef46877.mp3",
+    "duration": 3.734333,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "Daudi: Shabani gets up at five thirty am.",
+    "wordTimestamps": [
+      {
+        "text": "Daudi",
+        "start": 0,
+        "end": 0.5
+      },
+      {
+        "text": "Shabani",
+        "start": 0.72,
+        "end": 1.22
+      },
+      {
+        "text": "gets",
+        "start": 1.22,
+        "end": 1.5
+      },
+      {
+        "text": "up",
+        "start": 1.5,
+        "end": 1.78
+      },
+      {
+        "text": "at",
+        "start": 1.78,
+        "end": 1.96
+      },
+      {
+        "text": "05",
+        "start": 1.96,
+        "end": 2.3
+      },
+      {
+        "text": "30",
+        "start": 2.3,
+        "end": 2.67
+      },
+      {
+        "text": "am",
+        "start": 2.67,
+        "end": 3.04
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "Daugherty, Shabbony gets up at 5.30am.",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 2,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": [
+      {
+        "hour": 5,
+        "minute": 30,
+        "period": "am"
+      }
+    ]
+  },
+  "pg041_n0020": {
+    "sourceHash": "c41b3b87b0cdf9f8",
+    "hash": "9b25ce9741bb6c59",
+    "filename": "time-daniel-9b25ce9741bb6c59.mp3",
+    "duration": 0.739833,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "Asha:",
+    "wordTimestamps": [
+      {
+        "text": "Asha",
+        "start": 0,
+        "end": 0.3
+      }
+    ],
+    "verification": "exact speech-recognition transcript match",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "Asha",
+    "transcriptExact": true,
+    "recognitionWordDifferences": 0,
+    "timingMethod": "recognized word intervals",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg041_n0020_easy_read": {
+    "sourceHash": "c41b3b87b0cdf9f8",
+    "hash": "9b25ce9741bb6c59",
+    "filename": "time-daniel-9b25ce9741bb6c59.mp3",
+    "duration": 0.739833,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "Asha:",
+    "wordTimestamps": [
+      {
+        "text": "Asha",
+        "start": 0,
+        "end": 0.3
+      }
+    ],
+    "verification": "exact speech-recognition transcript match",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "Asha",
+    "transcriptExact": true,
+    "recognitionWordDifferences": 0,
+    "timingMethod": "recognized word intervals",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg041_n0021": {
+    "sourceHash": "0c0e45f256ce6e9f",
+    "hash": "b12cc26a8ce2e0f8",
+    "filename": "time-daniel-b12cc26a8ce2e0f8.mp3",
+    "duration": 0.820458,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "Daudi:",
+    "wordTimestamps": [
+      {
+        "text": "Daudi",
+        "start": 0,
+        "end": 0.38
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "Dori",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 1,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg041_n0021_easy_read": {
+    "sourceHash": "0c0e45f256ce6e9f",
+    "hash": "b12cc26a8ce2e0f8",
+    "filename": "time-daniel-b12cc26a8ce2e0f8.mp3",
+    "duration": 0.820458,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "Daudi:",
+    "wordTimestamps": [
+      {
+        "text": "Daudi",
+        "start": 0,
+        "end": 0.38
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "Dori",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 1,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": []
+  },
+  "pg042_n0010": {
+    "sourceHash": "aba332e6e4dadf05",
+    "hash": "a89e70c737dbbf6b",
+    "filename": "time-daniel-a89e70c737dbbf6b.mp3",
+    "duration": 4.390917,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "First, I wake up at six o'clock am and brush my teeth.",
+    "wordTimestamps": [
+      {
+        "text": "First",
+        "start": 0,
+        "end": 0.54
+      },
+      {
+        "text": "I",
+        "start": 0.78,
+        "end": 0.98
+      },
+      {
+        "text": "wake",
+        "start": 0.98,
+        "end": 1.22
+      },
+      {
+        "text": "up",
+        "start": 1.22,
+        "end": 1.42
+      },
+      {
+        "text": "at",
+        "start": 1.42,
+        "end": 1.6
+      },
+      {
+        "text": "6",
+        "start": 1.6,
+        "end": 1.86
+      },
+      {
+        "text": "00",
+        "start": 2.1,
+        "end": 2.38
+      },
+      {
+        "text": "am",
+        "start": 2.38,
+        "end": 2.66
+      },
+      {
+        "text": "and",
+        "start": 2.66,
+        "end": 2.9
+      },
+      {
+        "text": "brush",
+        "start": 2.9,
+        "end": 3.18
+      },
+      {
+        "text": "my",
+        "start": 3.18,
+        "end": 3.44
+      },
+      {
+        "text": "teeth",
+        "start": 3.44,
+        "end": 3.76
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "First, I wake up at 6 o'clock am and brush my teeth.",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 2,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": [
+      {
+        "hour": 6,
+        "minute": 0,
+        "period": "am"
+      }
+    ]
+  },
+  "pg042_n0010_easy_read": {
+    "sourceHash": "99c3310e934023ee",
+    "hash": "49da563016ad4d88",
+    "filename": "time-daniel-49da563016ad4d88.mp3",
+    "duration": 5.157167,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "First, I wake up at six o'clock am. Then I brush my teeth.",
+    "wordTimestamps": [
+      {
+        "text": "First",
+        "start": 0,
+        "end": 0.5
+      },
+      {
+        "text": "I",
+        "start": 0.78,
+        "end": 0.98
+      },
+      {
+        "text": "wake",
+        "start": 0.98,
+        "end": 1.22
+      },
+      {
+        "text": "up",
+        "start": 1.22,
+        "end": 1.42
+      },
+      {
+        "text": "at",
+        "start": 1.42,
+        "end": 1.6
+      },
+      {
+        "text": "6",
+        "start": 1.6,
+        "end": 1.84
+      },
+      {
+        "text": "00",
+        "start": 2.1,
+        "end": 2.38
+      },
+      {
+        "text": "am",
+        "start": 2.38,
+        "end": 2.76
+      },
+      {
+        "text": "Then",
+        "start": 3.24,
+        "end": 3.42
+      },
+      {
+        "text": "I",
+        "start": 3.42,
+        "end": 3.66
+      },
+      {
+        "text": "brush",
+        "start": 3.66,
+        "end": 3.94
+      },
+      {
+        "text": "my",
+        "start": 3.94,
+        "end": 4.22
+      },
+      {
+        "text": "teeth",
+        "start": 4.22,
+        "end": 4.54
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "First, I wake up at 6 o'clock am, then I brush my teeth.",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 2,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": [
+      {
+        "hour": 6,
+        "minute": 0,
+        "period": "am"
+      }
+    ]
+  },
+  "pg042_n0011": {
+    "sourceHash": "6ff3d965c6f56757",
+    "hash": "3013981241c29391",
+    "filename": "time-daniel-3013981241c29391.mp3",
+    "duration": 5.689958,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "Next, I have a bath at six fifteen am and drink tea at six thirty am.",
+    "wordTimestamps": [
+      {
+        "text": "Next",
+        "start": 0,
+        "end": 0.46
+      },
+      {
+        "text": "I",
+        "start": 0.82,
+        "end": 1
+      },
+      {
+        "text": "have",
+        "start": 1,
+        "end": 1.2
+      },
+      {
+        "text": "a",
+        "start": 1.2,
+        "end": 1.32
+      },
+      {
+        "text": "bath",
+        "start": 1.32,
+        "end": 1.46
+      },
+      {
+        "text": "at",
+        "start": 1.46,
+        "end": 1.84
+      },
+      {
+        "text": "6",
+        "start": 1.84,
+        "end": 2.1
+      },
+      {
+        "text": "15",
+        "start": 2.1,
+        "end": 2.52
+      },
+      {
+        "text": "am",
+        "start": 2.52,
+        "end": 2.94
+      },
+      {
+        "text": "and",
+        "start": 2.94,
+        "end": 3.18
+      },
+      {
+        "text": "drink",
+        "start": 3.18,
+        "end": 3.4
+      },
+      {
+        "text": "tea",
+        "start": 3.4,
+        "end": 3.72
+      },
+      {
+        "text": "at",
+        "start": 3.72,
+        "end": 3.94
+      },
+      {
+        "text": "6",
+        "start": 3.94,
+        "end": 4.22
+      },
+      {
+        "text": "30",
+        "start": 4.22,
+        "end": 4.71
+      },
+      {
+        "text": "am",
+        "start": 4.71,
+        "end": 5.2
+      }
+    ],
+    "verification": "exact speech-recognition transcript match",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "Next, I have a bath at 6.15am and drink tea at 6.30am.",
+    "transcriptExact": true,
+    "recognitionWordDifferences": 0,
+    "timingMethod": "recognized word intervals",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": [
+      {
+        "hour": 6,
+        "minute": 15,
+        "period": "am"
+      },
+      {
+        "hour": 6,
+        "minute": 30,
+        "period": "am"
+      }
+    ]
+  },
+  "pg042_n0011_easy_read": {
+    "sourceHash": "e7f9281e1eec44f5",
+    "hash": "3d2e2415432b401f",
+    "filename": "time-daniel-3d2e2415432b401f.mp3",
+    "duration": 6.502667,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "Next, I have a bath at six fifteen am. Then I drink tea at six thirty am.",
+    "wordTimestamps": [
+      {
+        "text": "Next",
+        "start": 0,
+        "end": 0.46
+      },
+      {
+        "text": "I",
+        "start": 0.78,
+        "end": 1
+      },
+      {
+        "text": "have",
+        "start": 1,
+        "end": 1.2
+      },
+      {
+        "text": "a",
+        "start": 1.2,
+        "end": 1.32
+      },
+      {
+        "text": "bath",
+        "start": 1.32,
+        "end": 1.46
+      },
+      {
+        "text": "at",
+        "start": 1.46,
+        "end": 1.82
+      },
+      {
+        "text": "6",
+        "start": 1.82,
+        "end": 2.12
+      },
+      {
+        "text": "15",
+        "start": 2.12,
+        "end": 2.5300000000000002
+      },
+      {
+        "text": "am",
+        "start": 2.5300000000000002,
+        "end": 2.94
+      },
+      {
+        "text": "Then",
+        "start": 3.62,
+        "end": 3.72
+      },
+      {
+        "text": "I",
+        "start": 3.72,
+        "end": 3.96
+      },
+      {
+        "text": "drink",
+        "start": 3.96,
+        "end": 4.2
+      },
+      {
+        "text": "tea",
+        "start": 4.2,
+        "end": 4.54
+      },
+      {
+        "text": "at",
+        "start": 4.54,
+        "end": 4.74
+      },
+      {
+        "text": "6",
+        "start": 4.74,
+        "end": 5
+      },
+      {
+        "text": "30",
+        "start": 5,
+        "end": 5.48
+      },
+      {
+        "text": "am",
+        "start": 5.48,
+        "end": 5.96
+      }
+    ],
+    "verification": "exact speech-recognition transcript match",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "Next, I have a bath at 6.15am, then I drink tea at 6.30am.",
+    "transcriptExact": true,
+    "recognitionWordDifferences": 0,
+    "timingMethod": "recognized word intervals",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": [
+      {
+        "hour": 6,
+        "minute": 15,
+        "period": "am"
+      },
+      {
+        "hour": 6,
+        "minute": 30,
+        "period": "am"
+      }
+    ]
+  },
+  "pg042_n0012": {
+    "sourceHash": "305c1f5c7560fc5e",
+    "hash": "a654e64ef921f8a6",
+    "filename": "time-daniel-a654e64ef921f8a6.mp3",
+    "duration": 4.537958,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "At seven o'clock am, I take my school bag and go to school.",
+    "wordTimestamps": [
+      {
+        "text": "At",
+        "start": 0,
+        "end": 0.14
+      },
+      {
+        "text": "7",
+        "start": 0.14,
+        "end": 0.44
+      },
+      {
+        "text": "00",
+        "start": 0.6,
+        "end": 0.9
+      },
+      {
+        "text": "am",
+        "start": 0.9,
+        "end": 1.28
+      },
+      {
+        "text": "I",
+        "start": 1.72,
+        "end": 1.92
+      },
+      {
+        "text": "take",
+        "start": 1.92,
+        "end": 2.16
+      },
+      {
+        "text": "my",
+        "start": 2.16,
+        "end": 2.44
+      },
+      {
+        "text": "school",
+        "start": 2.44,
+        "end": 2.76
+      },
+      {
+        "text": "bag",
+        "start": 2.76,
+        "end": 3.1
+      },
+      {
+        "text": "and",
+        "start": 3.1,
+        "end": 3.3
+      },
+      {
+        "text": "go",
+        "start": 3.3,
+        "end": 3.56
+      },
+      {
+        "text": "to",
+        "start": 3.56,
+        "end": 3.7
+      },
+      {
+        "text": "school",
+        "start": 3.7,
+        "end": 4
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "At 7 o'clock am, I take my school bag and go to school.",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 2,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": [
+      {
+        "hour": 7,
+        "minute": 0,
+        "period": "am"
+      }
+    ]
+  },
+  "pg042_n0012_easy_read": {
+    "sourceHash": "d19d741217477b80",
+    "hash": "383ec205962bc1f8",
+    "filename": "time-daniel-383ec205962bc1f8.mp3",
+    "duration": 5.140083,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "At seven o'clock am, I take my school bag. Then I go to school.",
+    "wordTimestamps": [
+      {
+        "text": "At",
+        "start": 0,
+        "end": 0.14
+      },
+      {
+        "text": "7",
+        "start": 0.14,
+        "end": 0.44
+      },
+      {
+        "text": "00",
+        "start": 0.6,
+        "end": 0.9
+      },
+      {
+        "text": "am",
+        "start": 0.9,
+        "end": 1.26
+      },
+      {
+        "text": "I",
+        "start": 1.72,
+        "end": 1.92
+      },
+      {
+        "text": "take",
+        "start": 1.92,
+        "end": 2.16
+      },
+      {
+        "text": "my",
+        "start": 2.16,
+        "end": 2.44
+      },
+      {
+        "text": "school",
+        "start": 2.44,
+        "end": 2.76
+      },
+      {
+        "text": "bag",
+        "start": 2.76,
+        "end": 3.14
+      },
+      {
+        "text": "Then",
+        "start": 3.58,
+        "end": 3.7
+      },
+      {
+        "text": "I",
+        "start": 3.7,
+        "end": 3.9
+      },
+      {
+        "text": "go",
+        "start": 3.9,
+        "end": 4.16
+      },
+      {
+        "text": "to",
+        "start": 4.16,
+        "end": 4.32
+      },
+      {
+        "text": "school",
+        "start": 4.32,
+        "end": 4.6
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "At 7 o'clock am, I take my school bag, then I go to school.",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 2,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": [
+      {
+        "hour": 7,
+        "minute": 0,
+        "period": "am"
+      }
+    ]
+  },
+  "pg042_n0013": {
+    "sourceHash": "669ff2d9681fcd51",
+    "hash": "38759661282ebd74",
+    "filename": "time-daniel-38759661282ebd74.mp3",
+    "duration": 4.977542,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "At school, I attend lessons from eight o'clock am to four o'clock pm.",
+    "wordTimestamps": [
+      {
+        "text": "At",
+        "start": 0,
+        "end": 0.12
+      },
+      {
+        "text": "school",
+        "start": 0.12,
+        "end": 0.44
+      },
+      {
+        "text": "I",
+        "start": 0.88,
+        "end": 0.98
+      },
+      {
+        "text": "attend",
+        "start": 0.98,
+        "end": 1.22
+      },
+      {
+        "text": "lessons",
+        "start": 1.22,
+        "end": 1.66
+      },
+      {
+        "text": "from",
+        "start": 1.66,
+        "end": 2.08
+      },
+      {
+        "text": "8",
+        "start": 2.08,
+        "end": 2.24
+      },
+      {
+        "text": "00",
+        "start": 2.36,
+        "end": 2.64
+      },
+      {
+        "text": "am",
+        "start": 2.64,
+        "end": 2.9
+      },
+      {
+        "text": "to",
+        "start": 2.9,
+        "end": 3.2
+      },
+      {
+        "text": "4",
+        "start": 3.2,
+        "end": 3.44
+      },
+      {
+        "text": "00",
+        "start": 3.66,
+        "end": 3.94
+      },
+      {
+        "text": "pm",
+        "start": 3.94,
+        "end": 4.24
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "At school, I attend lessons from 8 o'clock AM to 4 o'clock PM.",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 4,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": [
+      {
+        "hour": 8,
+        "minute": 0,
+        "period": "am"
+      },
+      {
+        "hour": 4,
+        "minute": 0,
+        "period": "pm"
+      }
+    ]
+  },
+  "pg042_n0013_easy_read": {
+    "sourceHash": "05f2f07ea118db71",
+    "hash": "348352c1c0b590df",
+    "filename": "time-daniel-348352c1c0b590df.mp3",
+    "duration": 4.931083,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "At school, I go to lessons from eight o'clock am to four o'clock pm.",
+    "wordTimestamps": [
+      {
+        "text": "At",
+        "start": 0,
+        "end": 0.12
+      },
+      {
+        "text": "school",
+        "start": 0.12,
+        "end": 0.42
+      },
+      {
+        "text": "I",
+        "start": 0.88,
+        "end": 0.96
+      },
+      {
+        "text": "go",
+        "start": 0.96,
+        "end": 1.2
+      },
+      {
+        "text": "to",
+        "start": 1.2,
+        "end": 1.36
+      },
+      {
+        "text": "lessons",
+        "start": 1.36,
+        "end": 1.62
+      },
+      {
+        "text": "from",
+        "start": 1.62,
+        "end": 2.04
+      },
+      {
+        "text": "8",
+        "start": 2.04,
+        "end": 2.2
+      },
+      {
+        "text": "00",
+        "start": 2.32,
+        "end": 2.58
+      },
+      {
+        "text": "am",
+        "start": 2.58,
+        "end": 2.86
+      },
+      {
+        "text": "to",
+        "start": 2.86,
+        "end": 3.16
+      },
+      {
+        "text": "4",
+        "start": 3.16,
+        "end": 3.4
+      },
+      {
+        "text": "00",
+        "start": 3.62,
+        "end": 3.9
+      },
+      {
+        "text": "pm",
+        "start": 3.9,
+        "end": 4.2
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "At school, I go to lessons from 8 o'clock AM to 4 o'clock PM.",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 4,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": [
+      {
+        "hour": 8,
+        "minute": 0,
+        "period": "am"
+      },
+      {
+        "hour": 4,
+        "minute": 0,
+        "period": "pm"
+      }
+    ]
+  },
+  "pg042_n0015": {
+    "sourceHash": "3a2b52eb97d50524",
+    "hash": "b77918ab88056a32",
+    "filename": "time-daniel-b77918ab88056a32.mp3",
+    "duration": 5.000083,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "Between four o'clock pm and five o'clock pm, I take a rest.",
+    "wordTimestamps": [
+      {
+        "text": "Between",
+        "start": 0,
+        "end": 0.36
+      },
+      {
+        "text": "4",
+        "start": 0.36,
+        "end": 0.72
+      },
+      {
+        "text": "00",
+        "start": 0.94,
+        "end": 1.18
+      },
+      {
+        "text": "pm",
+        "start": 1.18,
+        "end": 1.48
+      },
+      {
+        "text": "and",
+        "start": 1.48,
+        "end": 1.8
+      },
+      {
+        "text": "5",
+        "start": 1.8,
+        "end": 2.1
+      },
+      {
+        "text": "00",
+        "start": 2.32,
+        "end": 2.6
+      },
+      {
+        "text": "pm",
+        "start": 2.6,
+        "end": 2.92
+      },
+      {
+        "text": "I",
+        "start": 3.48,
+        "end": 3.68
+      },
+      {
+        "text": "take",
+        "start": 3.68,
+        "end": 3.92
+      },
+      {
+        "text": "a",
+        "start": 3.92,
+        "end": 4.14
+      },
+      {
+        "text": "rest",
+        "start": 4.14,
+        "end": 4.44
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "between 4 o'clock pm and 5 o'clock pm, I take a rest.",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 4,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": [
+      {
+        "hour": 4,
+        "minute": 0,
+        "period": "pm"
+      },
+      {
+        "hour": 5,
+        "minute": 0,
+        "period": "pm"
+      }
+    ]
+  },
+  "pg042_n0015_easy_read": {
+    "sourceHash": "2fec7636b528fd2c",
+    "hash": "ad9eebf55c28cc6e",
+    "filename": "time-daniel-ad9eebf55c28cc6e.mp3",
+    "duration": 4.605333,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "Between four o'clock pm and five o'clock pm, I rest.",
+    "wordTimestamps": [
+      {
+        "text": "Between",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "4",
+        "start": 0.32,
+        "end": 0.72
+      },
+      {
+        "text": "00",
+        "start": 0.94,
+        "end": 1.2
+      },
+      {
+        "text": "pm",
+        "start": 1.2,
+        "end": 1.48
+      },
+      {
+        "text": "and",
+        "start": 1.48,
+        "end": 1.8
+      },
+      {
+        "text": "5",
+        "start": 1.8,
+        "end": 2.1
+      },
+      {
+        "text": "00",
+        "start": 2.3,
+        "end": 2.6
+      },
+      {
+        "text": "pm",
+        "start": 2.6,
+        "end": 2.98
+      },
+      {
+        "text": "I",
+        "start": 3.48,
+        "end": 3.68
+      },
+      {
+        "text": "rest",
+        "start": 3.68,
+        "end": 4.04
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "between 4 o'clock pm and 5 o'clock pm, I rest.",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 4,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": [
+      {
+        "hour": 4,
+        "minute": 0,
+        "period": "pm"
+      },
+      {
+        "hour": 5,
+        "minute": 0,
+        "period": "pm"
+      }
+    ]
+  },
+  "pg042_n0017": {
+    "sourceHash": "64621893291ee0f8",
+    "hash": "2e426f3df0366d11",
+    "filename": "time-daniel-2e426f3df0366d11.mp3",
+    "duration": 3.874583,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "At five o'clock pm, I do domestic chores.",
+    "wordTimestamps": [
+      {
+        "text": "At",
+        "start": 0,
+        "end": 0.14
+      },
+      {
+        "text": "5",
+        "start": 0.14,
+        "end": 0.4
+      },
+      {
+        "text": "00",
+        "start": 0.58,
+        "end": 0.86
+      },
+      {
+        "text": "pm",
+        "start": 0.86,
+        "end": 1.28
+      },
+      {
+        "text": "I",
+        "start": 1.82,
+        "end": 1.96
+      },
+      {
+        "text": "do",
+        "start": 1.96,
+        "end": 2.18
+      },
+      {
+        "text": "domestic",
+        "start": 2.18,
+        "end": 2.6
+      },
+      {
+        "text": "chores",
+        "start": 2.6,
+        "end": 3.14
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "At 5 o'clock pm, I do domestic chores.",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 2,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": [
+      {
+        "hour": 5,
+        "minute": 0,
+        "period": "pm"
+      }
+    ]
+  },
+  "pg042_n0017_easy_read": {
+    "sourceHash": "7d4e8d5c8c64e3d1",
+    "hash": "0d6529450f40da49",
+    "filename": "time-daniel-0d6529450f40da49.mp3",
+    "duration": 3.654,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "At five o'clock pm, I do chores at home.",
+    "wordTimestamps": [
+      {
+        "text": "At",
+        "start": 0,
+        "end": 0.14
+      },
+      {
+        "text": "5",
+        "start": 0.14,
+        "end": 0.4
+      },
+      {
+        "text": "00",
+        "start": 0.58,
+        "end": 0.86
+      },
+      {
+        "text": "pm",
+        "start": 0.86,
+        "end": 1.3
+      },
+      {
+        "text": "I",
+        "start": 1.8,
+        "end": 1.96
+      },
+      {
+        "text": "do",
+        "start": 1.96,
+        "end": 2.16
+      },
+      {
+        "text": "chores",
+        "start": 2.16,
+        "end": 2.44
+      },
+      {
+        "text": "at",
+        "start": 2.44,
+        "end": 2.76
+      },
+      {
+        "text": "home",
+        "start": 2.76,
+        "end": 3.12
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "At 5 o'clock PM, I do chores at home.",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 2,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": [
+      {
+        "hour": 5,
+        "minute": 0,
+        "period": "pm"
+      }
+    ]
+  },
+  "pg042_n0019": {
+    "sourceHash": "2e461d7dbdcd3de0",
+    "hash": "b3ca14e96530cad4",
+    "filename": "time-daniel-b3ca14e96530cad4.mp3",
+    "duration": 4.593708,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "Between eight o'clock pm and eight thirty pm, I do homework.",
+    "wordTimestamps": [
+      {
+        "text": "Between",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "8",
+        "start": 0.32,
+        "end": 0.54
+      },
+      {
+        "text": "00",
+        "start": 0.68,
+        "end": 0.94
+      },
+      {
+        "text": "pm",
+        "start": 0.94,
+        "end": 1.46
+      },
+      {
+        "text": "and",
+        "start": 1.56,
+        "end": 1.6
+      },
+      {
+        "text": "8",
+        "start": 1.6,
+        "end": 1.76
+      },
+      {
+        "text": "30",
+        "start": 1.76,
+        "end": 2.2
+      },
+      {
+        "text": "pm",
+        "start": 2.2,
+        "end": 2.8
+      },
+      {
+        "text": "I",
+        "start": 3.1,
+        "end": 3.26
+      },
+      {
+        "text": "do",
+        "start": 3.26,
+        "end": 3.46
+      },
+      {
+        "text": "homework",
+        "start": 3.46,
+        "end": 3.84
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "between 8 o'clock p.m. and 8.30 p.m. I do homework.",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 2,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": [
+      {
+        "hour": 8,
+        "minute": 0,
+        "period": "pm"
+      },
+      {
+        "hour": 8,
+        "minute": 30,
+        "period": "pm"
+      }
+    ]
+  },
+  "pg042_n0019_easy_read": {
+    "sourceHash": "2fae32b85e90883c",
+    "hash": "faaf3fe9f8017ed9",
+    "filename": "time-daniel-faaf3fe9f8017ed9.mp3",
+    "duration": 4.791083,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "Between eight o'clock pm and eight thirty pm, I do my homework.",
+    "wordTimestamps": [
+      {
+        "text": "Between",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "8",
+        "start": 0.32,
+        "end": 0.54
+      },
+      {
+        "text": "00",
+        "start": 0.68,
+        "end": 0.94
+      },
+      {
+        "text": "pm",
+        "start": 0.94,
+        "end": 1.24
+      },
+      {
+        "text": "and",
+        "start": 1.24,
+        "end": 1.6
+      },
+      {
+        "text": "8",
+        "start": 1.6,
+        "end": 1.87
+      },
+      {
+        "text": "30",
+        "start": 1.87,
+        "end": 2.14
+      },
+      {
+        "text": "pm",
+        "start": 2.14,
+        "end": 2.46
+      },
+      {
+        "text": "I",
+        "start": 3.06,
+        "end": 3.26
+      },
+      {
+        "text": "do",
+        "start": 3.26,
+        "end": 3.46
+      },
+      {
+        "text": "my",
+        "start": 3.46,
+        "end": 3.64
+      },
+      {
+        "text": "homework",
+        "start": 3.64,
+        "end": 4.08
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "Between 8 o'clock PM and 830 PM, I do my homework.",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 2,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": [
+      {
+        "hour": 8,
+        "minute": 0,
+        "period": "pm"
+      },
+      {
+        "hour": 8,
+        "minute": 30,
+        "period": "pm"
+      }
+    ]
+  },
+  "pg042_n0020": {
+    "sourceHash": "3284d834116d377f",
+    "hash": "3e4e0915bb8d636a",
+    "filename": "time-daniel-3e4e0915bb8d636a.mp3",
+    "duration": 2.957375,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "At eight thirty pm, I go to sleep.",
+    "wordTimestamps": [
+      {
+        "text": "At",
+        "start": 0,
+        "end": 0.14
+      },
+      {
+        "text": "8",
+        "start": 0.14,
+        "end": 0.26
+      },
+      {
+        "text": "30",
+        "start": 0.26,
+        "end": 0.75
+      },
+      {
+        "text": "pm",
+        "start": 0.75,
+        "end": 1.24
+      },
+      {
+        "text": "I",
+        "start": 1.56,
+        "end": 1.76
+      },
+      {
+        "text": "go",
+        "start": 1.76,
+        "end": 1.98
+      },
+      {
+        "text": "to",
+        "start": 1.98,
+        "end": 2.14
+      },
+      {
+        "text": "sleep",
+        "start": 2.14,
+        "end": 2.42
+      }
+    ],
+    "verification": "exact speech-recognition transcript match",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "At 8.30pm, I go to sleep.",
+    "transcriptExact": true,
+    "recognitionWordDifferences": 0,
+    "timingMethod": "recognized word intervals",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": [
+      {
+        "hour": 8,
+        "minute": 30,
+        "period": "pm"
+      }
+    ]
+  },
+  "pg042_n0020_easy_read": {
+    "sourceHash": "3284d834116d377f",
+    "hash": "3e4e0915bb8d636a",
+    "filename": "time-daniel-3e4e0915bb8d636a.mp3",
+    "duration": 2.957375,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "At eight thirty pm, I go to sleep.",
+    "wordTimestamps": [
+      {
+        "text": "At",
+        "start": 0,
+        "end": 0.14
+      },
+      {
+        "text": "8",
+        "start": 0.14,
+        "end": 0.26
+      },
+      {
+        "text": "30",
+        "start": 0.26,
+        "end": 0.75
+      },
+      {
+        "text": "pm",
+        "start": 0.75,
+        "end": 1.24
+      },
+      {
+        "text": "I",
+        "start": 1.56,
+        "end": 1.76
+      },
+      {
+        "text": "go",
+        "start": 1.76,
+        "end": 1.98
+      },
+      {
+        "text": "to",
+        "start": 1.98,
+        "end": 2.14
+      },
+      {
+        "text": "sleep",
+        "start": 2.14,
+        "end": 2.42
+      }
+    ],
+    "verification": "exact speech-recognition transcript match",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "At 8.30pm, I go to sleep.",
+    "transcriptExact": true,
+    "recognitionWordDifferences": 0,
+    "timingMethod": "recognized word intervals",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": [
+      {
+        "hour": 8,
+        "minute": 30,
+        "period": "pm"
+      }
+    ]
+  },
+  "pg043_n0011": {
+    "sourceHash": "bc7214e0fe68e90a",
+    "hash": "eb5b3b8ee3316f07",
+    "filename": "time-daniel-eb5b3b8ee3316f07.mp3",
+    "duration": 1.70325,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "six o'clock am",
+    "wordTimestamps": [
+      {
+        "text": "06",
+        "start": 0,
+        "end": 0.26
+      },
+      {
+        "text": "00",
+        "start": 0.46,
+        "end": 0.72
+      },
+      {
+        "text": "am",
+        "start": 0.72,
+        "end": 1.24
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "6 o'clock a.m.",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 2,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": [
+      {
+        "hour": 6,
+        "minute": 0,
+        "period": "am"
+      }
+    ]
+  },
+  "pg043_n0011_easy_read": {
+    "sourceHash": "bc7214e0fe68e90a",
+    "hash": "eb5b3b8ee3316f07",
+    "filename": "time-daniel-eb5b3b8ee3316f07.mp3",
+    "duration": 1.70325,
+    "voice": "Daniel",
+    "language": "en-GB",
+    "provider": "macos",
+    "script": "six o'clock am",
+    "wordTimestamps": [
+      {
+        "text": "06",
+        "start": 0,
+        "end": 0.26
+      },
+      {
+        "text": "00",
+        "start": 0.46,
+        "end": 0.72
+      },
+      {
+        "text": "am",
+        "start": 0.72,
+        "end": 1.24
+      }
+    ],
+    "verification": "every clock time verified by speech recognition; other words require listening review",
+    "dashVerified": true,
+    "dashCount": 0,
+    "recognitionModel": "base.en",
+    "recognizedText": "6 o'clock a.m.",
+    "transcriptExact": false,
+    "recognitionWordDifferences": 2,
+    "timingMethod": "recognized word intervals with interpolation for unmatched words",
+    "listeningReviewed": false,
+    "clocksVerified": true,
+    "clocks": [
+      {
+        "hour": 6,
+        "minute": 0,
+        "period": "am"
+      }
+    ]
+  }
+}

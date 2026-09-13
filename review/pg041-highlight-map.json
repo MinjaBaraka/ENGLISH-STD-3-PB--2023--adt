@@ -1,0 +1,1198 @@
+{
+  "image": "images/pg041_im003.png",
+  "size": [
+    779,
+    762
+  ],
+  "marks": [
+    {
+      "textId": "pg041_n0002",
+      "word": "09",
+      "standardIndices": [
+        0
+      ],
+      "easyReadIndices": [
+        1,
+        0
+      ],
+      "boxPercent": {
+        "left": 3.080872913992298,
+        "top": 3.0183727034120733,
+        "width": 4.621309370988447,
+        "height": 3.805774278215223
+      }
+    },
+    {
+      "textId": "pg041_n0002",
+      "word": "20",
+      "standardIndices": [
+        1
+      ],
+      "easyReadIndices": [
+        2
+      ],
+      "boxPercent": {
+        "left": 8.729139922978177,
+        "top": 3.0183727034120733,
+        "width": 4.621309370988447,
+        "height": 3.805774278215223
+      }
+    },
+    {
+      "textId": "pg041_n0002",
+      "word": "am",
+      "standardIndices": [
+        2
+      ],
+      "easyReadIndices": [
+        3
+      ],
+      "boxPercent": {
+        "left": 14.505776636713735,
+        "top": 3.937007874015748,
+        "width": 5.905006418485238,
+        "height": 2.8871391076115485
+      }
+    },
+    {
+      "textId": "pg041_n0002",
+      "word": "attends",
+      "standardIndices": [
+        3
+      ],
+      "easyReadIndices": [
+        4,
+        5
+      ],
+      "boxPercent": {
+        "left": 37.74069319640565,
+        "top": 2.7559055118110236,
+        "width": 13.350449293966623,
+        "height": 4.0682414698162725
+      }
+    },
+    {
+      "textId": "pg041_n0002",
+      "word": "the",
+      "standardIndices": [
+        4
+      ],
+      "easyReadIndices": [
+        6
+      ],
+      "boxPercent": {
+        "left": 51.98973042362003,
+        "top": 2.7559055118110236,
+        "width": 6.033376123234917,
+        "height": 4.0682414698162725
+      }
+    },
+    {
+      "textId": "pg041_n0002",
+      "word": "third",
+      "standardIndices": [
+        5
+      ],
+      "easyReadIndices": [
+        7
+      ],
+      "boxPercent": {
+        "left": 58.921694480102694,
+        "top": 2.7559055118110236,
+        "width": 8.985879332477536,
+        "height": 4.0682414698162725
+      }
+    },
+    {
+      "textId": "pg041_n0002",
+      "word": "period",
+      "standardIndices": [
+        6
+      ],
+      "easyReadIndices": [
+        8
+      ],
+      "boxPercent": {
+        "left": 68.80616174582799,
+        "top": 2.7559055118110236,
+        "width": 11.553273427471117,
+        "height": 5.118110236220472
+      }
+    },
+    {
+      "textId": "pg041_n0003",
+      "word": "10",
+      "standardIndices": [
+        0
+      ],
+      "easyReadIndices": [
+        1,
+        0
+      ],
+      "boxPercent": {
+        "left": 3.080872913992298,
+        "top": 12.992125984251967,
+        "width": 4.621309370988447,
+        "height": 3.805774278215223
+      }
+    },
+    {
+      "textId": "pg041_n0003",
+      "word": "00",
+      "standardIndices": [
+        1
+      ],
+      "easyReadIndices": [
+        2
+      ],
+      "boxPercent": {
+        "left": 8.729139922978177,
+        "top": 12.992125984251967,
+        "width": 4.621309370988447,
+        "height": 3.805774278215223
+      }
+    },
+    {
+      "textId": "pg041_n0003",
+      "word": "am",
+      "standardIndices": [
+        2
+      ],
+      "easyReadIndices": [
+        3
+      ],
+      "boxPercent": {
+        "left": 14.505776636713735,
+        "top": 13.910761154855644,
+        "width": 5.905006418485238,
+        "height": 2.8871391076115485
+      }
+    },
+    {
+      "textId": "pg041_n0003",
+      "word": "goes",
+      "standardIndices": [
+        3
+      ],
+      "easyReadIndices": [
+        4,
+        5
+      ],
+      "boxPercent": {
+        "left": 37.61232349165597,
+        "top": 13.910761154855644,
+        "width": 8.34403080872914,
+        "height": 3.937007874015748
+      }
+    },
+    {
+      "textId": "pg041_n0003",
+      "word": "for",
+      "standardIndices": [
+        4
+      ],
+      "easyReadIndices": [
+        6
+      ],
+      "boxPercent": {
+        "left": 46.98331193838254,
+        "top": 12.72965879265092,
+        "width": 5.5198973042362,
+        "height": 4.0682414698162725
+      }
+    },
+    {
+      "textId": "pg041_n0003",
+      "word": "his",
+      "standardIndices": [
+        5
+      ],
+      "easyReadIndices": [
+        7
+      ],
+      "boxPercent": {
+        "left": 53.40179717586649,
+        "top": 12.72965879265092,
+        "width": 5.134788189987163,
+        "height": 4.0682414698162725
+      }
+    },
+    {
+      "textId": "pg041_n0003",
+      "word": "morning",
+      "standardIndices": [
+        6
+      ],
+      "easyReadIndices": [
+        8
+      ],
+      "boxPercent": {
+        "left": 59.563543003851095,
+        "top": 13.123359580052494,
+        "width": 15.019255455712452,
+        "height": 4.724409448818897
+      }
+    },
+    {
+      "textId": "pg041_n0003",
+      "word": "break",
+      "standardIndices": [
+        7
+      ],
+      "easyReadIndices": [
+        9
+      ],
+      "boxPercent": {
+        "left": 75.60975609756098,
+        "top": 12.72965879265092,
+        "width": 10.269576379974326,
+        "height": 4.0682414698162725
+      }
+    },
+    {
+      "textId": "pg041_n0004",
+      "word": "10",
+      "standardIndices": [
+        0
+      ],
+      "easyReadIndices": [
+        1,
+        0
+      ],
+      "boxPercent": {
+        "left": 3.080872913992298,
+        "top": 22.965879265091864,
+        "width": 4.621309370988447,
+        "height": 3.805774278215223
+      }
+    },
+    {
+      "textId": "pg041_n0004",
+      "word": "30",
+      "standardIndices": [
+        1
+      ],
+      "easyReadIndices": [
+        2
+      ],
+      "boxPercent": {
+        "left": 8.729139922978177,
+        "top": 22.965879265091864,
+        "width": 4.621309370988447,
+        "height": 3.805774278215223
+      }
+    },
+    {
+      "textId": "pg041_n0004",
+      "word": "am",
+      "standardIndices": [
+        2
+      ],
+      "easyReadIndices": [
+        3
+      ],
+      "boxPercent": {
+        "left": 14.505776636713735,
+        "top": 23.88451443569554,
+        "width": 5.905006418485238,
+        "height": 2.8871391076115485
+      }
+    },
+    {
+      "textId": "pg041_n0004",
+      "word": "attends",
+      "standardIndices": [
+        3
+      ],
+      "easyReadIndices": [
+        4,
+        5
+      ],
+      "boxPercent": {
+        "left": 37.74069319640565,
+        "top": 22.703412073490814,
+        "width": 13.350449293966623,
+        "height": 4.0682414698162725
+      }
+    },
+    {
+      "textId": "pg041_n0004",
+      "word": "the",
+      "standardIndices": [
+        4
+      ],
+      "easyReadIndices": [
+        6
+      ],
+      "boxPercent": {
+        "left": 51.98973042362003,
+        "top": 22.703412073490814,
+        "width": 6.033376123234917,
+        "height": 4.0682414698162725
+      }
+    },
+    {
+      "textId": "pg041_n0004",
+      "word": "fourth",
+      "standardIndices": [
+        5
+      ],
+      "easyReadIndices": [
+        7
+      ],
+      "boxPercent": {
+        "left": 58.921694480102694,
+        "top": 22.703412073490814,
+        "width": 11.424903722721439,
+        "height": 4.0682414698162725
+      }
+    },
+    {
+      "textId": "pg041_n0004",
+      "word": "period",
+      "standardIndices": [
+        6
+      ],
+      "easyReadIndices": [
+        8
+      ],
+      "boxPercent": {
+        "left": 71.2451861360719,
+        "top": 22.703412073490814,
+        "width": 11.553273427471117,
+        "height": 5.118110236220472
+      }
+    },
+    {
+      "textId": "pg041_n0005",
+      "word": "11",
+      "standardIndices": [
+        0
+      ],
+      "easyReadIndices": [
+        1,
+        0
+      ],
+      "boxPercent": {
+        "left": 3.080872913992298,
+        "top": 32.93963254593176,
+        "width": 4.621309370988447,
+        "height": 3.674540682414698
+      }
+    },
+    {
+      "textId": "pg041_n0005",
+      "word": "10",
+      "standardIndices": [
+        1
+      ],
+      "easyReadIndices": [
+        2
+      ],
+      "boxPercent": {
+        "left": 8.729139922978177,
+        "top": 32.808398950131235,
+        "width": 4.621309370988447,
+        "height": 3.805774278215223
+      }
+    },
+    {
+      "textId": "pg041_n0005",
+      "word": "am",
+      "standardIndices": [
+        2
+      ],
+      "easyReadIndices": [
+        3
+      ],
+      "boxPercent": {
+        "left": 14.505776636713735,
+        "top": 33.727034120734906,
+        "width": 5.905006418485238,
+        "height": 2.8871391076115485
+      }
+    },
+    {
+      "textId": "pg041_n0005",
+      "word": "attends",
+      "standardIndices": [
+        3
+      ],
+      "easyReadIndices": [
+        4,
+        5
+      ],
+      "boxPercent": {
+        "left": 37.74069319640565,
+        "top": 32.54593175853018,
+        "width": 13.350449293966623,
+        "height": 4.0682414698162725
+      }
+    },
+    {
+      "textId": "pg041_n0005",
+      "word": "the",
+      "standardIndices": [
+        4
+      ],
+      "easyReadIndices": [
+        6
+      ],
+      "boxPercent": {
+        "left": 51.98973042362003,
+        "top": 32.54593175853018,
+        "width": 6.033376123234917,
+        "height": 4.0682414698162725
+      }
+    },
+    {
+      "textId": "pg041_n0005",
+      "word": "fifth",
+      "standardIndices": [
+        5
+      ],
+      "easyReadIndices": [
+        7
+      ],
+      "boxPercent": {
+        "left": 58.793324775353014,
+        "top": 32.54593175853018,
+        "width": 7.830551989730424,
+        "height": 4.0682414698162725
+      }
+    },
+    {
+      "textId": "pg041_n0005",
+      "word": "period",
+      "standardIndices": [
+        6
+      ],
+      "easyReadIndices": [
+        8
+      ],
+      "boxPercent": {
+        "left": 67.3940949935815,
+        "top": 32.54593175853018,
+        "width": 11.681643132220795,
+        "height": 5.118110236220472
+      }
+    },
+    {
+      "textId": "pg041_n0006",
+      "word": "11",
+      "standardIndices": [
+        0
+      ],
+      "easyReadIndices": [
+        1,
+        0
+      ],
+      "boxPercent": {
+        "left": 3.080872913992298,
+        "top": 42.91338582677165,
+        "width": 4.621309370988447,
+        "height": 3.674540682414698
+      }
+    },
+    {
+      "textId": "pg041_n0006",
+      "word": "50",
+      "standardIndices": [
+        1
+      ],
+      "easyReadIndices": [
+        2
+      ],
+      "boxPercent": {
+        "left": 8.729139922978177,
+        "top": 42.78215223097113,
+        "width": 4.621309370988447,
+        "height": 3.805774278215223
+      }
+    },
+    {
+      "textId": "pg041_n0006",
+      "word": "am",
+      "standardIndices": [
+        2
+      ],
+      "easyReadIndices": [
+        3
+      ],
+      "boxPercent": {
+        "left": 14.505776636713735,
+        "top": 43.7007874015748,
+        "width": 5.905006418485238,
+        "height": 2.8871391076115485
+      }
+    },
+    {
+      "textId": "pg041_n0006",
+      "word": "attends",
+      "standardIndices": [
+        3
+      ],
+      "easyReadIndices": [
+        4,
+        5
+      ],
+      "boxPercent": {
+        "left": 37.74069319640565,
+        "top": 42.51968503937008,
+        "width": 13.350449293966623,
+        "height": 4.0682414698162725
+      }
+    },
+    {
+      "textId": "pg041_n0006",
+      "word": "the",
+      "standardIndices": [
+        4
+      ],
+      "easyReadIndices": [
+        6
+      ],
+      "boxPercent": {
+        "left": 51.98973042362003,
+        "top": 42.51968503937008,
+        "width": 6.033376123234917,
+        "height": 4.0682414698162725
+      }
+    },
+    {
+      "textId": "pg041_n0006",
+      "word": "sixth",
+      "standardIndices": [
+        5
+      ],
+      "easyReadIndices": [
+        7
+      ],
+      "boxPercent": {
+        "left": 58.921694480102694,
+        "top": 42.51968503937008,
+        "width": 8.729139922978177,
+        "height": 4.0682414698162725
+      }
+    },
+    {
+      "textId": "pg041_n0006",
+      "word": "period",
+      "standardIndices": [
+        6
+      ],
+      "easyReadIndices": [
+        8
+      ],
+      "boxPercent": {
+        "left": 68.54942233632862,
+        "top": 42.51968503937008,
+        "width": 11.553273427471117,
+        "height": 5.118110236220472
+      }
+    },
+    {
+      "textId": "pg041_n0007",
+      "word": "12",
+      "standardIndices": [
+        0
+      ],
+      "easyReadIndices": [
+        1,
+        0
+      ],
+      "boxPercent": {
+        "left": 3.080872913992298,
+        "top": 52.75590551181102,
+        "width": 4.621309370988447,
+        "height": 3.805774278215223
+      }
+    },
+    {
+      "textId": "pg041_n0007",
+      "word": "30",
+      "standardIndices": [
+        1
+      ],
+      "easyReadIndices": [
+        2
+      ],
+      "boxPercent": {
+        "left": 8.729139922978177,
+        "top": 52.75590551181102,
+        "width": 4.621309370988447,
+        "height": 3.805774278215223
+      }
+    },
+    {
+      "textId": "pg041_n0007",
+      "word": "pm",
+      "standardIndices": [
+        2
+      ],
+      "easyReadIndices": [
+        3
+      ],
+      "boxPercent": {
+        "left": 14.505776636713735,
+        "top": 53.674540682414694,
+        "width": 5.905006418485238,
+        "height": 3.937007874015748
+      }
+    },
+    {
+      "textId": "pg041_n0007",
+      "word": "goes",
+      "standardIndices": [
+        3
+      ],
+      "easyReadIndices": [
+        4,
+        5
+      ],
+      "boxPercent": {
+        "left": 37.61232349165597,
+        "top": 53.674540682414694,
+        "width": 8.34403080872914,
+        "height": 3.937007874015748
+      }
+    },
+    {
+      "textId": "pg041_n0007",
+      "word": "for",
+      "standardIndices": [
+        4
+      ],
+      "easyReadIndices": [
+        6
+      ],
+      "boxPercent": {
+        "left": 46.98331193838254,
+        "top": 52.493438320209975,
+        "width": 5.5198973042362,
+        "height": 4.0682414698162725
+      }
+    },
+    {
+      "textId": "pg041_n0007",
+      "word": "his",
+      "standardIndices": [
+        5
+      ],
+      "easyReadIndices": [
+        7
+      ],
+      "boxPercent": {
+        "left": 53.40179717586649,
+        "top": 52.493438320209975,
+        "width": 5.134788189987163,
+        "height": 4.0682414698162725
+      }
+    },
+    {
+      "textId": "pg041_n0007",
+      "word": "lunch",
+      "standardIndices": [
+        6
+      ],
+      "easyReadIndices": [
+        8
+      ],
+      "boxPercent": {
+        "left": 59.563543003851095,
+        "top": 52.493438320209975,
+        "width": 9.884467265725288,
+        "height": 4.0682414698162725
+      }
+    },
+    {
+      "textId": "pg041_n0007",
+      "word": "break",
+      "standardIndices": [
+        7
+      ],
+      "easyReadIndices": [
+        9
+      ],
+      "boxPercent": {
+        "left": 70.34659820282413,
+        "top": 52.493438320209975,
+        "width": 10.269576379974326,
+        "height": 4.0682414698162725
+      }
+    },
+    {
+      "textId": "pg041_n0008",
+      "word": "02",
+      "standardIndices": [
+        0
+      ],
+      "easyReadIndices": [
+        1,
+        0
+      ],
+      "boxPercent": {
+        "left": 3.080872913992298,
+        "top": 62.59842519685039,
+        "width": 4.621309370988447,
+        "height": 3.805774278215223
+      }
+    },
+    {
+      "textId": "pg041_n0008",
+      "word": "30",
+      "standardIndices": [
+        1
+      ],
+      "easyReadIndices": [
+        2
+      ],
+      "boxPercent": {
+        "left": 8.729139922978177,
+        "top": 62.59842519685039,
+        "width": 4.621309370988447,
+        "height": 3.805774278215223
+      }
+    },
+    {
+      "textId": "pg041_n0008",
+      "word": "pm",
+      "standardIndices": [
+        2
+      ],
+      "easyReadIndices": [
+        3
+      ],
+      "boxPercent": {
+        "left": 14.505776636713735,
+        "top": 63.51706036745407,
+        "width": 5.905006418485238,
+        "height": 3.937007874015748
+      }
+    },
+    {
+      "textId": "pg041_n0008",
+      "word": "attends",
+      "standardIndices": [
+        3
+      ],
+      "easyReadIndices": [
+        4,
+        5
+      ],
+      "boxPercent": {
+        "left": 37.74069319640565,
+        "top": 62.335958005249346,
+        "width": 13.350449293966623,
+        "height": 4.0682414698162725
+      }
+    },
+    {
+      "textId": "pg041_n0008",
+      "word": "the",
+      "standardIndices": [
+        4
+      ],
+      "easyReadIndices": [
+        6
+      ],
+      "boxPercent": {
+        "left": 51.98973042362003,
+        "top": 62.335958005249346,
+        "width": 6.033376123234917,
+        "height": 4.0682414698162725
+      }
+    },
+    {
+      "textId": "pg041_n0008",
+      "word": "seventh",
+      "standardIndices": [
+        5
+      ],
+      "easyReadIndices": [
+        7
+      ],
+      "boxPercent": {
+        "left": 58.921694480102694,
+        "top": 62.335958005249346,
+        "width": 13.992297817715018,
+        "height": 4.0682414698162725
+      }
+    },
+    {
+      "textId": "pg041_n0008",
+      "word": "period",
+      "standardIndices": [
+        6
+      ],
+      "easyReadIndices": [
+        8
+      ],
+      "boxPercent": {
+        "left": 73.68421052631578,
+        "top": 62.335958005249346,
+        "width": 11.681643132220795,
+        "height": 5.118110236220472
+      }
+    },
+    {
+      "textId": "pg041_n0009",
+      "word": "03",
+      "standardIndices": [
+        0
+      ],
+      "easyReadIndices": [
+        1,
+        0
+      ],
+      "boxPercent": {
+        "left": 3.080872913992298,
+        "top": 72.57217847769029,
+        "width": 4.621309370988447,
+        "height": 3.805774278215223
+      }
+    },
+    {
+      "textId": "pg041_n0009",
+      "word": "10",
+      "standardIndices": [
+        1
+      ],
+      "easyReadIndices": [
+        2
+      ],
+      "boxPercent": {
+        "left": 8.729139922978177,
+        "top": 72.57217847769029,
+        "width": 4.621309370988447,
+        "height": 3.805774278215223
+      }
+    },
+    {
+      "textId": "pg041_n0009",
+      "word": "pm",
+      "standardIndices": [
+        2
+      ],
+      "easyReadIndices": [
+        3
+      ],
+      "boxPercent": {
+        "left": 14.505776636713735,
+        "top": 73.49081364829397,
+        "width": 5.905006418485238,
+        "height": 3.937007874015748
+      }
+    },
+    {
+      "textId": "pg041_n0009",
+      "word": "attends",
+      "standardIndices": [
+        3
+      ],
+      "easyReadIndices": [
+        4,
+        5
+      ],
+      "boxPercent": {
+        "left": 37.74069319640565,
+        "top": 72.30971128608924,
+        "width": 13.350449293966623,
+        "height": 4.0682414698162725
+      }
+    },
+    {
+      "textId": "pg041_n0009",
+      "word": "the",
+      "standardIndices": [
+        4
+      ],
+      "easyReadIndices": [
+        6
+      ],
+      "boxPercent": {
+        "left": 51.98973042362003,
+        "top": 72.30971128608924,
+        "width": 6.033376123234917,
+        "height": 4.0682414698162725
+      }
+    },
+    {
+      "textId": "pg041_n0009",
+      "word": "eighth",
+      "standardIndices": [
+        5
+      ],
+      "easyReadIndices": [
+        7
+      ],
+      "boxPercent": {
+        "left": 59.05006418485238,
+        "top": 72.30971128608924,
+        "width": 11.424903722721439,
+        "height": 5.118110236220472
+      }
+    },
+    {
+      "textId": "pg041_n0009",
+      "word": "period",
+      "standardIndices": [
+        6
+      ],
+      "easyReadIndices": [
+        8
+      ],
+      "boxPercent": {
+        "left": 71.37355584082157,
+        "top": 72.30971128608924,
+        "width": 11.553273427471117,
+        "height": 5.118110236220472
+      }
+    },
+    {
+      "textId": "pg041_n0010",
+      "word": "03",
+      "standardIndices": [
+        0
+      ],
+      "easyReadIndices": [
+        1,
+        0
+      ],
+      "boxPercent": {
+        "left": 3.080872913992298,
+        "top": 82.54593175853019,
+        "width": 4.621309370988447,
+        "height": 3.805774278215223
+      }
+    },
+    {
+      "textId": "pg041_n0010",
+      "word": "50",
+      "standardIndices": [
+        1
+      ],
+      "easyReadIndices": [
+        2
+      ],
+      "boxPercent": {
+        "left": 8.729139922978177,
+        "top": 82.54593175853019,
+        "width": 4.621309370988447,
+        "height": 3.805774278215223
+      }
+    },
+    {
+      "textId": "pg041_n0010",
+      "word": "pm",
+      "standardIndices": [
+        2
+      ],
+      "easyReadIndices": [
+        3
+      ],
+      "boxPercent": {
+        "left": 14.505776636713735,
+        "top": 83.46456692913385,
+        "width": 5.905006418485238,
+        "height": 3.937007874015748
+      }
+    },
+    {
+      "textId": "pg041_n0010",
+      "word": "participates",
+      "standardIndices": [
+        3
+      ],
+      "easyReadIndices": [
+        4,
+        5,
+        6
+      ],
+      "boxPercent": {
+        "left": 37.61232349165597,
+        "top": 82.67716535433071,
+        "width": 20.79589216944801,
+        "height": 4.724409448818897
+      }
+    },
+    {
+      "textId": "pg041_n0010",
+      "word": "in",
+      "standardIndices": [
+        4
+      ],
+      "easyReadIndices": [
+        7
+      ],
+      "boxPercent": {
+        "left": 59.43517329910141,
+        "top": 82.67716535433071,
+        "width": 3.7227214377406934,
+        "height": 3.674540682414698
+      }
+    },
+    {
+      "textId": "pg041_n0010",
+      "word": "sports",
+      "standardIndices": [
+        5
+      ],
+      "easyReadIndices": [
+        8
+      ],
+      "boxPercent": {
+        "left": 63.928112965340176,
+        "top": 82.93963254593176,
+        "width": 10.911424903722722,
+        "height": 4.4619422572178475
+      }
+    },
+    {
+      "textId": "pg041_n0010",
+      "word": "and",
+      "standardIndices": [
+        6
+      ],
+      "easyReadIndices": [
+        9
+      ],
+      "boxPercent": {
+        "left": 75.99486521181001,
+        "top": 82.28346456692913,
+        "width": 7.188703465982028,
+        "height": 4.0682414698162725
+      }
+    },
+    {
+      "textId": "pg041_n0010",
+      "word": "games",
+      "standardIndices": [
+        7
+      ],
+      "easyReadIndices": [
+        10
+      ],
+      "boxPercent": {
+        "left": 84.08215661103979,
+        "top": 83.46456692913385,
+        "width": 11.681643132220795,
+        "height": 3.937007874015748
+      }
+    },
+    {
+      "textId": "pg041_n0011",
+      "word": "05",
+      "standardIndices": [
+        0
+      ],
+      "easyReadIndices": [
+        1,
+        0
+      ],
+      "boxPercent": {
+        "left": 3.080872913992298,
+        "top": 92.51968503937007,
+        "width": 4.621309370988447,
+        "height": 3.805774278215223
+      }
+    },
+    {
+      "textId": "pg041_n0011",
+      "word": "00",
+      "standardIndices": [
+        1
+      ],
+      "easyReadIndices": [
+        2
+      ],
+      "boxPercent": {
+        "left": 8.729139922978177,
+        "top": 92.51968503937007,
+        "width": 4.621309370988447,
+        "height": 3.805774278215223
+      }
+    },
+    {
+      "textId": "pg041_n0011",
+      "word": "pm",
+      "standardIndices": [
+        2
+      ],
+      "easyReadIndices": [
+        3
+      ],
+      "boxPercent": {
+        "left": 14.505776636713735,
+        "top": 93.43832020997375,
+        "width": 5.905006418485238,
+        "height": 3.937007874015748
+      }
+    },
+    {
+      "textId": "pg041_n0011",
+      "word": "attends",
+      "standardIndices": [
+        3
+      ],
+      "easyReadIndices": [
+        4,
+        5
+      ],
+      "boxPercent": {
+        "left": 37.74069319640565,
+        "top": 92.25721784776903,
+        "width": 13.350449293966623,
+        "height": 4.0682414698162725
+      }
+    },
+    {
+      "textId": "pg041_n0011",
+      "word": "the",
+      "standardIndices": [
+        4
+      ],
+      "easyReadIndices": [
+        6
+      ],
+      "boxPercent": {
+        "left": 51.98973042362003,
+        "top": 92.25721784776903,
+        "width": 6.033376123234917,
+        "height": 4.0682414698162725
+      }
+    },
+    {
+      "textId": "pg041_n0011",
+      "word": "closing",
+      "standardIndices": [
+        5
+      ],
+      "easyReadIndices": [
+        7
+      ],
+      "boxPercent": {
+        "left": 59.05006418485238,
+        "top": 92.25721784776903,
+        "width": 12.323491655969192,
+        "height": 5.118110236220472
+      }
+    },
+    {
+      "textId": "pg041_n0011",
+      "word": "parade",
+      "standardIndices": [
+        6
+      ],
+      "easyReadIndices": [
+        8
+      ],
+      "boxPercent": {
+        "left": 72.400513478819,
+        "top": 92.25721784776903,
+        "width": 12.836970474967908,
+        "height": 5.118110236220472
+      }
+    }
+  ]
+}

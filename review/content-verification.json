@@ -1,0 +1,1415 @@
+{
+  "sections": [
+    "pg049_sec001",
+    "pg052_sec001",
+    "pg065_sec001",
+    "pg068_sec001",
+    "pg072_sec001"
+  ],
+  "audioIds": 54,
+  "distinctClips": 30,
+  "installedSha256": {
+    "content-daniel-a96abd95fd40273a.mp3": "829d9e78c0cc9ee43950f4c6f9d04f910aee9e2cb2f89d527f46fcde92fe5d9f",
+    "content-daniel-ff1ce36539d2f9fe.mp3": "6570ef2e07dc9585bdcba3581bc5a520c8876651823a07b2133904bde2de5dbc",
+    "content-daniel-a2f338f0f9186519.mp3": "012f96d39def9283d32d9a9529531849bd4d9462d9de43a86de67c1b33649ff9",
+    "content-daniel-3d5241b7ad3e3491.mp3": "98ffe831eaa2746b1854f769c773b1bbf86e4005ed8c75f7909b26aa4ed99d28",
+    "content-daniel-d68de016f0227739.mp3": "894fcf503caeeef588fab625b31bb62acdcedd051e220f8d7b9ef288ac3ebb8d",
+    "content-daniel-926f1c9a267a8816.mp3": "cac18d0c432d1c40cde9c57cca0f385cc4f67eae3cb7bbeb277bc6b4f397b4f4",
+    "content-daniel-3250a70ec96e1135.mp3": "fe6c45ee6f6c99ada12046ff131d8f509bcea724b6ee8a57ab6a8d2a6339943c",
+    "content-daniel-8c8a6d1e3f8d6461.mp3": "3b18f8325033615eda3815041ee3da5c90aafb39696dd2bee32dc4926028e31b",
+    "content-daniel-ca7692404a077f3d.mp3": "47f6f109af4a04511280dd0f37143b62a6bea73c67d0df9942c95e4a43365839",
+    "content-daniel-858d04e0b410c2bd.mp3": "91c02fb2a545e819642cd3637bd06b2d99da0e45b2d952bded488bc90958eb7a",
+    "content-daniel-8d71a7ad21501393.mp3": "42759818bae3b011f2a03976899e226b8b85930590fb1a72e8fc1c7a9fb8b36f",
+    "content-daniel-3cdf3931d5593b89.mp3": "4ca56b51248d6674d4cdd0c95da988f6a85b64e5e207938e4447654094a7877b",
+    "content-daniel-43eb4818199e2178.mp3": "1bd82ec5bb076c4bb2f3d98a13bdee6f29ac5207e2c540f76057b012fa4322fc",
+    "content-daniel-80711fb3964fee80.mp3": "0ef7a6ec35c474d9066065579773d739fdd5ef0c15036d3545ab35946d8d7a83",
+    "content-daniel-7eee45a4ddcb77f8.mp3": "6574930554cdb4203f579dd4eb9a66cb66f4af94d83287c4bd592cf7ded7a0a5",
+    "content-daniel-e8c722d1a0db9f18.mp3": "361cfc1ef8fa6883ff5c3e0ff1ce11a7e36344888ed68aa1f8608c364d317911",
+    "content-daniel-d0d6cfde143957ce.mp3": "72983153b367c78751a51a6b90c3821b651fe56ed1c25029c6601ff7bfad09c8",
+    "content-daniel-f221c0c043363c03.mp3": "06b3584edfcfe2acd0d162cd981f2eec24b2b9200fea5511b0b0ea732ad506f0",
+    "content-daniel-eb2a098fc22f36e0.mp3": "330af29cb6a4985aee8d60d13a7ca064e4da7fb458f034c24771e550f2473f83",
+    "content-daniel-382adc5cf46983a1.mp3": "e2636badac47a90c77f9e9d89a1f7ec0692b77be2b5e75b83971bf8c875a3f6a",
+    "content-daniel-624e9914dba4ba49.mp3": "59797a75fefad24f43f6b53ce73861d535978c56cadabbdde8c6db079415d9c2",
+    "content-daniel-a6cace22dd5939d0.mp3": "94b3b3ec3c577150c771bbb63a877365bb923ebdab2a01e872b29cca09621548",
+    "content-daniel-1f649755382c38eb.mp3": "587bd0c8f0e3e4e44b79cfddb513d69de1401089309f0a87ebbbe26833fe663d",
+    "content-daniel-ed57877ef81b19cd.mp3": "d734438f92de792aca05ee834ee77df96ac7a145f764c55bd730f2ea422c33c2",
+    "content-daniel-854685046ad4eb73.mp3": "47041792b33b7dc509cd58737f926335e26fe0269bf74567305cbbf21dfd8b66",
+    "content-daniel-2111e22478c36986.mp3": "ee4ee1c099353a586d6506e52d33936ecc1ca4f7d9c21176a8959e257b94f785",
+    "content-daniel-1e0a5aaf1a9163ae.mp3": "f6878ea0ee20217a012c0664879e9c57deaf63da1c08bc2f76279aa198387218",
+    "content-daniel-2e8041f816449e88.mp3": "d2c55bf2eb752ec43775514ba0d28842cd45768b22ef3950ada5d3c4eb1133b1",
+    "content-daniel-4fbdb5cffd18ec0d.mp3": "48e69076fd8824b535310efa39ef0f9e403cb4d3e127ce65c5fc421ff1c92b45",
+    "content-daniel-bfb3cc9ba181f395.mp3": "ba0e219cb4d444801f71c895aa6a47a8d24c34ea3380812f06ac5cf244acf5db"
+  },
+  "checks": [
+    {
+      "check": "pg049_n0003 installed current recording",
+      "passed": true
+    },
+    {
+      "check": "pg049_n0003 recognized requested speech",
+      "passed": true
+    },
+    {
+      "check": "pg049_n0003 mapped recognized word timing",
+      "passed": true
+    },
+    {
+      "check": "pg049_n0003 valid timing intervals",
+      "passed": true
+    },
+    {
+      "check": "pg049_n0003 honest listening status",
+      "passed": true
+    },
+    {
+      "check": "pg049_n0003 nonempty audio exists",
+      "passed": true
+    },
+    {
+      "check": "pg049_n0003_easy_read installed current recording",
+      "passed": true
+    },
+    {
+      "check": "pg049_n0003_easy_read recognized requested speech",
+      "passed": true
+    },
+    {
+      "check": "pg049_n0003_easy_read mapped recognized word timing",
+      "passed": true
+    },
+    {
+      "check": "pg049_n0003_easy_read valid timing intervals",
+      "passed": true
+    },
+    {
+      "check": "pg049_n0003_easy_read honest listening status",
+      "passed": true
+    },
+    {
+      "check": "pg049_n0003_easy_read nonempty audio exists",
+      "passed": true
+    },
+    {
+      "check": "pg049_sec001_table1_column1 installed current recording",
+      "passed": true
+    },
+    {
+      "check": "pg049_sec001_table1_column1 recognized requested speech",
+      "passed": true
+    },
+    {
+      "check": "pg049_sec001_table1_column1 mapped recognized word timing",
+      "passed": true
+    },
+    {
+      "check": "pg049_sec001_table1_column1 valid timing intervals",
+      "passed": true
+    },
+    {
+      "check": "pg049_sec001_table1_column1 honest listening status",
+      "passed": true
+    },
+    {
+      "check": "pg049_sec001_table1_column1 nonempty audio exists",
+      "passed": true
+    },
+    {
+      "check": "pg049_sec001_table1_column1_easy_read installed current recording",
+      "passed": true
+    },
+    {
+      "check": "pg049_sec001_table1_column1_easy_read recognized requested speech",
+      "passed": true
+    },
+    {
+      "check": "pg049_sec001_table1_column1_easy_read mapped recognized word timing",
+      "passed": true
+    },
+    {
+      "check": "pg049_sec001_table1_column1_easy_read valid timing intervals",
+      "passed": true
+    },
+    {
+      "check": "pg049_sec001_table1_column1_easy_read honest listening status",
+      "passed": true
+    },
+    {
+      "check": "pg049_sec001_table1_column1_easy_read nonempty audio exists",
+      "passed": true
+    },
+    {
+      "check": "pg049_sec001_table1_column2 installed current recording",
+      "passed": true
+    },
+    {
+      "check": "pg049_sec001_table1_column2 recognized requested speech",
+      "passed": true
+    },
+    {
+      "check": "pg049_sec001_table1_column2 mapped recognized word timing",
+      "passed": true
+    },
+    {
+      "check": "pg049_sec001_table1_column2 valid timing intervals",
+      "passed": true
+    },
+    {
+      "check": "pg049_sec001_table1_column2 honest listening status",
+      "passed": true
+    },
+    {
+      "check": "pg049_sec001_table1_column2 nonempty audio exists",
+      "passed": true
+    },
+    {
+      "check": "pg049_sec001_table1_column2_easy_read installed current recording",
+      "passed": true
+    },
+    {
+      "check": "pg049_sec001_table1_column2_easy_read recognized requested speech",
+      "passed": true
+    },
+    {
+      "check": "pg049_sec001_table1_column2_easy_read mapped recognized word timing",
+      "passed": true
+    },
+    {
+      "check": "pg049_sec001_table1_column2_easy_read valid timing intervals",
+      "passed": true
+    },
+    {
+      "check": "pg049_sec001_table1_column2_easy_read honest listening status",
+      "passed": true
+    },
+    {
+      "check": "pg049_sec001_table1_column2_easy_read nonempty audio exists",
+      "passed": true
+    },
+    {
+      "check": "pg049_sec001_table1_column3 installed current recording",
+      "passed": true
+    },
+    {
+      "check": "pg049_sec001_table1_column3 recognized requested speech",
+      "passed": true
+    },
+    {
+      "check": "pg049_sec001_table1_column3 mapped recognized word timing",
+      "passed": true
+    },
+    {
+      "check": "pg049_sec001_table1_column3 valid timing intervals",
+      "passed": true
+    },
+    {
+      "check": "pg049_sec001_table1_column3 honest listening status",
+      "passed": true
+    },
+    {
+      "check": "pg049_sec001_table1_column3 nonempty audio exists",
+      "passed": true
+    },
+    {
+      "check": "pg049_sec001_table1_column3_easy_read installed current recording",
+      "passed": true
+    },
+    {
+      "check": "pg049_sec001_table1_column3_easy_read recognized requested speech",
+      "passed": true
+    },
+    {
+      "check": "pg049_sec001_table1_column3_easy_read mapped recognized word timing",
+      "passed": true
+    },
+    {
+      "check": "pg049_sec001_table1_column3_easy_read valid timing intervals",
+      "passed": true
+    },
+    {
+      "check": "pg049_sec001_table1_column3_easy_read honest listening status",
+      "passed": true
+    },
+    {
+      "check": "pg049_sec001_table1_column3_easy_read nonempty audio exists",
+      "passed": true
+    },
+    {
+      "check": "pg052_n0023 installed current recording",
+      "passed": true
+    },
+    {
+      "check": "pg052_n0023 recognized requested speech",
+      "passed": true
+    },
+    {
+      "check": "pg052_n0023 mapped recognized word timing",
+      "passed": true
+    },
+    {
+      "check": "pg052_n0023 valid timing intervals",
+      "passed": true
+    },
+    {
+      "check": "pg052_n0023 honest listening status",
+      "passed": true
+    },
+    {
+      "check": "pg052_n0023 nonempty audio exists",
+      "passed": true
+    },
+    {
+      "check": "pg052_n0023_easy_read installed current recording",
+      "passed": true
+    },
+    {
+      "check": "pg052_n0023_easy_read recognized requested speech",
+      "passed": true
+    },
+    {
+      "check": "pg052_n0023_easy_read mapped recognized word timing",
+      "passed": true
+    },
+    {
+      "check": "pg052_n0023_easy_read valid timing intervals",
+      "passed": true
+    },
+    {
+      "check": "pg052_n0023_easy_read honest listening status",
+      "passed": true
+    },
+    {
+      "check": "pg052_n0023_easy_read nonempty audio exists",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0002_speaker installed current recording",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0002_speaker recognized requested speech",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0002_speaker mapped recognized word timing",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0002_speaker valid timing intervals",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0002_speaker honest listening status",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0002_speaker nonempty audio exists",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0002_speaker_easy_read installed current recording",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0002_speaker_easy_read recognized requested speech",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0002_speaker_easy_read mapped recognized word timing",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0002_speaker_easy_read valid timing intervals",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0002_speaker_easy_read honest listening status",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0002_speaker_easy_read nonempty audio exists",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0002 installed current recording",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0002 recognized requested speech",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0002 mapped recognized word timing",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0002 valid timing intervals",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0002 honest listening status",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0002 nonempty audio exists",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0002_easy_read installed current recording",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0002_easy_read recognized requested speech",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0002_easy_read mapped recognized word timing",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0002_easy_read valid timing intervals",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0002_easy_read honest listening status",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0002_easy_read nonempty audio exists",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0003_speaker installed current recording",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0003_speaker recognized requested speech",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0003_speaker mapped recognized word timing",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0003_speaker valid timing intervals",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0003_speaker honest listening status",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0003_speaker nonempty audio exists",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0003_speaker_easy_read installed current recording",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0003_speaker_easy_read recognized requested speech",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0003_speaker_easy_read mapped recognized word timing",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0003_speaker_easy_read valid timing intervals",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0003_speaker_easy_read honest listening status",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0003_speaker_easy_read nonempty audio exists",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0003 installed current recording",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0003 recognized requested speech",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0003 mapped recognized word timing",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0003 valid timing intervals",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0003 honest listening status",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0003 nonempty audio exists",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0003_easy_read installed current recording",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0003_easy_read recognized requested speech",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0003_easy_read mapped recognized word timing",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0003_easy_read valid timing intervals",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0003_easy_read honest listening status",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0003_easy_read nonempty audio exists",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0004_speaker installed current recording",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0004_speaker recognized requested speech",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0004_speaker mapped recognized word timing",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0004_speaker valid timing intervals",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0004_speaker honest listening status",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0004_speaker nonempty audio exists",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0004_speaker_easy_read installed current recording",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0004_speaker_easy_read recognized requested speech",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0004_speaker_easy_read mapped recognized word timing",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0004_speaker_easy_read valid timing intervals",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0004_speaker_easy_read honest listening status",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0004_speaker_easy_read nonempty audio exists",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0004 installed current recording",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0004 recognized requested speech",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0004 mapped recognized word timing",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0004 valid timing intervals",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0004 honest listening status",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0004 nonempty audio exists",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0004_easy_read installed current recording",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0004_easy_read recognized requested speech",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0004_easy_read mapped recognized word timing",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0004_easy_read valid timing intervals",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0004_easy_read honest listening status",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0004_easy_read nonempty audio exists",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0005_speaker installed current recording",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0005_speaker recognized requested speech",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0005_speaker mapped recognized word timing",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0005_speaker valid timing intervals",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0005_speaker honest listening status",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0005_speaker nonempty audio exists",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0005_speaker_easy_read installed current recording",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0005_speaker_easy_read recognized requested speech",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0005_speaker_easy_read mapped recognized word timing",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0005_speaker_easy_read valid timing intervals",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0005_speaker_easy_read honest listening status",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0005_speaker_easy_read nonempty audio exists",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0005 installed current recording",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0005 recognized requested speech",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0005 mapped recognized word timing",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0005 valid timing intervals",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0005 honest listening status",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0005 nonempty audio exists",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0005_easy_read installed current recording",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0005_easy_read recognized requested speech",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0005_easy_read mapped recognized word timing",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0005_easy_read valid timing intervals",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0005_easy_read honest listening status",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0005_easy_read nonempty audio exists",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0006 installed current recording",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0006 recognized requested speech",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0006 mapped recognized word timing",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0006 valid timing intervals",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0006 honest listening status",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0006 nonempty audio exists",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0006_easy_read installed current recording",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0006_easy_read recognized requested speech",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0006_easy_read mapped recognized word timing",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0006_easy_read valid timing intervals",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0006_easy_read honest listening status",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0006_easy_read nonempty audio exists",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0007_speaker installed current recording",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0007_speaker recognized requested speech",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0007_speaker mapped recognized word timing",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0007_speaker valid timing intervals",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0007_speaker honest listening status",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0007_speaker nonempty audio exists",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0007_speaker_easy_read installed current recording",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0007_speaker_easy_read recognized requested speech",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0007_speaker_easy_read mapped recognized word timing",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0007_speaker_easy_read valid timing intervals",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0007_speaker_easy_read honest listening status",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0007_speaker_easy_read nonempty audio exists",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0007 installed current recording",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0007 recognized requested speech",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0007 mapped recognized word timing",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0007 valid timing intervals",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0007 honest listening status",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0007 nonempty audio exists",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0007_easy_read installed current recording",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0007_easy_read recognized requested speech",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0007_easy_read mapped recognized word timing",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0007_easy_read valid timing intervals",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0007_easy_read honest listening status",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0007_easy_read nonempty audio exists",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0008 installed current recording",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0008 recognized requested speech",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0008 mapped recognized word timing",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0008 valid timing intervals",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0008 honest listening status",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0008 nonempty audio exists",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0008_easy_read installed current recording",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0008_easy_read recognized requested speech",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0008_easy_read mapped recognized word timing",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0008_easy_read valid timing intervals",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0008_easy_read honest listening status",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0008_easy_read nonempty audio exists",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0009_speaker installed current recording",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0009_speaker recognized requested speech",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0009_speaker mapped recognized word timing",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0009_speaker valid timing intervals",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0009_speaker honest listening status",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0009_speaker nonempty audio exists",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0009_speaker_easy_read installed current recording",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0009_speaker_easy_read recognized requested speech",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0009_speaker_easy_read mapped recognized word timing",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0009_speaker_easy_read valid timing intervals",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0009_speaker_easy_read honest listening status",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0009_speaker_easy_read nonempty audio exists",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0009 installed current recording",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0009 recognized requested speech",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0009 mapped recognized word timing",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0009 valid timing intervals",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0009 honest listening status",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0009 nonempty audio exists",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0009_easy_read installed current recording",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0009_easy_read recognized requested speech",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0009_easy_read mapped recognized word timing",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0009_easy_read valid timing intervals",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0009_easy_read honest listening status",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0009_easy_read nonempty audio exists",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0010 installed current recording",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0010 recognized requested speech",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0010 mapped recognized word timing",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0010 valid timing intervals",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0010 honest listening status",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0010 nonempty audio exists",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0010_easy_read installed current recording",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0010_easy_read recognized requested speech",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0010_easy_read mapped recognized word timing",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0010_easy_read valid timing intervals",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0010_easy_read honest listening status",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0010_easy_read nonempty audio exists",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0011_speaker installed current recording",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0011_speaker recognized requested speech",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0011_speaker mapped recognized word timing",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0011_speaker valid timing intervals",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0011_speaker honest listening status",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0011_speaker nonempty audio exists",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0011_speaker_easy_read installed current recording",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0011_speaker_easy_read recognized requested speech",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0011_speaker_easy_read mapped recognized word timing",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0011_speaker_easy_read valid timing intervals",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0011_speaker_easy_read honest listening status",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0011_speaker_easy_read nonempty audio exists",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0011 installed current recording",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0011 recognized requested speech",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0011 mapped recognized word timing",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0011 valid timing intervals",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0011 honest listening status",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0011 nonempty audio exists",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0011_easy_read installed current recording",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0011_easy_read recognized requested speech",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0011_easy_read mapped recognized word timing",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0011_easy_read valid timing intervals",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0011_easy_read honest listening status",
+      "passed": true
+    },
+    {
+      "check": "pg065_n0011_easy_read nonempty audio exists",
+      "passed": true
+    },
+    {
+      "check": "pg068_n0002 installed current recording",
+      "passed": true
+    },
+    {
+      "check": "pg068_n0002 recognized requested speech",
+      "passed": true
+    },
+    {
+      "check": "pg068_n0002 mapped recognized word timing",
+      "passed": true
+    },
+    {
+      "check": "pg068_n0002 valid timing intervals",
+      "passed": true
+    },
+    {
+      "check": "pg068_n0002 honest listening status",
+      "passed": true
+    },
+    {
+      "check": "pg068_n0002 nonempty audio exists",
+      "passed": true
+    },
+    {
+      "check": "pg068_n0002_easy_read installed current recording",
+      "passed": true
+    },
+    {
+      "check": "pg068_n0002_easy_read recognized requested speech",
+      "passed": true
+    },
+    {
+      "check": "pg068_n0002_easy_read mapped recognized word timing",
+      "passed": true
+    },
+    {
+      "check": "pg068_n0002_easy_read valid timing intervals",
+      "passed": true
+    },
+    {
+      "check": "pg068_n0002_easy_read honest listening status",
+      "passed": true
+    },
+    {
+      "check": "pg068_n0002_easy_read nonempty audio exists",
+      "passed": true
+    },
+    {
+      "check": "pg068_n0027 installed current recording",
+      "passed": true
+    },
+    {
+      "check": "pg068_n0027 recognized requested speech",
+      "passed": true
+    },
+    {
+      "check": "pg068_n0027 mapped recognized word timing",
+      "passed": true
+    },
+    {
+      "check": "pg068_n0027 valid timing intervals",
+      "passed": true
+    },
+    {
+      "check": "pg068_n0027 honest listening status",
+      "passed": true
+    },
+    {
+      "check": "pg068_n0027 nonempty audio exists",
+      "passed": true
+    },
+    {
+      "check": "pg068_n0027_easy_read installed current recording",
+      "passed": true
+    },
+    {
+      "check": "pg068_n0027_easy_read recognized requested speech",
+      "passed": true
+    },
+    {
+      "check": "pg068_n0027_easy_read mapped recognized word timing",
+      "passed": true
+    },
+    {
+      "check": "pg068_n0027_easy_read valid timing intervals",
+      "passed": true
+    },
+    {
+      "check": "pg068_n0027_easy_read honest listening status",
+      "passed": true
+    },
+    {
+      "check": "pg068_n0027_easy_read nonempty audio exists",
+      "passed": true
+    },
+    {
+      "check": "pg068_n0005 installed current recording",
+      "passed": true
+    },
+    {
+      "check": "pg068_n0005 slower practice pacing",
+      "passed": true
+    },
+    {
+      "check": "pg068_n0005 mapped recognized word timing",
+      "passed": true
+    },
+    {
+      "check": "pg068_n0005 valid timing intervals",
+      "passed": true
+    },
+    {
+      "check": "pg068_n0005 honest listening status",
+      "passed": true
+    },
+    {
+      "check": "pg068_n0005 nonempty audio exists",
+      "passed": true
+    },
+    {
+      "check": "pg068_n0005_easy_read installed current recording",
+      "passed": true
+    },
+    {
+      "check": "pg068_n0005_easy_read slower practice pacing",
+      "passed": true
+    },
+    {
+      "check": "pg068_n0005_easy_read mapped recognized word timing",
+      "passed": true
+    },
+    {
+      "check": "pg068_n0005_easy_read valid timing intervals",
+      "passed": true
+    },
+    {
+      "check": "pg068_n0005_easy_read honest listening status",
+      "passed": true
+    },
+    {
+      "check": "pg068_n0005_easy_read nonempty audio exists",
+      "passed": true
+    },
+    {
+      "check": "pg068_n0032 installed current recording",
+      "passed": true
+    },
+    {
+      "check": "pg068_n0032 slower practice pacing",
+      "passed": true
+    },
+    {
+      "check": "pg068_n0032 mapped recognized word timing",
+      "passed": true
+    },
+    {
+      "check": "pg068_n0032 valid timing intervals",
+      "passed": true
+    },
+    {
+      "check": "pg068_n0032 honest listening status",
+      "passed": true
+    },
+    {
+      "check": "pg068_n0032 nonempty audio exists",
+      "passed": true
+    },
+    {
+      "check": "pg068_n0032_easy_read installed current recording",
+      "passed": true
+    },
+    {
+      "check": "pg068_n0032_easy_read slower practice pacing",
+      "passed": true
+    },
+    {
+      "check": "pg068_n0032_easy_read mapped recognized word timing",
+      "passed": true
+    },
+    {
+      "check": "pg068_n0032_easy_read valid timing intervals",
+      "passed": true
+    },
+    {
+      "check": "pg068_n0032_easy_read honest listening status",
+      "passed": true
+    },
+    {
+      "check": "pg068_n0032_easy_read nonempty audio exists",
+      "passed": true
+    },
+    {
+      "check": "pg072_n0002 installed current recording",
+      "passed": true
+    },
+    {
+      "check": "pg072_n0002 recognized requested speech",
+      "passed": true
+    },
+    {
+      "check": "pg072_n0002 mapped recognized word timing",
+      "passed": true
+    },
+    {
+      "check": "pg072_n0002 valid timing intervals",
+      "passed": true
+    },
+    {
+      "check": "pg072_n0002 honest listening status",
+      "passed": true
+    },
+    {
+      "check": "pg072_n0002 nonempty audio exists",
+      "passed": true
+    },
+    {
+      "check": "pg072_n0002_easy_read installed current recording",
+      "passed": true
+    },
+    {
+      "check": "pg072_n0002_easy_read recognized requested speech",
+      "passed": true
+    },
+    {
+      "check": "pg072_n0002_easy_read mapped recognized word timing",
+      "passed": true
+    },
+    {
+      "check": "pg072_n0002_easy_read valid timing intervals",
+      "passed": true
+    },
+    {
+      "check": "pg072_n0002_easy_read honest listening status",
+      "passed": true
+    },
+    {
+      "check": "pg072_n0002_easy_read nonempty audio exists",
+      "passed": true
+    },
+    {
+      "check": "pg049 each column cue precedes all its words",
+      "passed": true
+    },
+    {
+      "check": "pg049_sec001_table1_column1 is audio-only",
+      "passed": true
+    },
+    {
+      "check": "pg049_sec001_table1_column2 is audio-only",
+      "passed": true
+    },
+    {
+      "check": "pg049_sec001_table1_column3 is audio-only",
+      "passed": true
+    },
+    {
+      "check": "Pronoun I stays unchanged",
+      "passed": true
+    },
+    {
+      "check": "Answer textarea retained",
+      "passed": true
+    },
+    {
+      "check": "pg049_sec001 complete playback sequence",
+      "passed": true
+    },
+    {
+      "check": "pg049_sec001_easy_read complete playback sequence",
+      "passed": true
+    },
+    {
+      "check": "pg052 exact requested paragraph in translation and HTML",
+      "passed": true
+    },
+    {
+      "check": "pg052 Easy Read includes using sign language",
+      "passed": true
+    },
+    {
+      "check": "pg052_sec001 complete playback sequence",
+      "passed": true
+    },
+    {
+      "check": "pg052_sec001_easy_read complete playback sequence",
+      "passed": true
+    },
+    {
+      "check": "pg065_sec001 complete playback sequence",
+      "passed": true
+    },
+    {
+      "check": "pg065_sec001_easy_read complete playback sequence",
+      "passed": true
+    },
+    {
+      "check": "pg068_sec001 complete playback sequence",
+      "passed": true
+    },
+    {
+      "check": "pg068_sec001_easy_read complete playback sequence",
+      "passed": true
+    },
+    {
+      "check": "pg072_sec001 complete playback sequence",
+      "passed": true
+    },
+    {
+      "check": "pg072_sec001_easy_read complete playback sequence",
+      "passed": true
+    }
+  ],
+  "failures": 0,
+  "humanListeningReviewComplete": false
+}

@@ -1,0 +1,75 @@
+/* September 2026 review: authored styles, independent of compiled Tailwind. */
+.review-audio-only {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: normal !important;
+  border: 0 !important;
+}
+
+#content .review-signature {
+  display: block;
+  width: 249px;
+  max-width: 70%;
+  height: auto;
+  margin: 1.2em 0 .5em;
+}
+
+#content .review-blank {
+  display: inline-block;
+  width: 8ch;
+  max-width: 100%;
+  padding: 0 .2em;
+  border: 0;
+  border-bottom: 2px solid currentColor;
+  border-radius: 0;
+  background: transparent;
+  vertical-align: baseline;
+  color: #172554;
+  font: inherit;
+  text-align: center;
+}
+
+#content .review-blank:focus-visible {
+  outline: 3px solid var(--adt-focus);
+  outline-offset: 3px;
+}
+
+#content .review-instruction-letter {
+  display: block;
+  flex: 0 0 auto;
+  text-align: left;
+  color: #3730a3;
+  font-weight: 700;
+}
+
+#content .review-dialogue-line,
+#content .review-dialogue-part { color: #262626 !important; }
+#content .review-speaker { font-weight: 600; }
+#content .review-speaker-tutu { color: #0369a1 !important; }
+#content .review-speaker-monde { color: #a21caf !important; }
+#content .review-speaker-mother { color: #047857 !important; }
+#content .review-sentence-line { display: block; margin-bottom: .35em; }
+
+#content .review-picture-instruction {
+  margin: 0 0 .8em;
+  color: #4c5a9b;
+  font-size: var(--adt-type-instruction);
+  line-height: 1.42;
+  font-weight: 600;
+}
+
+/* The highlighter creates nested spans. Preserve line breaks and avoid
+   applying paragraph/block rules to individual spoken words. */
+#content .oral-page .space-y-4 p [data-word-index] { display: inline; }
+#content .sentence-builder td > [data-id] { white-space: pre-line; }
+#content .sentence-builder [data-word-index] { display: inline; }
+#content [data-review-multiline] { white-space: pre-line; }
+
+@media (max-width: 640px) {
+  #content .review-signature { width: 190px; }
+}

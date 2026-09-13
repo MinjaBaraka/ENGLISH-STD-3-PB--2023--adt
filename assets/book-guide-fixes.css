@@ -1,0 +1,446 @@
+/* Shared accessibility and responsive safeguards from the ADT conversion guide. */
+:root {
+  color-scheme: light;
+  --adt-focus: #1d4ed8;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+#content {
+  box-sizing: border-box;
+  width: min(100%, 80rem);
+  margin-inline: auto !important;
+}
+
+#content img,
+#content svg,
+#content video,
+#content canvas {
+  max-width: 100%;
+  height: auto;
+}
+
+#content input,
+#content textarea,
+#content select,
+#content button {
+  font: inherit;
+}
+
+:root {
+  --adt-dock-clearance: calc(4rem + env(safe-area-inset-bottom, 0px));
+}
+
+/*
+ * Pages are read as responsive documents, not fixed-height print canvases.
+ * This removes the empty lower sheet area while reserving just enough room
+ * for the single fixed ADT reader dock.
+ */
+body {
+  display: block !important;
+  min-height: 0 !important;
+}
+
+body > main {
+  width: 100%;
+  padding-bottom: var(--adt-dock-clearance) !important;
+}
+
+body > #content {
+  margin-bottom: var(--adt-dock-clearance);
+}
+
+#content {
+  min-height: 0 !important;
+}
+
+#content [data-section-id] {
+  min-height: 0 !important;
+}
+
+/* This preliminary page is the sole nested fixed-height print canvas. */
+[data-section-id="pg006_sec001"] > .relative.z-10 {
+  min-height: 0 !important;
+}
+
+/*
+ * PDF-grounded book typography.
+ *
+ * The source book repeats a stable hierarchy: 24pt unit headings, 18pt
+ * activities/body/instructions, 15.7–16pt captions, 14pt picture labels and
+ * 12pt page numbers. These screen tokens preserve that hierarchy while
+ * remaining readable at normal ADT viewing distance. Every value is fixed at
+ * its breakpoint; page-local Tailwind/clamp declarations cannot randomise it.
+ */
+:root {
+  --adt-type-unit-title: 44px;
+  --adt-type-unit-subtitle: 40px;
+  --adt-type-subheading: 36px;
+  --adt-type-activity: 32px;
+  --adt-type-activity-label: 20px;
+  --adt-type-body: 28px;
+  --adt-type-instruction: 28px;
+  --adt-type-caption: 22px;
+  --adt-type-label: 20px;
+  --adt-type-table: 22px;
+  --adt-type-page-number: 16px;
+  --adt-type-toc-heading: 22px;
+  --adt-type-toc-entry: 20px;
+  --adt-type-frontmatter: 24px;
+  --adt-type-frontmatter-label: 22px;
+}
+
+#content [data-adt-typography="unit-title"] {
+  font-size: var(--adt-type-unit-title) !important;
+  line-height: 1.08 !important;
+}
+
+#content [data-adt-typography="unit-subtitle"] {
+  font-size: var(--adt-type-unit-subtitle) !important;
+  line-height: 1.14 !important;
+}
+
+#content [data-adt-typography="subheading"] {
+  font-size: var(--adt-type-subheading) !important;
+  line-height: 1.2 !important;
+}
+
+#content [data-adt-typography="activity-title"] {
+  font-size: var(--adt-type-activity) !important;
+  line-height: 1.22 !important;
+}
+
+#content [data-adt-typography="activity-label"] {
+  font-size: var(--adt-type-activity-label) !important;
+  line-height: 1.18 !important;
+}
+
+#content [data-adt-typography="instruction"] {
+  font-size: var(--adt-type-instruction) !important;
+  line-height: 1.42 !important;
+}
+
+#content [data-adt-typography="body"] {
+  font-size: var(--adt-type-body) !important;
+  line-height: 1.45 !important;
+}
+
+#content [data-adt-typography="caption"] {
+  font-size: var(--adt-type-caption) !important;
+  line-height: 1.34 !important;
+}
+
+#content [data-adt-typography="label"] {
+  font-size: var(--adt-type-label) !important;
+  line-height: 1.25 !important;
+}
+
+#content [data-adt-typography="table"] {
+  font-size: var(--adt-type-table) !important;
+  line-height: 1.38 !important;
+}
+
+#content [data-adt-typography="page-number"] {
+  font-size: var(--adt-type-page-number) !important;
+  line-height: 1.2 !important;
+}
+
+#content [data-adt-typography="toc-heading"] {
+  font-size: var(--adt-type-toc-heading) !important;
+  line-height: 1.25 !important;
+}
+
+#content [data-adt-typography="toc-entry"] {
+  font-size: var(--adt-type-toc-entry) !important;
+  line-height: 1.38 !important;
+}
+
+#content [data-adt-typography="frontmatter"] {
+  font-size: var(--adt-type-frontmatter) !important;
+  line-height: 1.48 !important;
+}
+
+#content [data-adt-typography="frontmatter-label"] {
+  font-size: var(--adt-type-frontmatter-label) !important;
+  line-height: 1.38 !important;
+}
+
+@media (max-width: 1024px) {
+  :root {
+    --adt-type-unit-title: 38px;
+    --adt-type-unit-subtitle: 34px;
+    --adt-type-subheading: 32px;
+    --adt-type-activity: 28px;
+    --adt-type-activity-label: 18px;
+    --adt-type-body: 26px;
+    --adt-type-instruction: 26px;
+    --adt-type-caption: 20px;
+    --adt-type-label: 18px;
+    --adt-type-table: 20px;
+    --adt-type-page-number: 16px;
+    --adt-type-toc-heading: 20px;
+    --adt-type-toc-entry: 18px;
+    --adt-type-frontmatter: 22px;
+    --adt-type-frontmatter-label: 20px;
+  }
+}
+
+@media (max-width: 640px) {
+  :root {
+    --adt-type-unit-title: 30px;
+    --adt-type-unit-subtitle: 28px;
+    --adt-type-subheading: 26px;
+    --adt-type-activity: 24px;
+    --adt-type-activity-label: 16px;
+    --adt-type-body: 20px;
+    --adt-type-instruction: 20px;
+    --adt-type-caption: 18px;
+    --adt-type-label: 16px;
+    --adt-type-table: 18px;
+    --adt-type-page-number: 16px;
+    --adt-type-toc-heading: 18px;
+    --adt-type-toc-entry: 16px;
+    --adt-type-frontmatter: 18px;
+    --adt-type-frontmatter-label: 18px;
+  }
+}
+
+/*
+ * Keep textbook pages flat, as in the source PDF. Generated cards, headings,
+ * images and panels must not acquire decorative shadows. Reader navigation
+ * and accessibility UI live outside #content and are not affected by this
+ * rule. Keyboard focus remains visible through the outline rule below.
+ */
+#content,
+#content *,
+#content *::before,
+#content *::after {
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+
+#content [class*="drop-shadow"] {
+  filter: none !important;
+}
+
+/* PDF-source figures are deliberately kept as intact images. They remain
+   unframed so only reader marks on the printed words are visible. */
+.adt-source-highlight {
+  box-sizing: border-box;
+  display: block;
+  position: relative;
+  isolation: isolate;
+}
+
+.adt-source-stage {
+  position: relative;
+  z-index: 0;
+}
+
+.adt-source-highlight > img,
+.adt-source-stage > img {
+  position: relative;
+  z-index: 0;
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Screenshot text follows the native ADT read-aloud state. Marks are hidden
+   at rest and appear only while the matching transcript word is active. */
+.adt-reader-mark {
+  position: absolute;
+  z-index: 1;
+  left: var(--tts-mark-left, var(--mark-left));
+  top: var(--mark-top);
+  width: var(--tts-mark-width, var(--mark-width));
+  height: var(--mark-height);
+  border-radius: 0.22em;
+  background: #fde047;
+  opacity: 0;
+  visibility: hidden;
+  mix-blend-mode: multiply;
+  pointer-events: none;
+  transition: left 100ms ease, width 100ms ease, opacity 80ms ease;
+}
+
+.adt-reader-mark.is-tts-active {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Speech bubbles keep a visible pointer at desktop and mobile widths. */
+.adt-speech-bubble {
+  position: relative;
+  overflow: visible;
+}
+
+/* Preserve the authored picture callout positions. The general bubble rule
+   above supplies the arrow anchor for inline bubbles, while pages that mark a
+   bubble as absolute must remain anchored to their illustration. */
+.adt-speech-bubble.absolute {
+  position: absolute;
+}
+
+@media (max-width: 640px) {
+  /* Mobile layouts place callouts in the normal reading flow so that every
+     statement remains legible without covering the illustration. */
+  .adt-speech-bubble.absolute {
+    position: static;
+  }
+}
+
+.adt-speech-bubble::before,
+.adt-speech-bubble::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  width: 0;
+  height: 0;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+.adt-speech-bubble::before {
+  bottom: -20px;
+  border-right: 14px solid transparent;
+  border-left: 14px solid transparent;
+  border-top: 20px solid #e879f9;
+}
+
+.adt-speech-bubble::after {
+  bottom: -16px;
+  border-right: 11px solid transparent;
+  border-left: 11px solid transparent;
+  border-top: 16px solid #fff;
+}
+
+/* Actor callouts use an explicit connector layer instead of a decorative,
+   centre-aligned speech-bubble tail. This keeps every statement attached to
+   the correct speaker at every responsive size. */
+.actor-stage {
+  position: relative;
+  width: 100%;
+  height: auto;
+  aspect-ratio: var(--actor-ratio, 5 / 3);
+  overflow: hidden;
+  background: #fff;
+}
+
+.actor-stage .actor-photo {
+  position: absolute;
+  z-index: 1;
+  object-fit: contain;
+}
+
+.actor-stage .actor-bubble {
+  position: absolute;
+  z-index: 3;
+  box-sizing: border-box;
+  width: max-content !important;
+  max-width: 40%;
+  border: 2px solid #d946ef;
+  border-radius: 1.1rem;
+  background: #fff;
+  padding: 0.55rem 0.8rem;
+  color: #292524;
+  font-size: clamp(0.78rem, 1.75vw, 1.28rem);
+  font-weight: 600;
+  line-height: 1.2;
+  box-shadow: 0 2px 5px rgb(134 25 143 / 10%);
+}
+
+.actor-stage .actor-connectors {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.actor-stage .actor-connectors path,
+.actor-stage .actor-connectors polyline,
+.actor-stage .actor-connectors line {
+  fill: none;
+  stroke: #c026d3;
+  stroke-width: 3;
+  vector-effect: non-scaling-stroke;
+}
+
+.actor-stage .actor-name {
+  position: absolute;
+  z-index: 3;
+  color: #1d4ed8;
+  font-size: clamp(0.8rem, 1.7vw, 1.25rem);
+  font-weight: 700;
+  text-align: center;
+}
+
+@media (max-width: 640px) {
+  .actor-stage .actor-bubble {
+    padding: 0.28rem 0.38rem;
+    border-width: 1.5px;
+    border-radius: 0.65rem;
+    font-size: 0.62rem;
+    line-height: 1.1;
+  }
+
+  [data-section-id="pg053_sec001"] .actor-stage .actor-bubble {
+    padding: 0.24rem 0.3rem;
+    font-size: 0.58rem;
+    line-height: 1.05;
+    overflow-wrap: normal;
+    word-break: normal;
+  }
+}
+
+#content :focus-visible,
+#interface-container :focus-visible,
+#nav-container :focus-visible {
+  outline: 3px solid var(--adt-focus);
+  outline-offset: 3px;
+}
+
+@media (max-width: 640px) {
+  #content {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+
+  #content table {
+    max-width: 100%;
+  }
+
+  img[data-id="pg037_im004"] {
+    width: calc(100% - 3rem) !important;
+    max-width: calc(100% - 3rem) !important;
+  }
+
+  [data-section-id="pg057_sec001"] .adt-speech-bubble {
+    position: static !important;
+    inset: auto !important;
+    width: 100% !important;
+    max-width: 20rem !important;
+    margin-inline: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

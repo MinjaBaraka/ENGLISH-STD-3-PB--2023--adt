@@ -1,0 +1,90 @@
+{
+  "scopeCount": 429,
+  "verifiedCount": 429,
+  "inheritedClockIds": [],
+  "inheritedLabelIds": [
+    "pg032_n0003",
+    "pg032_n0003_easy_read",
+    "pg032_n0004_easy_read",
+    "pg032_n0005",
+    "pg032_n0005_easy_read",
+    "pg032_n0006",
+    "pg032_n0006_easy_read",
+    "pg040_n0009",
+    "pg040_n0009_easy_read",
+    "pg041_n0013",
+    "pg041_n0013_easy_read"
+  ],
+  "inheritedLabelChecks": {
+    "pg032_n0003": {
+      "kind": "roman",
+      "expected": "one",
+      "heard": "one",
+      "model": "base.en",
+      "recognizedText": "1. Boeras parents, Dash, many hens."
+    },
+    "pg032_n0003_easy_read": {
+      "kind": "unlabelled-easy-read",
+      "model": "base.en",
+      "recognizedText": "Boeras parents, Dash, many hens."
+    },
+    "pg032_n0004_easy_read": {
+      "kind": "unlabelled-easy-read",
+      "model": "tiny.en",
+      "recognizedText": "Bora, dash, four hands."
+    },
+    "pg032_n0005": {
+      "kind": "roman",
+      "expected": "three",
+      "heard": "three",
+      "model": "base.en",
+      "recognizedText": "3, her white hen, dash, 10 chicks"
+    },
+    "pg032_n0005_easy_read": {
+      "kind": "unlabelled-easy-read",
+      "model": "base.en",
+      "recognizedText": "her white hen, dash, 10 chicks."
+    },
+    "pg032_n0006": {
+      "kind": "roman",
+      "expected": "four",
+      "heard": "four",
+      "model": "base.en",
+      "recognizedText": "4. If the chicks grow, she will, dash, 14 hens."
+    },
+    "pg032_n0006_easy_read": {
+      "kind": "unlabelled-easy-read",
+      "model": "base.en",
+      "recognizedText": "If the chicks grow, she will, dash, 14 hands."
+    },
+    "pg040_n0009": {
+      "kind": "letter",
+      "expected": "h",
+      "heard": "h",
+      "model": "base.en",
+      "recognizedText": "H."
+    },
+    "pg040_n0009_easy_read": {
+      "kind": "letter",
+      "expected": "h",
+      "heard": "h",
+      "model": "base.en",
+      "recognizedText": "H."
+    },
+    "pg041_n0013": {
+      "kind": "letter",
+      "expected": "i",
+      "heard": "i",
+      "model": "base.en",
+      "recognizedText": "I"
+    },
+    "pg041_n0013_easy_read": {
+      "kind": "letter",
+      "expected": "i",
+      "heard": "i",
+      "model": "base.en",
+      "recognizedText": "I"
+    }
+  },
+  "failures": []
+}
