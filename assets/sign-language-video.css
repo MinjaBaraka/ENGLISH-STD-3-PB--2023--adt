@@ -21,11 +21,17 @@
   [data-sign-language-player] {
     height: auto !important;
     max-width: calc(100vw - 1rem) !important;
-    max-height: min(calc(100dvh - 4.5rem - env(safe-area-inset-bottom)), var(--adt-sign-available-height, 100dvh)) !important;
+    max-height: min(
+      calc(100dvh - 4.5rem - env(safe-area-inset-bottom)),
+      var(--sign-language-available-height, 100dvh)
+    ) !important;
   }
   [data-sign-language-player] video {
     height: auto !important;
-    max-height: min(calc(100dvh - 7.25rem - env(safe-area-inset-bottom)), calc(var(--adt-sign-available-height, 100dvh) - 44px)) !important;
+    max-height: min(
+      calc(100dvh - 7.25rem - env(safe-area-inset-bottom)),
+      max(0px, calc(var(--sign-language-available-height, 100dvh) - 2.75rem))
+    ) !important;
   }
   [data-sign-language-drag-handle] { min-height: 44px !important; }
 }

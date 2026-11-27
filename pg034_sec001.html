@@ -11,13 +11,40 @@
     <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon_io/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="./assets/favicon_io/favicon-16x16.png">
     <link rel="manifest" href="./assets/favicon_io/site.webmanifest">
-    <link href="./assets/book-guide-fixes.css?v=27" rel="stylesheet">
+    <link href="./assets/book-guide-fixes.css?v=48" rel="stylesheet">
+    <link href="./assets/responsive-reader.css?v=48" rel="stylesheet">
     <link href="./content/tailwind_output.css" rel="stylesheet">
+    <link href="./assets/mobile-sheet-drag.css?v=48" rel="stylesheet">
     <link href="./assets/libs/fontawesome/css/all.min.css" rel="stylesheet">
     <link href="./assets/fonts.css" rel="stylesheet">
-<link rel="stylesheet" href="./assets/sign-language-video.css?v=2">
+<link rel="stylesheet" href="./assets/sign-language-video.css?v=48">
 <link rel="stylesheet" href="./assets/review-fixes.css?v=36">
-<link rel="stylesheet" href="./assets/mobile-reader.css?v=2">
+    <style>
+      .exercise-illustrations {
+        min-height: 190px;
+      }
+
+      .exercise-illustrations-short {
+        min-height: 165px;
+      }
+
+      @media (width < 64rem) {
+        .exercise-illustrations {
+          min-height: 175px;
+        }
+
+        .exercise-illustrations-short {
+          min-height: 150px;
+        }
+      }
+
+      @media (width <= 40rem) {
+        .exercise-illustrations {
+          min-height: 0;
+          margin-block-end: 0.75rem;
+        }
+      }
+    </style>
 </head>
 
 <body class="min-h-screen flex items-center justify-center">
@@ -27,7 +54,7 @@
   <section aria-label="Book page content" role="region" data-section-type="activity_fill_in_the_blank" data-section-id="pg034_sec001" class="max-w-6xl mx-auto">
     <div class="grid grid-cols-2 max-sm:grid-cols-1 border-2 border-pink-300 rounded-[20px] overflow-hidden bg-white">
       <div class="border-r-2 max-sm:border-r-0 max-sm:border-b-2 border-pink-300 p-5 max-lg:p-4 max-sm:p-5 min-h-[360px] max-lg:min-h-[330px] max-sm:min-h-0 flex flex-col justify-between">
-        <div class="flex items-end justify-center gap-4 h-[165px] max-lg:h-[150px] max-sm:h-auto max-sm:mb-6 pt-2">
+        <div class="flex items-end justify-center gap-4 exercise-illustrations exercise-illustrations-short max-sm:mb-6 pt-2">
           <img src="images/pg034_im004.jpg" alt="A zebra with a striped body and a long tail." data-id="pg034_im004" class="max-w-full w-32 max-lg:w-28 max-sm:w-28 h-auto object-contain" style="max-width: 100%; height: auto;" data-picture-description="true">
           <img src="images/pg034_im005.jpg" alt="A monkey sitting with its long tail curled on the ground." data-id="pg034_im005" class="max-w-full w-20 max-lg:w-16 max-sm:w-16 h-auto object-contain" style="max-width: 100%; height: auto;" data-picture-description="true">
         </div>
@@ -38,7 +65,7 @@
       </div>
 
       <div class="p-5 max-lg:p-4 max-sm:p-5 min-h-[360px] max-lg:min-h-[330px] max-sm:min-h-0 flex flex-col justify-between border-pink-300 max-sm:border-b-2">
-        <div class="flex items-end justify-center h-[165px] max-lg:h-[150px] max-sm:h-auto max-sm:mb-6 pt-2">
+        <div class="flex items-end justify-center exercise-illustrations exercise-illustrations-short max-sm:mb-6 pt-2">
           <img src="images/pg034_im006.jpg" alt="A schoolboy wearing a pink bag on his back." data-id="pg034_im006" class="max-w-full w-36 max-lg:w-32 max-sm:w-32 h-auto object-contain" style="max-width: 100%; height: auto;" data-picture-description="true">
         </div>
         <div class="w-full fitb-sentence text-[26px] max-lg:text-[24px] max-sm:text-[22px] leading-[1.55] text-slate-800 font-serif text-left pt-4">
@@ -48,7 +75,7 @@
       </div>
 
       <div class="border-t-2 border-r-2 max-sm:border-r-0 border-pink-300 p-5 max-lg:p-4 max-sm:p-5 min-h-[360px] max-lg:min-h-[330px] max-sm:min-h-0 flex flex-col justify-between">
-        <div class="flex items-end justify-center h-[190px] max-lg:h-[175px] max-sm:h-auto max-sm:mb-6 pt-2">
+        <div class="flex items-end justify-center exercise-illustrations max-sm:mb-6 pt-2">
           <img src="images/pg034_im007.jpg" alt="A giraffe standing upright with a very long neck." data-id="pg034_im007" class="max-w-full w-40 max-lg:w-36 max-sm:w-36 h-auto object-contain" style="max-width: 100%; height: auto;" data-picture-description="true">
         </div>
         <div class="w-full fitb-sentence text-[26px] max-lg:text-[24px] max-sm:text-[22px] leading-[1.55] text-slate-800 font-serif text-left pt-4">
@@ -58,7 +85,7 @@
       </div>
 
       <div class="border-t-2 border-pink-300 p-5 max-lg:p-4 max-sm:p-5 min-h-[360px] max-lg:min-h-[330px] max-sm:min-h-0 flex flex-col justify-between">
-        <div class="flex items-end justify-center gap-4 h-[190px] max-lg:h-[175px] max-sm:h-auto max-sm:mb-6 pt-2">
+        <div class="flex items-end justify-center gap-4 exercise-illustrations max-sm:mb-6 pt-2">
           <img src="images/pg034_im008.jpg" alt="A brown rat with a long thin tail." data-id="pg034_im008" class="max-w-full w-28 max-lg:w-24 max-sm:w-24 h-auto object-contain" style="max-width: 100%; height: auto;" data-picture-description="true">
           <img src="images/pg034_im009.jpg" alt="A brown rat with a long thin tail." data-id="pg034_im009" class="max-w-full w-28 max-lg:w-24 max-sm:w-24 h-auto object-contain" style="max-width: 100%; height: auto;" data-picture-description="true">
         </div>
@@ -69,7 +96,7 @@
       </div>
 
       <div class="border-t-2 border-r-2 max-sm:border-r-0 border-pink-300 p-5 max-lg:p-4 max-sm:p-5 min-h-[360px] max-lg:min-h-[330px] max-sm:min-h-0 flex flex-col justify-between">
-        <div class="flex items-end justify-center h-[190px] max-lg:h-[175px] max-sm:h-auto max-sm:mb-6 pt-2">
+        <div class="flex items-end justify-center exercise-illustrations max-sm:mb-6 pt-2">
           <img src="images/pg034_im011.jpg" alt="A girl holding four baskets, two in each hand." data-id="pg034_im011" class="max-w-full w-40 max-lg:w-36 max-sm:w-36 h-auto object-contain" style="max-width: 100%; height: auto;" data-picture-description="true">
         </div>
         <div class="w-full fitb-sentence text-[26px] max-lg:text-[24px] max-sm:text-[22px] leading-[1.55] text-slate-800 font-serif text-left pt-4">
@@ -79,7 +106,7 @@
       </div>
 
       <div class="border-t-2 border-pink-300 p-5 max-lg:p-4 max-sm:p-5 min-h-[360px] max-lg:min-h-[330px] max-sm:min-h-0 flex flex-col justify-between">
-        <div class="flex items-end justify-center h-[190px] max-lg:h-[175px] max-sm:h-auto max-sm:mb-6 pt-2">
+        <div class="flex items-end justify-center exercise-illustrations max-sm:mb-6 pt-2">
           <img src="images/pg034_im003.jpg" alt="An elderly woman leaning on a walking stick." data-id="pg034_im003" class="max-w-full w-28 max-lg:w-24 max-sm:w-24 h-auto object-contain" style="max-width: 100%; height: auto;" data-picture-description="true">
         </div>
         <div class="w-full fitb-sentence text-[26px] max-lg:text-[24px] max-sm:text-[22px] leading-[1.55] text-slate-800 font-serif text-left pt-4">
@@ -97,16 +124,16 @@
     </script>
     <div class="relative z-50" id="interface-container"></div>
     <div class="relative z-50" id="nav-container"></div>
-    <script src="./assets/offline-preloader.js?v=47"></script>
+    <script src="./assets/offline-preloader.js?v=48"></script>
     <script src="./assets/readability.js?v=8"></script>
     <script src="./assets/version3-overrides.js?v=39"></script>
     <script src="./assets/scorm.js"></script>
     <script src="./assets/media-playback-independence.js"></script>
 <script src="./assets/preserve-narration-inputs.js?v=43"></script>
 <script src="./assets/review-narration.js?v=36"></script>
-<script src="./assets/picture-narration.js?v=41"></script><script src="./assets/base.bundle.local.js?v=33"></script>
-<script src="./assets/sign-language-video.js?v=2"></script>
-<script src="./assets/mobile-reader.js?v=2"></script>
+<script src="./assets/picture-narration.js?v=41"></script><script src="./assets/base.bundle.local.js?v=48"></script>
+<script src="./assets/sign-language-video.js?v=48"></script>
+<script src="./assets/mobile-sheet-drag.js?v=48"></script>
 </body>
 
 </html>

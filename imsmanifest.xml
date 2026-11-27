@@ -142,6 +142,8 @@
       <file href="images/pg057_dorika_but_callouts_source.png"/>
     
       <file href="assets/base.bundle.local.js" />
+      <file href="assets/responsive-reader.css" />
+      <file href="assets/book-guide-fixes.css" />
       <file href="assets/config.json" />
       <file href="assets/interface_translations/en-GB/interface_translations.json" />
       <file href="assets/media-playback-independence.js" />
@@ -3776,8 +3778,8 @@
       <file href="content/i18n/en-GB/audio/vowel-reference-aa0f02774bee0ddd.mp3"/>
       <file href="content/i18n/en-GB/audio/vowel-reference-af76281231ab58f1.mp3"/>
       <file href="content/i18n/en-GB/audio/vowel-reference-f58caa3dcc756823.mp3"/>
-      <file href="assets/mobile-reader.css"/>
-      <file href="assets/mobile-reader.js"/>
+      <file href="assets/mobile-sheet-drag.css"/>
+      <file href="assets/mobile-sheet-drag.js"/>
     </resource>
   </resources>
 
